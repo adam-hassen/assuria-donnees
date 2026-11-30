@@ -32,7 +32,7 @@ La liste des documents suivis est dans `config/offres.yaml` du dépôt [assuria-
 
 | Garantie | Offres qui la citent |
 | --- | --- |
-| responsabilite civile | 95 % |
+| responsabilite civile | 96 % |
 | vol | 75 % |
 | incendie | 73 % |
 | bris de glace | 47 % |
@@ -42,7 +42,7 @@ La liste des documents suivis est dans `config/offres.yaml` du dépôt [assuria-
 | protection conducteur | 64 % |
 | protection juridique | 65 % |
 | equipements | 21 % |
-| vehicule remplacement | 30 % |
+| vehicule remplacement | 31 % |
 
 ## Liste des offres
 

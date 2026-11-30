@@ -1121,7 +1121,7 @@ Assistenza diretta e/o in convenzione
 UnipolSai gestisce la liquidazione dei sinistri affidandosi:
 - al circuito dei centri di autoriparazione UnipolService in caso di scelta 
 da parte del contraente dell’opzione tariffaria “Riparazione Diretta” 
- ( www.unipolservice.it);
+ (www.unipolservice.it);
 - al Network specializzato grandine, di UnipolService, per i sinistri grandine, 
 in caso di scelta da parte del contraente dell’opzione tariffaria “Riparazione 
 Diretta”;
@@ -1139,7 +1139,7 @@ riporterà i sinistri rimborsati. La richiesta di rimborso non può essere
 esercitata in presenza della formula tariffaria con franchigia. 
 - Per rimborsare i sinistri gestiti in regime di “Risarcimento Diretto”, e per 
 conoscere l’importo liquidato, il contraente deve rivolgersi alla CONSAP 
-- Via Yser 14, 00198 Roma ( www.consap.it) direttamente o delegando il 
+- Via Yser 14, 00198 Roma (www.consap.it) direttamente o delegando il 
 distributore che ha in carico il contratto di assicurazione.
 
 ===== page 29 =====
@@ -1455,7 +1455,7 @@ Che cosa sono i box di consultazione?
 I box di consultazione sono degli appositi spazi contrassegnati da simboli, facilmente individuabili 
 all’interno delle condizioni contrattuali. In essi sono indicati: risposte in caso di dubbi o indicazioni 
 da seguire in caso di necessità 
-? , punti su cui porre particolare attenzione 
+ ? , punti su cui porre particolare attenzione 
  ! , recapiti a cui rivolgersi 
 . 
 E’ bene precisare che tali spazi non hanno alcun valore contrattuale ma ne costituiscono, in alcuni 
@@ -2447,7 +2447,7 @@ conto vendita, distruzione, demolizione o trasferimento della proprietà del Vei
 Periodo di osservazione non risulti concluso.
 L’ Attestazione conserva validità fino ad un massimo di 5 anni dalla scadenza del contratto a cui si 
 riferisce. Decorsi 15 giorni (periodo di comporto) dalla scadenza del contratto al quale l’attestato si 
-riferisce, l’Attestazione può essere utilizzata a condizione che il Contraente o il Proprietario del Vei colo dichiari che il Veicolo non ha circolato nel periodo di tempo successivo alla data di scadenza di 
+riferisce, l’Attestazione può essere utilizzata a condizione che il Contraente o il Proprietario del Veicolo dichiari che il Veicolo non ha circolato nel periodo di tempo successivo alla data di scadenza di 
 tale contratto o attesti la stipula di un contratto della durata inferiore ad un anno (es. contratto in 
 stato di sospensione). In questo ultimo caso, qualora venga attestata la stipula di un contratto di durata temporanea entro la scadenza del periodo di comporto la dichiarazione attestante la mancata 
 circolazione del Veicolo riguarderà il periodo successivo alla scadenza della Polizza di durata inferiore ad un anno; qualora venga attestata la stipula di un contratto di durata temporanea successiva alla 
@@ -2576,7 +2576,7 @@ se è stato pagato il relativo Premio.
 Art. 2.8.1 - Rinuncia alla Rivalsa nei confronti dell’ente, della società, della ditta individuale, che 
 danno in uso i Veicoli ai dipendenti o collaboratori anche occasionali
 La Società, a parziale deroga dell’Art. 2.5 delle Condizioni di assicurazione, rinuncia al diritto di 
-Rivalsa nei confronti dell’ente, della Società, della ditta individuale, Proprietari o Locatari dei Vei coli dati in uso ai dipendenti o collaboratori anche occasionali:
+Rivalsa nei confronti dell’ente, della Società, della ditta individuale, Proprietari o Locatari dei Veicoli dati in uso ai dipendenti o collaboratori anche occasionali:
 - se il conducente non è abilitato a norma delle disposizioni in vigore;
 - per i danni subiti dai trasportati, se il trasporto non è effettuato in conformità alle disposizioni 
 vigenti od alle indicazioni della carta di circolazione o, ove previsto, del Documento Unico;
@@ -3382,7 +3382,7 @@ anche nel caso in cui vi sia mancanza di copertura delle linee telefoniche e/o d
 GSM/GPRS;
 g) nel caso di mancata trasmissione dell’allarme causata dall’assenza di campo della rete GPS/
 GSM/GPRS, la garanzia assicurativa sarà pienamente operante.
-In caso di Furto, Rapina e Appropriazione indebita, il Contraente/ Assicurato, conferisce alla 
+In caso di Furto, Rapina e Appropriazione indebita, il Contraente/Assicurato, conferisce alla 
 Società la facoltà di assumere direttamente dalla centrale, che gestisce direttamente il servizio 
 di localizzazione satellitare, ogni notizia necessaria per risalire al posizionamento del Veicolo 
 oggetto della garanzia prestata, mediante il monitoraggio delle relative movimentazioni e 
@@ -3540,7 +3540,7 @@ evento previsto dall’oggetto della garanzia;
 • dovuti a vizi di costruzione del Veicolo conosciuti dall’Assicurato. 
 Come assicura
 Art. 3.8.3 - Forma dell’Assicurazione
-L’Assicurazione è prestata “a primo rischio assoluto”, 14 senza l’applicazione della Regola 
+L’Assicurazione è prestata “a primo rischio assoluto”,14 senza l’applicazione della Regola 
 proporzionale e fino alla concorrenza della somma assicurata indicata in Polizza fermo il limite del 
 Valore commerciale del Veicolo, compresi gli Accessori aggiuntivi non di serie. 
 Dall’ammontare del Danno indennizzabile è detratto lo Scoperto, il minimo non indennizzabile o la 
@@ -4824,7 +4824,7 @@ SEZIONE ASSISTENZA
 
 ===== page 116 =====
 78 di 173
-• dell’eventuale eccedenza chilometrica 20, relativa al superamento del limite dei 35 km, 
+• dell’eventuale eccedenza chilometrica20, relativa al superamento del limite dei 35 km, 
 contrattualmente previsto che, al fine di dover contemplare anche il percorso di ritorno 
 del mezzo di soccorso, verrà raddoppiato. 
  La definizione del percorso per raggiungere la destinazione è rimessa alla valutazione 
@@ -5281,7 +5281,7 @@ fino alla riconsegna del Veicolo riparato, se le riparazioni sono possibili, e c
 3 giorni consecutivi. 
  L’autovettura sostitutiva viene messa a disposizione dell’Assicurato secondo le modalità 
 previste all’Art. 4.1.2 delle Condizioni di assicurazione.
-Limitatamente ai punti 6. Viaggio verso destinazione e 9. Demolizione del Veicolo , le prestazioni 
+Limitatamente ai punti 6. Viaggio verso destinazione e 9. Demolizione del Veicolo, le prestazioni 
 non sono operanti.
 SEZIONE ASSISTENZA
 
@@ -6328,7 +6328,7 @@ pretese di Risarcimento danni al di fuori
 della procedura di “Risarcimento Diretto” 
 fino a € 40.000/Sinistro
 ricorso tramite proprio legale avverso 
-sanzione amministrativa e sequestro Vei colo per mancata copertura RCA su banca 
+sanzione amministrativa e sequestro Veicolo per mancata copertura RCA su banca 
 dati ANIA SITA 
 fino a € 1.000/Sinistro
 Tutela Legale Plus
@@ -7834,7 +7834,7 @@ e salvo il pagamento del relativo Premio.
 Art. 8.2.9 - Documenti da presentare alla Società 
 Nel caso in cui il Sinistro abbia interessato le garanzie Furto e Rapina o Eventi Sociopolitici, 
 l’Assicurato dovrà sempre produrre copia autentica della denuncia (denuncia-querela nel caso 
-di Appropriazione indebita) presentata all’Autorità; in caso di “Danno Totale” , ovvero di Furto o 
+di Appropriazione indebita) presentata all’Autorità; in caso di “Danno Totale”, ovvero di Furto o 
 Rapina o Appropriazione indebita senza ritrovamento del Veicolo, andranno altresì prodotte la 
 dichiarazione di perdita di possesso e l’estratto cronologico del Veicolo, oppure, in sostituzione, il 
 certificato di proprietà del Veicolo ed il relativo certificato dello stato giuridico attuale, rilasciati 
@@ -9108,8 +9108,8 @@ Si tratta di dati personali (come, ad esempio, nome, cognome, residenza, data e 
 professione, recapito telefonico fisso e cellulare e indirizzo di posta elettronica, coordinate 
 bancarie, Sinistri con altre Compagnie, informazioni socio-economiche quali dati reddituali, 
 proprietà di beni immobili e mobili registrati, informazioni sulla Sua eventuale attività d’impresa, 
-informazioni sull’affidabilità creditizia) che Lei stesso o altri soggetti (1) ci fornite; tra questi ci 
-possono essere anche categorie particolari di dati personali (2), ove necessari per fornirLe i citati 
+informazioni sull’affidabilità creditizia) che Lei stesso o altri soggetti(1) ci fornite; tra questi ci 
+possono essere anche categorie particolari di dati personali(2), ove necessari per fornirLe i citati 
 servizi e/o prodotti assicurativi.
 PERCHÉ LE CHIEDIAMO I DATI
 I Suoi dati saranno utilizzati dalla nostra Società per finalità strettamente connesse all’attività 
@@ -9157,7 +9157,7 @@ autorizzato delle strutture della nostra Società preposte alla fornitura dei pr
 assicurativi che La riguardano e da soggetti esterni di nostra fiducia a cui affidiamo alcuni compiti 
 di natura tecnica od organizzativa. Tali soggetti operano quali responsabili del trattamento per 
 nostro conto (6).
-I Suoi dati potranno essere comunicati ad altre società del Gruppo Unipol (7) a fini amministrativi 
+I Suoi dati potranno essere comunicati ad altre società del Gruppo Unipol(7) a fini amministrativi 
 interni e per il perseguimento di legittimi interessi correlati allo svolgimento delle attività 
 relative alle finalità di ai predetti punti (ii), (iii) e (iv). Per specifiche esigenze di prevenzione ed 
 accertamento delle frodi, i dati potranno essere comunicati anche a società assicurative, non 

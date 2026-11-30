@@ -198,10 +198,10 @@ LES GARANTIES ����������������������
 DISPOSITIONS COMMUNES 
 À TOUTES LES GARANTIES �����������������������������������������������������5
  Article 1 : les pays dans lesquels les garanties 
-sont acquises .......................................................................................5
- Article 2 : conventions particulières ...........................................5
+sont acquises ....................................................................................... 5
+ Article 2 : conventions particulières ........................................... 5
  Article 3 : les exclusions communes à toutes 
-les garanties ........... .............................................................................5
+les garanties ........... ............................................................................. 5
 L’ASSURANCE DE LA RESPONSABILITÉ CIVILE 
 AUTOMOBILE �����������������������������������������������������������������������������6
  Article 4 : définitions particulières ..............................................6
@@ -212,13 +212,13 @@ AUTOMOBILE �����������������������
 dans le temps ......................................................................................6
 DÉFENSE PÉNALE ET RECOURS SUITE 
 À ACCIDENT �������������������������������������������������������������������������������7
- Article 9 : définitions particulières ..............................................7
- Article 10 : l’objet de la garantie ...................................................7
- Article 11 : l’etendue de la garantie ..............................................7
- Article 12 : ce que l’assureur ne garantit pas ...........................7
- Article 13 : la mise en oeuvre de la garantie ............................7
+ Article 9 : définitions particulières .............................................. 7
+ Article 10 : l’objet de la garantie ................................................... 7
+ Article 11 : l’etendue de la garantie .............................................. 7
+ Article 12 : ce que l’assureur ne garantit pas ........................... 7
+ Article 13 : la mise en oeuvre de la garantie ............................ 7
  Article 14 : le montant de la garantie 
-«frais et honoraires d’avocats» .....................................................7
+«frais et honoraires d’avocats» ..................................................... 7
 L’ASSURANCE DES DOMMAGES SUBIS PAR LE VÉHICULE 
 ASSURÉ ���������������������������������������������������������������������������������������8
  Article 15 : présentation des garanties .......................................8
@@ -242,16 +242,16 @@ ATTENTATS ET ACTES DE TERRORISME ����������������
 VOL ����������������������������������������������������������������������������������������������9
  Article 28 : étendue de la garantie ..............................................9
  Article 29 : ce que l’assureur ne garantit pas ..........................9
-GARANTIE PERSONNELLE DU CONDUCTEUR �������������������10
- Article 30 : définitions particulières ..........................................10
+GARANTIE PERSONNELLE DU CONDUCTEUR ������������������� 10
+ Article 30 : définitions particulières .......................................... 10
  Article 31 : validité et territorialité de la garantie................. 10
- Article 32: objet de la garantie ...................................................10
- Article 33 : montant d’indemnisation .......................................10
- Article 34 : ce que l’assureur ne garantit pas ........................10
- Article 35 : le réglement des prestations ................................10
+ Article 32: objet de la garantie ................................................... 10
+ Article 33 : montant d’indemnisation ....................................... 10
+ Article 34 : ce que l’assureur ne garantit pas ........................ 10
+ Article 35 : le réglement des prestations ................................ 10
  Article 36 : le réglement des sinistres ........................................11
-LE CONTRAT �����������������������������������������������������������������������������11
-LA VIE DE VOTRE CONTRAT ��������������������������������������������������11
+LE CONTRAT ����������������������������������������������������������������������������� 11
+LA VIE DE VOTRE CONTRAT �������������������������������������������������� 11
  Article 37 : la formation de votre contrat .................................11
  Article 38 : la declaration du risque ............................................11
  Article 39 : votre cotisation ...........................................................12
@@ -260,9 +260,9 @@ LE RÈGLEMENT DES SINISTRES ������������������
  Article 41 : declaration des sinistres ...........................................13
  Article 42 : modalites d’indemnisation .....................................13
  Article 43 : dispositions diverses ................................................15
-LES CLAUSES ���������������������������������������������������������������������������16
+LES CLAUSES ��������������������������������������������������������������������������� 16
 CLAUSE RELATIVE AUX CONDITIONS D’USAGE DU 
-VÉHICULE ���������������������������������������������������������������������������������16
+VÉHICULE ��������������������������������������������������������������������������������� 16
  Clause 01 : tous deplacements.....................................................16
  Clause 02 : franchise sur dommages subis par le vehicule 
 assure ........................ ............................................................................16
@@ -478,7 +478,7 @@ ouragan, cyclone ou force de la nature�
 pas l’âge requis ou ne possédait pas les certificats (BSR, licence 
 de circulation ou permis de conduire) en état de validité (ni 
 suspendu, ni périmé) exigés par la réglementation en vigueur 
-pour la conduite du véhicule � (sous réserve des dispositions 
+pour la conduite du véhicule� (sous réserve des dispositions 
 prévues à article 6�3)�
 - Les dommages survenus alors que le véhicule assuré a subi des 
 transformations ou modifications, notamment en ce qui concerne 
@@ -588,7 +588,7 @@ code de la Sécurité Sociale)�
 L�455-1-1 du Code de la Sécurité Sociale, pour la réparation 
 complémentaire pouvant incomber à l’assuré�
 - Les dommages atteignant les immeubles, choses ou animaux 
-loués ou confiés au conducteur à n’importe quel titre � Toutefois, 
+loués ou confiés au conducteur à n’importe quel titre� Toutefois, 
 cette exclusion ne s’applique pas aux conséquences pécuniaires 
 de la responsabilité qu’il peut encourir du fait des dégâts 
 d’incendie ou d’explosion causés à un immeuble dans lequel le 
@@ -1105,7 +1105,7 @@ de l’entreprise funéraire, à concurrence de la somme indiquée aux
 dispositions particulières et dans la limite du plafond de la garantie.
 2 - En cas de blessures
 Incapacité permanente partielle ou totale.
-Incapacité temporaire de travail dès le 1 er jour d’interruption du 
+Incapacité temporaire de travail dès le 1er jour d’interruption du 
 travail. Les frais médicaux, chirurgicaux et pharmaceutiques.
 Les souffrances physiques (Pretium Doloris). Le préjudice esthétique.
 Le coût de l’assistance d’une tierce personne après consolidation 
@@ -1357,7 +1357,7 @@ diligente par le président du Tribunal de Grande Instance du domicile
 de l’assuré avec dispense de serment et de toutes autres formalités.
 Chaque partie conservera à sa charge les honoraires et frais relatifs 
 à l’intervention de l’expert qu’elle aura désigné, ceux nécessités par 
-l’intervention éventuelle d’un 3 ème expert étant partagé par moitié 
+l’intervention éventuelle d’un 3ème expert étant partagé par moitié 
 entre elles.
 3 - Le bénéficiaire de l’indemnisation
 En cas de blessures : le règlement est versé à la victime elle-même.
@@ -1544,7 +1544,7 @@ d’origine), vous devez justifier, par la présentation des factures
 d’origine, de l’existence et de la valeur de ces éléments. Le 
 remboursement des indemnités dues, interviendra sur la base des 
 justificatifs fournis, déduction faite de la vétusté.
-En cas d’accident corporel subi par toute personne transportée , 
+En cas d’accident corporel subi par toute personne transportée, 
 vous devez adresser à l’assureur, dans un délai de 10 jours à compter 
 de l’accident, un certificat médical précisant la nature des lésions 
 et leurs conséquences probables, et pour les frais médicaux et 
@@ -1555,10 +1555,10 @@ a connaissance de ce sinistre, d’en faire la déclaration dans les délais
 et formes précisés ci-dessus.
 Si le sinistre n’est pas déclaré dans les délais prévus, et si l’assureur 
 établit que ce retard lui a causé un préjudice, l’assureur est en droit 
-d’appliquer une déchéance � Si les autres obligations prévues cidessus ne sont pas respectées, l’assureur peut réclamer à l’assuré 
+d’appliquer une déchéance� Si les autres obligations prévues cidessus ne sont pas respectées, l’assureur peut réclamer à l’assuré 
 une indemnité proportionnée au préjudice que ce manquement peut 
 lui causer� Ces sanctions ne sont pas applicables si le manquement 
-est dû à un cas fortuit ou de force majeure � Si le souscripteur, 
+est dû à un cas fortuit ou de force majeure� Si le souscripteur, 
 l’assuré ou l’ayant droit de l’un ou de l’autre, fait volontairement 
 de fausses déclarations sur la nature, les causes, circonstances ou 
 conséquences du sinistre ou sur l’existence d’autres assurances 
@@ -1776,7 +1776,7 @@ L’indemnité sera calculée vétusté déduite selon les taux forfaitaires
 ci-après:
 La vétusté du véhicule est calculée à partir de la date figurant sur 
 la facture d’achat du véhicule ou à défaut de la date de première 
-mise en circulation du véhicule � Elle est fixée la première année 
+mise en circulation du véhicule� Elle est fixée la première année 
 avec une dépréciation de 15% le premier semestre et 15 % le 
 second semestre, la seconde année 10% le premier semestre et 
 10% le second semestre� Il sera ensuite appliqué une dépréciation 

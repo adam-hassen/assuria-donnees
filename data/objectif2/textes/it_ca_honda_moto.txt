@@ -18,7 +18,7 @@ motoveicoli per i danni subiti non relativi alla garanzia RCA.
 Il presente Contratto di Assicurazione prevede garanzie sempre presenti con Somma Assicurata pari al 
 Valore a Nuovo per una durata di 24/36 mesi, a seconda della linea scelta, e la possibilità di aggiungere 
 la copertura facoltativa Kasko Totale. 
-Si precisa che questo Contratto di Assicurazione , ancorché proposto in occasione della stipula di un 
+Si precisa che questo Contratto di Assicurazione, ancorché proposto in occasione della stipula di un 
 finanziamento, è facoltativo e non obbligatorio per l’ottenimento dello stesso. 
  
  
@@ -70,17 +70,17 @@ assicurato non coperti da RC verso terzi;
  Atti Vandalici: Danni materiali e diretti causati al Veicolo 
 da Atti Vandalici e consistenti in: graffiatura della 
 carrozzeria e taglio degli pneumatici; 
- Eventi Socio Politici : Danni materiali e diretti subiti dal 
+ Eventi Socio Politici: Danni materiali e diretti subiti dal 
 Veicolo in occasione di manifestazioni di piazza, tumulti 
 popolari, scioperi, sommosse, atti di terrorismo. 
  Eventi Naturali - Danni materiali e diretti subiti dal Veicolo in 
-conseguenza di grandine, tempest a, uragano , alluvion e, 
-tromba d’aria, bufera, turbine di vento ; caduta di sassi o di 
+conseguenza di grandine, tempesta, uragano, alluvione, 
+tromba d’aria, bufera, turbine di vento; caduta di sassi o di 
 alberi, cedimento e smottamento del terreno, eruzione 
-vulcanica, terremoto, frana ; pressione della neve, caduta di 
-neve o di ghiaccio dai tetti, valanga, slavina , allagamento, 
+vulcanica, terremoto, frana; pressione della neve, caduta di 
+neve o di ghiaccio dai tetti, valanga, slavina, allagamento, 
 inondazione. 
- Collisione - Danni materiali e diretti subiti dal Veicolo , in 
+ Collisione - Danni materiali e diretti subiti dal Veicolo, in 
 conseguenza di collisione con altri veicoli identificati e 
 immatricolati con targa provocata dallo stesso Veicolo se 
 l’Assicurato ne risulta responsabile; 
@@ -93,26 +93,26 @@ responsabilità dell’Assicurato nel Sinistro e quando i danni
 pregiudicano la sicurezza delle cose assicurate o le rendono 
 inutilizzabili; 
  Ci sono limiti di copertura? (1/2) 
-! Garanzia Furto e Garanzia Incendio . Somma assicurata : 
+! Garanzia Furto e Garanzia Incendio. Somma assicurata: 
 valore a nuovo per 24/36 mesi, a seconda della linea scelta; 
 è previsto uno scoperto del 0/10% con franchigia di euro 
 250 (vedere il DIPA per ulteriori precisazioni); 
-! Ricorso terzi da incendio : massimale di euro 50.000 per 
+! Ricorso terzi da incendio: massimale di euro 50.000 per 
 sinistro; 
 ! Atti Vandalici, Eventi Socio Politici, Eventi Naturali: somma 
 assicurata pari al valore a nuovo per 24/36 mesi, a seconda 
 della linea scelta; è previsto uno scoperto 10% con minimo 
 di euro 250; 
 ! Collisione: La somma assicurata pari al valore a nuovo per 
-24/36 mesi, a secondo della linea scelta ; è prevista una 
+24/36 mesi, a secondo della linea scelta; è prevista una 
 franchigia fissa di euro 250; 
-! Garanzie Complementari (Linea Plus) : il Massimale per 
+! Garanzie Complementari (Linea Plus): il Massimale per 
 ciascuna 
 garanzia, è pari a: 
 ! Kasko Abbigliamento: euro 500 per sinistro e anno 
 assicurativo; 
 ! Danno Bauletto e/o Borse laterali: euro 75 per danni al 
-bauletto posteriore , euro 250 per danni a 
+bauletto posteriore, euro 250 per danni a 
 borse/bauletti laterali, in entrambi i casi per sinistro e 
 anno assicurativo; 
 Assicurazione CVT Moto 
@@ -145,15 +145,15 @@ CAA_AGCVTMhf.DIP_202601
  Dove vale la copertura? 
 L’assicurazione vale per i danni che avvengono nel territorio dello Stato italiano, nonché dei seguenti Paesi: 
 Andorra, Austria, Belgio, Bulgaria, Cipro, Città del Vaticano, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, 
-Islanda, Lettonia, Liechtenstein, Lituania, Lussemburgo, Malta, Norvegia, Paesi Bassi, Polonia, Portogallo, Principat o di Monaco, 
-Repubblica Ceca, Repubblica di San Marino, Regno Unito, Repubblica Slovacca, Romania, Serbia, Slovenia, Spagna, Svezia, Svizz era, 
+Islanda, Lettonia, Liechtenstein, Lituania, Lussemburgo, Malta, Norvegia, Paesi Bassi, Polonia, Portogallo, Principato di Monaco, 
+Repubblica Ceca, Repubblica di San Marino, Regno Unito, Repubblica Slovacca, Romania, Serbia, Slovenia, Spagna, Svezia, Svizzera, 
 Ungheria. 
  Quando e come devo pagare? 
-Il premio è pagato in via unica e anticipata al momento della sottoscrizione del Contratto di Assicurazione , tramite l’intermediario 
+Il premio è pagato in via unica e anticipata al momento della sottoscrizione del Contratto di Assicurazione, tramite l’intermediario 
 Agos Ducato S.p.A.. 
  Che obblighi ho? 
 • Quando l’Aderente sottoscrive il Contratto di Assicurazione, lo stesso, e l’Assicurato se a conoscenza di circostanze rilevanti per 
-la determinazione del rischio , ha il dovere di fare dichiarazioni veritiere. In presenza di dichiarazioni inesatte o reticenti o di 
+la determinazione del rischio, ha il dovere di fare dichiarazioni veritiere. In presenza di dichiarazioni inesatte o reticenti o di 
 mancata comunicazione di ogni variazione delle circostanze stesse che comportino aggravamento del rischio, il pagamento del 
 danno non è dovuto o è dovuto in misura ridotta. 
 • l’Aderente è tenuto a comunicare a Crédit Agricole Assicurazioni l’eventuale trasferimento di proprietà del veicolo assicurato. 
@@ -170,12 +170,12 @@ quota di responsabilità dell’Assicurato nel Sinistro;
 dei documenti personali dell’Aderente (o del dipendente 
 utilizzatore del Veicolo in caso di Aderente società), in caso di 
 Furto o smarrimento in Italia 
- Bonus Fedeltà: Indennizzo delle spese di post -vendita non 
+ Bonus Fedeltà: Indennizzo delle spese di post-vendita non 
 rimborsate e non rimborsabili da terzi, relative a riparazioni 
 meccaniche e di carrozzeria effettuate presso le Officine 
 Convenzionate e fatturate nei 12 mesi antecedenti la Perdita 
 Totale del Veicolo in caso di Furto o Incendio; 
- Collisione con veicoli non assicurati : Danni materiali e 
+ Collisione con veicoli non assicurati: Danni materiali e 
 diretti al Veicolo in caso di collisione con altro veicolo 
 identificato con targa e non coperto da garanzia assicurativa 
 per la R.C.A, in base alla responsabilità del terzo. 
@@ -184,7 +184,7 @@ Garanzia opzionale:
 valore commerciale del Veicolo al momento del sinistro, sono 
 coperti i danni materiali e diretti subiti dal Veicolo in 
 conseguenza di urto contro ostacoli fissi o mobili, 
-ribaltamento, uscita di strada , se avvenuti in conseguenza di 
+ribaltamento, uscita di strada, se avvenuti in conseguenza di 
 incidente durante la Circolazione provocato dallo stesso 
 Veicolo in cui l’assicurato risulta responsabile. 
  Ci sono limiti di copertura? (2/2) 
@@ -193,7 +193,7 @@ assicurativo;
 ! Bonus Fedeltà: massimo di € 1.000 per sinistro; 
 ! Collisione con veicoli non assicurati: € 2.000 per 
 sinistro e anno assicurativo; somma assicurata pari al 
-valore a nuovo per 24/36 mesi, a second a della linea 
+valore a nuovo per 24/36 mesi, a seconda della linea 
 scelta; è previsto uno scoperto del 10% con franchigia 
 di euro 250; 
 ! Kasko Totale: somma assicurata pari al valore a nuovo per 
@@ -209,20 +209,20 @@ CAA_AGCVTMhf.DIP_202601
  
  
  Come posso disdire la polizza? 
-Entro 60 giorni dalla conclusione del Contratto di Assicurazione l’Aderente ha i l diritto di recedere dal Contratto di Assicurazione 
+Entro 60 giorni dalla conclusione del Contratto di Assicurazione l’Aderente ha il diritto di recedere dal Contratto di Assicurazione 
 inviando richiesta scritta tramite lettera raccomandata A.R. a Crédit Agricole Assicurazioni S.p.A. tramite Agos Ducato S.p.A. - Ufficio 
 Assicurazioni – Viale Fulvio Testi 280 – 20126 Milano o direttamente a Crédit Agricole Assicurazioni S.p.A. presso la sede legale di 
-Corso di Porta Vigentina 9 – 20122 Milano, nel solo caso in cui l’Aderente abbia chiuso i rapporti con Agos Ducato S.p.A. . Anche in 
+Corso di Porta Vigentina 9 – 20122 Milano, nel solo caso in cui l’Aderente abbia chiuso i rapporti con Agos Ducato S.p.A.. Anche in 
 questo caso Crédit Agricole Assicurazioni provvederà a rimborsare il Premio pagato e non goduto, al netto delle imposte. 
 L’Aderente può, inoltre, annullare il Contratto di Assicurazione documentando l’intervenuto trasferimento di proprietà, distruzione, 
 demolizione od esportazione del Veicolo. Crédit Agricole Assicurazioni provvederà a rimborsare all’Aderente il Premio pagato e non 
 goduto, al netto delle imposte. 
-In caso di estinzione anticipata o di trasferimento del Finanziamento stipulato dall’Aderente con Agos Ducato, Crédit Agricol e 
+In caso di estinzione anticipata o di trasferimento del Finanziamento stipulato dall’Aderente con Agos Ducato, Crédit Agricole 
 Assicurazioni (i) continua a fornire le coperture assicurative indicate nel Modulo di Adesione fino alla data di scadenza, o (ii) a 
 richiesta dell’Aderente, risolve il Contratto di Assicurazione e restituisce all’Aderente, per il tramite di Agos Ducato, la parte di 
 Premio pagato e non goduto. 
  Quando comincia la copertura e quando finisce? 
-La polizza ha durata annuale/pluriennale da 1 a 5 anni , a scelta dell’Aderente . Sono presenti vincoli in relazione alla durata che è 
+La polizza ha durata annuale/pluriennale da 1 a 5 anni, a scelta dell’Aderente. Sono presenti vincoli in relazione alla durata che è 
 possibile selezionare legati alla vetustà del veicolo rispetto alla data della sua Prima Immatricolazione. 
 L’assicurazione ha effetto all’ora e nel giorno indicato nel Modulo di Adesione a condizione che il premio sia stato pagato. 
 La copertura assicurativa si conclude alla scadenza del periodo contrattuale scelto dall’Aderente. Non sono previsti il tacito rinnovo 
@@ -1070,7 +1070,7 @@ Sono compresi anche i danni materiali e diretti arrecati al Veicolo, al fine di 
 non assicurati riposti a bordo del Veicolo stesso, nonché i danni materiali e diretti subiti dal Veicolo durante la 
 Circolazione, avvenuta dopo il Furto, contro la volontà del proprietario e prima del ritrovamento del Veicolo stesso.
 La garanzia Furto è operante per gli Accessori di Serie fino ad un massimo di euro 1.000 per Sinistro e per 
-annualità assicurativa. L ’esistenza e il valore di tali accessori devono essere comprovati da apposita fattura.
+annualità assicurativa. L’esistenza e il valore di tali accessori devono essere comprovati da apposita fattura.
 In caso di Sinistro, Crédit Agricole Assicurazioni indennizza l’Assicurato nel limite della Somma Assicurata, 
 fatta salva la deduzione dello Scoperto e della relativa Franchigia (non indennizzabili).
 ART 2.2 - SOMMA ASSICURATA
@@ -1649,7 +1649,7 @@ L’Assicurazione non comprende i danni:
 a) verificatisi in conseguenza di atti di guerra, insurrezione, occupazioni militari, invasioni;
 b) verificatisi in conseguenza di sviluppo – comunque insorto, controllato o meno – di energia nucleare o di
 radioattività;
-c) determinati od agevolati da dolo o colpa grave dell’Ader ente, dell’Assicurato, delle persone con loro
+c) determinati od agevolati da dolo o colpa grave dell’Aderente, dell’Assicurato, delle persone con loro
 coabitanti, dei loro dipendenti o delle persone da loro incaricate alla guida, riparazione o custodia del
 Veicolo assicurato nonché dei trasportati;
 d) causati da bruciature verificatesi in assenza di Incendio, nonché quelli agli impianti elettrici dovuti a

@@ -321,10 +321,10 @@ ou au véhicule assuré, constituant la cause de dommages corporels,
 matériels ou immatériels au sens de l’article R211-5 du Code des 
 assurances.
 ASSURÉ
-Le Souscripteur du contrat, le propriétaire et les passagers du véhi cule assuré, et toute personne ayant la garde ou la conduite, même 
+Le Souscripteur du contrat, le propriétaire et les passagers du véhicule assuré, et toute personne ayant la garde ou la conduite, même 
 non autorisée, du véhicule assuré.
 Toutefois, n’ont pas la qualité « d’assuré », lorsque le véhicule 
-assuré leur est confié en raison de leurs fonctions, les profes sionnels de la réparation, de la vente ou du contrôle de l’auto mobile, leurs préposés, ainsi que les personnes ayant la garde 
+assuré leur est confié en raison de leurs fonctions, les professionnels de la réparation, de la vente ou du contrôle de l’automobile, leurs préposés, ainsi que les personnes ayant la garde 
 ou la conduite du véhicule ainsi confié et leurs passagers.
 C
 CONDUCTEUR EXCLUSIF
@@ -334,9 +334,9 @@ CONDUCTEUR HABITUEL
 La personne déclarée aux Dispositions Particulières et conduisant le 
 plus souvent le véhicule assuré.
 CONDUCTEUR OCCASIONNEL
-Toute personne autre que le conducteur habituel conduisant occa sionnellement le véhicule assuré.
+Toute personne autre que le conducteur habituel conduisant occasionnellement le véhicule assuré.
 CONTENU
-Les vêtements et objets personnels contenus dans le véhicule assu ré à l’exclusion de l’argenterie, des bijoux, fourrures, billets de 
+Les vêtements et objets personnels contenus dans le véhicule assuré à l’exclusion de l’argenterie, des bijoux, fourrures, billets de 
 banque, titres, espèces, valeurs et marchandises transportées.
 COTISATION
 Somme payée en contrepartie des garanties accordées par l’Assureur.
@@ -452,7 +452,7 @@ catalogue du constructeur ou de l’importateur et montées en usine
 ou par un concessionnaire avant la livraison du véhicule ;
 • Du système de protection antivol mécanique ou électronique dont 
 il est éventuellement équipé ; 
-• De ses éléments d’équipement obligatoires imposés par la règle mentation. 
+• De ses éléments d’équipement obligatoires imposés par la règlementation. 
 Le véhicule assuré doit être strictement de série courante 
 avec le moteur standard du constructeur et ne pas avoir subi 
 de transformations ou modifications, notamment en ce qui 
@@ -465,7 +465,7 @@ attelé, sous réserve des dispositions suivantes :
 un Accident » sont automatiquement accordées dans les mêmes 
 conditions que pour le véhicule tracteur ; toutefois, vous êtes 
 tenu de communiquer à la Compagnie les caractéristiques de la 
-remorque dont le poids est compris entre 500 et 750 kg dont l’im matriculation légalement différente de celle du véhicule tracteur, 
+remorque dont le poids est compris entre 500 et 750 kg dont l’immatriculation légalement différente de celle du véhicule tracteur, 
 doit figurer sur la carte verte ;
 • au-delà de 750 kg de poids total en charge, les garanties 
 « Responsabilité Civile » et « Défense Pénale et Recours Suite 
@@ -653,13 +653,13 @@ minérales ou de produits similaires ne dépassant pas 500 kg
 ou 600 litres, y compris la quantité de carburant liquide 
 ou gazeux nécessaire à l’approvisionnement du moteur.
 d. Les conséquences de la responsabilité civile encourue 
-par les professionnels de l’automobile pratiquant la répa ration, la vente ou le contrôle lorsque le véhicule assuré* 
+par les professionnels de l’automobile pratiquant la réparation, la vente ou le contrôle lorsque le véhicule assuré* 
 leur est confié dans le cadre de leur activité ainsi que par 
 les personnes travaillant dans leur exploitation (celles-ci 
 sont soumises à une obligation d’assurance spécifique).
 Les exclusions suivantes n’entraînent pas pour l’Assuré* 
 d’infraction à l’obligation d’assurance :
-a. les sinistres* survenant lorsque le conducteur* du véhi cule assuré* n’a pas l’âge requis ou ne peut justifier être 
+a. les sinistres* survenant lorsque le conducteur* du véhicule assuré* n’a pas l’âge requis ou ne peut justifier être 
 titulaire du certificat (Brevet de Sécurité Routière, Permis 
 de Conduire), en état de validité (ni suspendu, ni annulé) 
 exigé par les règlements publics en vigueur, même si le 
@@ -700,7 +700,7 @@ victime, et survenu sur une voie ouverte à la circulation
 publique ;
 c. en cas de vol* du véhicule assuré*, les dommages subis 
 par les auteurs, coauteurs ou complices du vol* ;
-d. les dommages causés aux marchandises et objets trans portés ;
+d. les dommages causés aux marchandises et objets transportés ;
 e. les dommages atteignant les immeubles, choses ou 
 animaux, loués ou confiés - à n’importe quel titre - au 
 conducteur* ; cette exclusion ne s’applique pas aux consé 
@@ -816,7 +816,7 @@ La Compagnie garantit :
 • les dommages subis par le véhicule assuré* ainsi que par 
 ses accessoires et pièces de rechange livrés en série par le 
 constructeur lorsqu’ils résultent directement ou indirectement 
-d’un accident ayant pour cause exclusive une collision , soit 
+d’un accident ayant pour cause exclusive une collision, soit 
 avec un véhicule ou un animal domestique appartenant à un tiers 
 identifié, soit avec un piéton identifié, survenant hors des garages 
 ou remises occupés par l’Assuré* ;
@@ -841,7 +841,7 @@ antibrouillard prévus au catalogue du constructeur, y compris ceux
 causés par : hautes eaux et inondations par débordement de cours 
 d’eau naturel ou canalisé ou par refoulements d’égout, éboulements 
 de rochers, chutes de pierres, glissements de terrain, avalanches et 
-grêle, à l’exclusion de tout autre cataclysme .
+grêle, à l’exclusion de tout autre cataclysme.
 Sont également pris en charge, sur justificatifs, les frais de remarquage 
 des glaces remplacées si celles-ci comportaient déjà un marquage 
 anti-vol agréé par la Compagnie.
@@ -869,7 +869,7 @@ endommagées ;
 GB0001B - Mai 2020
 > 4. Vol (risque E)
 La garantie vol peut être subordonnée pour certains véhicules 
-au marquage du numéro d’immatriculation par le correspon dant d’une société de marquage agréée par SRA (Sécurité et 
+au marquage du numéro d’immatriculation par le correspondant d’une société de marquage agréée par SRA (Sécurité et 
 Réparation Automobile) et inscription de ce marquage sur le 
 fichier central d’ARGOS, et à la présence d’un système de 
 protection antivol (mécanique ou électronique) agréés par la 
@@ -956,7 +956,7 @@ nombre de bâtiments de bonne construction dans un rayon
 de 5 kilomètres. Ce phénomène doit être certifié par la station 
 de Météorologie Nationale la plus proche du lieu du sinistre* 
 attestant que la vitesse du vent atteignait ou dépassait 100 km/h. 
-Il appartient à l’Assuré* d’obtenir ce certificat .
+Il appartient à l’Assuré* d’obtenir ce certificat.
 • le coût de recharge des extincteurs utilisés pour lutter contre 
 l’incendie ou le début d’incendie du véhicule.
 Garantie des Effets, Objets et Accessoires*
@@ -1479,7 +1479,7 @@ transporte des matières inflammables, explosives,
 corrosives ou comburantes, si ces dommages ont été 
 occasionnés ou aggravés du fait desdites matières.
  Toutefois, il ne sera pas tenu compte, pour l’application de 
-cette exclusion, des transports d’huile, d’essences miné rales ou de produits similaires, ne dépassant pas 500 kg 
+cette exclusion, des transports d’huile, d’essences minérales ou de produits similaires, ne dépassant pas 500 kg 
 ou 600 litres, y compris la quantité de carburant liquide ou 
 gazeux nécessaire à l’approvisionnement du moteur ;
 • aux dommages survenus au cours d’épreuves, courses 
@@ -1547,7 +1547,7 @@ contrôle de l’automobile dans l’exercice de ses fonctions ;
 peut produire un certificat d’immatriculation conforme à la 
 réglementation en vigueur au moment du sinistre* ;
 • aux dommages causés par les rongeurs ou les insectes ;
-• à l’aggravation des dommages lorsqu’elle est la consé quence de la négligence du conducteur* après un sinistre* ;
+• à l’aggravation des dommages lorsqu’elle est la conséquence de la négligence du conducteur* après un sinistre* ;
 • aux dommages survenus à l’intérieur du véhicule (moteur, 
 habitacle, coffre) quand ils sont occasionnés par des animaux ;
 • aux dommages survenant lorsque le conducteur* du 
@@ -2626,7 +2626,7 @@ Mode de règlement de la prime :
 Le jj/mm/aaaa
 Madame, Monsieur,
 Conformément aux dispositions de l’article L112-9 du Code des 
-assurances, j’entends par la présente renoncer à la police d’assu rance n° que j’ai souscrite en date du jj/mm/aaaa.
+assurances, j’entends par la présente renoncer à la police d’assurance n° que j’ai souscrite en date du jj/mm/aaaa.
 Je souhaite donc que le contrat précité soit résilié à compter de la 
 date de réception de la présente.
 Veuillez agréer, Madame, Monsieur, l’expression de ma respectueuse 
@@ -2660,7 +2660,7 @@ d’accomplir une quelconque démarche complémentaire. Le sinistre*
 ne sera alors pas pris en charge.
 Article 28 - Opposition au démarchage 
 téléphonique
-Les consommateurs qui ne souhaitent pas faire l’objet de prospec tion commerciale par voie téléphonique par un professionnel avec 
+Les consommateurs qui ne souhaitent pas faire l’objet de prospection commerciale par voie téléphonique par un professionnel avec 
 lequel ils n’ont pas de relations contractuelles préexistantes, peuvent 
 s’inscrire gratuitement sur la liste d’opposition au démarchage 
 téléphonique sur le site internet www.bloctel.gouv.fr ou par courrier 

@@ -47,7 +47,7 @@ dangereuses,
 - Le conducteur du véhicule : sauf vice du véhicule ou défaut d’entretien imputable à son propriétaire. Toutefois, il peut être couvert par la 
 garantie « protection du conducteur ».
 - Les auteurs, coauteurs ou complices du vol du véhicule,
-- Les préposés de l’assuré durant leur service lorsque l’accident sur vient dans un lieu non ouvert à la circulation publique.
+- Les préposés de l’assuré durant leur service lorsque l’accident survient dans un lieu non ouvert à la circulation publique.
 ! Les dommages subis par les biens suivants :
 - Les biens, animaux ou immeubles loués ou confiés à l’assuré,
 - Les marchandises et objets transportés (sauf extension au contenu 

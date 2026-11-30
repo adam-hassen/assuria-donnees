@@ -416,7 +416,7 @@ d’une réclamation.
 • un ensemble de faits dommageables ayant la même cause 
 technique est assimilé à un fait dommageable unique.
 Souscripteur (preneur d’assurance)
-La personne désignée sous ce nom aux Dispositions Particulières ou toute personne qui lui serait substituée par ac cord des parties ou du fait du décès du Souscripteur précédent.
+La personne désignée sous ce nom aux Dispositions Particulières ou toute personne qui lui serait substituée par accord des parties ou du fait du décès du Souscripteur précédent.
 Tentative de vol
 On entend par tentative de vol, le commencement d’exécution d’un vol du véhicule assuré interrompu pour une cause 
 indépendante de son auteur, déclaré aux AUTORITÉS de 
@@ -435,7 +435,7 @@ Prix d’un véhicule similaire sur le marché de l’occasion, déterminé par 
 de toutes les caractéristiques du véhicule, de son état d’entretien et d’usure.
 Véhicule assuré
 Le véhicule désigné aux Dispositions Particulières, d’un 
-poids total en charge inférieur ou égal à 3,5 tonnes ; y compris le système de protection antivol mécanique ou élec tronique dont il est éventuellement équipé, et ses éléments 
+poids total en charge inférieur ou égal à 3,5 tonnes ; y compris le système de protection antivol mécanique ou électronique dont il est éventuellement équipé, et ses éléments 
 d’équipement obligatoires, ainsi que ses équipements optionnels figurant au catalogue du constructeur ou de l’importateur. Le véhicule assuré doit être strictement de série 
 courante avec le moteur standard du constructeur et ne 
 pas avoir subi de transformations ou modifications, notamment en ce qui concerne sa puissance.
@@ -507,7 +507,7 @@ substances.
 La garantie ainsi définie répond aux prescriptions du Titre 
 1er du livre II du Code des Assurances portant obligation 
 d’assurance en matière de circulation de véhicules terrestres à moteur.
-Toutefois, cette garantie ne couvre pas les sinistres survenant lorsque le véhicule assuré est utilisé pour effec tuer des travaux de quelque nature que ce soit, qu’il soit 
+Toutefois, cette garantie ne couvre pas les sinistres survenant lorsque le véhicule assuré est utilisé pour effectuer des travaux de quelque nature que ce soit, qu’il soit 
 à poste fixe ou non.
 En cas de VOL du véhicule assuré, la garantie Responsabilité Civile, pour les sinistres dans lesquels le véhicule volé est 
 impliqué, cessera de produire ses effets :
@@ -554,7 +554,7 @@ occasionné des dommages à d’autres parties du véhicule ;
 • les dommages causés par : hautes eaux et inondations 
 par débordement de cours d’eau naturel ou canalisé ou par 
 refoulement d’égout, éboulements de rochers, chutes de 
-pierres, glissements de terrain, avalanches et grêle, à l’ex clusion de tout autre cataclysme ;
+pierres, glissements de terrain, avalanches et grêle, à l’exclusion de tout autre cataclysme ;
 • les dommages éprouvés en cours de transport par terre, 
 par eau ou air, entre les pays où la présente assurance est 
 valable, y compris au cours des opérations de chargement 
@@ -616,7 +616,7 @@ ampoules de phares si seules celles-ci sont endommagées ;
 • aux feux arrières et clignotants.
 5.4. Vol (risque E)
 La garantie vol peut être subordonnée pour certains véhicules au marquage de toutes leurs glaces et à la présence 
-d’un système de protection antivol (mécanique ou élec tronique), selon des procédés et des systèmes agréés par 
+d’un système de protection antivol (mécanique ou électronique), selon des procédés et des systèmes agréés par 
 la Compagnie.
 Si tel est le cas, les conditions de ce marquage et de cette 
 protection antivol sont indiquées dans des clauses jointes 
@@ -635,7 +635,7 @@ vol du contenu, des accessoires - de série ou non - ou des
 éléments du véhicule, il sera fait application d’une franchise 
 spécifique correspondant à 10 % du montant des dommages (avec un minimum de 76 euros et un maximum de
 230 euros) ne se cumulant pas avec la franchise éventuellement stipulée aux Dispositions Particulières.
-• les frais engagés par l’Assuré, légitimement ou avec l’ac cord de la Compagnie, pour la récupération du véhicule.
+• les frais engagés par l’Assuré, légitimement ou avec l’accord de la Compagnie, pour la récupération du véhicule.
 On entend par tentative de vol, le commencement d’exécution d’un vol du véhicule assuré interrompu pour une cause 
 indépendante de son auteur, déclarée aux autorités de police ou de gendarmerie et attestée par le récépissé de dépôt de plainte délivré par ces dernières.
 La tentative de vol ou le vol sont établis dès lors qu’est réuni un faisceau d’indices sérieux rendant vraisemblable la 
@@ -663,7 +663,7 @@ Si cette extension est accordée, la Compagnie garantit également, dans la mêm
 lorsqu’ils sont volés seuls, par effraction caractérisée du véhicule assuré.
 Les vols commis à l’intérieur des véhicules bachés ou décapotables sont toutefois formellement exclus.
 EN CAS DE VOL DU CONTENU DU VéHICULE ASSURé 
-COMMIS PAR EffRACTION DANS UN VéHICULE STA TIONNE SUR LA VOIE PUBLIQUE OU SUR UN PARKING 
+COMMIS PAR EffRACTION DANS UN VéHICULE STATIONNE SUR LA VOIE PUBLIQUE OU SUR UN PARKING 
 ExTéRIEUR ENTRE 21 HEURES ET 7 HEURES DU MATIN, 
 LE PLAfOND DE LA GARANTIE SERA RéDUIT DE MOITIé.
 5.5. Incendie - Explosion - Tempête (risque f)
@@ -677,7 +677,7 @@ constructeur, lorsque ces dommages résultent de l’un des
 8
 Réf GSA09AU01B - 12/2020
 chute de la foudre, explosion, tempête, ouragan, cyclone, 
-à l’exclusion de toute explosion occasionnée par tout ex plosif transporté dans le véhicule assuré.
+à l’exclusion de toute explosion occasionnée par tout explosif transporté dans le véhicule assuré.
 Par « tempête, ouragan, cyclone » il faut entendre un phénomène dont l’intensité est tel qu’il détruit ou endommage 
 un certain nombre de bâtiments de bonne construction 
 dans un rayon de 5 km. Ce phénomène doit être certifié 
@@ -785,7 +785,7 @@ Article 6 - Défense pénale et recours suite à un accident
 (risque G)
 6.1. Objet de la garantie
 La Compagnie s’engage :
-a) à réclamer, soit à l’amiable, soit devant toute juridic tion, la réparation pécuniaire des préjudices corporels et 
+a) à réclamer, soit à l’amiable, soit devant toute juridiction, la réparation pécuniaire des préjudices corporels et 
 matériels - pour autant qu’ils soient supérieurs à 500 euros hors TVA - subis par l’Assuré et les personnes transportées dans le véhicule assuré, à la suite d’un accident 
 imputable à un tiers, survenu en utilisant ledit véhicule, 
 que celui-ci soit en circulation ou en stationnement, 
@@ -851,7 +851,7 @@ Tribunal de Grande Instance :
 • Jugement avant dire droit...........................................400 euros
 • Jugement sur le fond....................................................460 euros
 • Référé..................................................................................400 euros
-Tribunal de Police (Contravention de 5 ème Classe blessures 
+Tribunal de Police (Contravention de 5ème Classe blessures 
 involontaires inférieures à 3 mois)
 • Défense pénale................................................................400 euros
 • Défense pénale et civile...............................................460 euros
@@ -873,7 +873,7 @@ Réf GSA09AU01B - 12/2020
 TITRE III : ExCLUSIONS
 Article 7 – Exclusions s’appliquant à la garantie de responsabilité civile (risque A)
 7.1. Exclusions ne dispensant pas l’Assuré de l’obligation 
-d’assurance pour les risques qui sont ainsi exclus et aux quels il lui appartient, sous peine d’encourir les pénalités 
+d’assurance pour les risques qui sont ainsi exclus et auxquels il lui appartient, sous peine d’encourir les pénalités 
 prévues par l’article L 211-8 du Code des assurances, de ne 
 pas s’exposer sans assurance préalable.
 Sont exclus :
@@ -1058,7 +1058,7 @@ l’électricité, sont exclus :
 le véhicule assuré, sauf si leur garantie contre l’incendie 
 est prévue aux Dispositions Particulières ;
 - les dommages subis par les batteries d’accumulateurs, 
-lampes, fusibles et résistances chauffantes, tubes élec triques et cristaux semi-conducteurs équipant notamment, les appareils radio de bord et les autres appareils 
+lampes, fusibles et résistances chauffantes, tubes électriques et cristaux semi-conducteurs équipant notamment, les appareils radio de bord et les autres appareils 
 électroniques montés sur le véhicule, ainsi que ceux dus 
 à l’usure, au bris de machine, à un dysfonctionnement 
 mécanique quelconque de l’objet sinistré ou à un défaut 
@@ -1153,7 +1153,7 @@ suivent la date de l’événement et prend effet un mois après
 notification à l’autre partie.
 Lorsque cet événement est constitué ou constaté par une 
 décision juridictionnelle ou lorsqu’il ne peut en être déduit 
-d’effets juridiques qu’après une homologation ou un exequatur, la date retenue est celle à laquelle cet acte juridic tionnel est passé en force de chose jugée.
+d’effets juridiques qu’après une homologation ou un exequatur, la date retenue est celle à laquelle cet acte juridictionnel est passé en force de chose jugée.
 11.2. Par l’héritier ou par la Compagnie :
 • en cas de transfert de propriété du véhicule assuré, par 
 suite de décès (article L 121-10 du Code des assurances).
@@ -1190,7 +1190,7 @@ En cas de résiliation à l’échéance ou de dénonciation de la
 tacite reconduction par l’Assureur, le délai de préavis est 
 fixé, pour l’Assureur, à deux mois (Article 3 de l’arrêté du 
 9 juin 1983 : “ Cette clause est applicable aux contrats en 
-cours, nonobstant toutes dispositions contraires ; elle ex clut toute autre disposition ayant pour effet de mettre fin 
+cours, nonobstant toutes dispositions contraires ; elle exclut toute autre disposition ayant pour effet de mettre fin 
 à la garantie de la responsabilité civile obligatoire après sinistre ”.)
 • En cas de liquidation judiciaire de l’entreprise (dans les 
 conditions de l’article L 326-12 du Code des assurances, la 
@@ -1251,7 +1251,7 @@ elle a été perçue d’avance. Toutefois, si la résiliation résulte
 du non paiement des primes, la Compagnie a droit à ladite
 portion de prime à titre d’indemnité.
 En cas de résiliation de plein droit suite à la perte totale du
-véhicule assuré résultant d’un événement garanti, la frac tion de prime correspondant à la garantie qui s’est exercée reste acquise à la Compagnie. Par contre, la fraction de 
+véhicule assuré résultant d’un événement garanti, la fraction de prime correspondant à la garantie qui s’est exercée reste acquise à la Compagnie. Par contre, la fraction de 
 prime correspondant aux garanties non mises en jeu par 
 le sinistre donnera lieu à remboursement pour la période 
 postérieure à la résiliation.
@@ -1484,7 +1484,7 @@ les conséquences d’un sinistre, l’Assuré sera déchu de son
 droit à la garantie pour ce sinistre.
 Article 18 - Sauvegarde des droits de la compagnie – Subrogation
 18.1. Dommages causés aux tiers
-Aucune reconnaissance de responsabilité, aucune transac tion intervenant en dehors de la Compagnie ne lui seront 
+Aucune reconnaissance de responsabilité, aucune transaction intervenant en dehors de la Compagnie ne lui seront 
 opposables.
 Toutefois, n’est pas considéré comme une reconnaissance 
 de responsabilité, l’aveu d’un fait matériel, ni le seul fait 
@@ -1634,7 +1634,7 @@ au préjudice qu’elle a subi.
 20.2. Expertise contradictoire liée aux garanties des dommages subis par le véhicule assuré
 En cas de contestation portant sur le montant de l’indemnité due, au titre de l’article 5 du présent contrat, chaque 
 partie nomme un expert.
-Si les experts ainsi nommés ne peuvent se mettre d’ac cord, ils s’adjoignent un troisième expert. Les trois experts 
+Si les experts ainsi nommés ne peuvent se mettre d’accord, ils s’adjoignent un troisième expert. Les trois experts 
 opèrent en commun à la majorité des voix.
 Faute par l’une des parties de nommer son expert ou faute 
 par les deux experts de s’entendre sur le choix du troisième, 
@@ -1725,7 +1725,7 @@ détails de la perte, numéro de référence de la police et documents supports�
 • Informations sur l’appareil couvert (marque, modèle, numéro de série, numéro d’immatriculation, numéro d’identification, date d’achat…)
 • ….
 Dans le cadre du traitement de ces données, nous pouvons 
-être amenés à collecter des données relatives aux infrac tions, condamnations et mesures de sûreté, au moment de 
+être amenés à collecter des données relatives aux infractions, condamnations et mesures de sûreté, au moment de 
 votre souscription au contrat d’assurance, en cours d’exécution de ce contrat ou dans le cadre de la gestion d’un 
 contentieux.
 Certains de nos produits peuvent impliquer le traitement 
@@ -1794,7 +1794,7 @@ Nationale de l’Informatique et des Libertés, à l’adresse suivante : CNIL �
 PARIS CEDEX 07. 
 Pour obtenir une copie de vos données personnelles que 
 nous détenons, pour plus de renseignements ou pour exercer vos droits relatifs à vos données personnelles, veuillez 
-nous contacter à l’adresse ou courriel indiqué dans la sec tion ci-dessous.
+nous contacter à l’adresse ou courriel indiqué dans la section ci-dessous.
 Nous contacter
 Pour toute question ou renseignement relatif à l’utilisation 
 de vos données personnelles, ou pour exercer vos droits 

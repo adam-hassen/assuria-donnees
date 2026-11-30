@@ -3,13 +3,9 @@ UnipolSai Assicurazioni S.p.A. - Via Stalingrado, 45 - 40128 Bologna - www.unipo
 Gentile Cliente
 alleghiamo i seguenti documenti:
 - DIP DANNI (Documento informativo precontrattuale danni)
--
- DIP A
-GGIUNTIVO R.C. AUTO (Documento informativo precontrattuale aggiuntivo
+- DIP AGGIUNTIVO R.C. AUTO (Documento informativo precontrattuale aggiuntivo
 per i prodotti assicurativi R.C. Auto)
--
- CONDIZIONI DI A
-SSICURAZIONE comprensive di Definizioni
+- CONDIZIONI DI ASSICURAZIONE comprensive di Definizioni
 - INFORMATIVA PRIVACY
 UNIPOLSAI CONTRATTO BASE RCA
 Autovetture
@@ -302,7 +298,7 @@ UnipolSai, nel caso in cui la denuncia di sinistro sia completa e pervenga nei t
 richieste, ha l’obbligo di formulare l’offerta di risarcimento entro i seguenti termini:
 1. se il sinistro rientra nella procedura del “Risarcimento Diretto”:
 - 60 giorni dal pervenimento della richiesta per i danni alle cose o al veicolo. Tale termine si 
-riduce a 30 giorni se entrambi i conducenti dei veicoli coinvolti hanno sottoscritto congiun tamente il Modello di Constatazione amichevole di incidente/Denuncia di sinistro;
+riduce a 30 giorni se entrambi i conducenti dei veicoli coinvolti hanno sottoscritto congiuntamente il Modello di Constatazione amichevole di incidente/Denuncia di sinistro;
 - 90 giorni per i danni al conducente con invalidità permanente non superiore al 9%.
 UnipolSai provvederà al pagamento della somma offerta entro 15 giorni dal ricevimento 
 dell’accettazione o della non accettazione del danneggiato o in caso di sua mancata risposta. Negli 
@@ -478,7 +474,7 @@ Nel testo che segue si intendono:
 • per «Codice»: il codice delle assicurazioni private di cui al decreto legislativo 7 settembre 2005, n. 209 e 
 successive modificazioni;
 • per «Codice della strada»: il decreto legislativo 30 aprile 1992, n. 285, e successive modificazioni;
-• per « r.c. auto »: assicurazione obbligatoria della responsabilita’ civile derivante dalla circolazione dei 
+• per «r.c. auto»: assicurazione obbligatoria della responsabilita’ civile derivante dalla circolazione dei 
 veicoli a motore;
 • per «Impresa»: UnipolSai Assicurazioni S.p.A., vale a dire la Compagnia di Assicurazioni che presta le 
 garanzie stabilite nel contratto;
@@ -502,14 +498,14 @@ articolo 91 del Codice della strada di cui al decreto legislativo 30 aprile 1992
 danni subiti a seguito di incidente. Non sono Terzi danneggiati e non hanno diritto al risarcimento dei 
 danni: il conducente responsabile dell’incidente e, per i soli danni alle cose, i soggetti previsti dall’art. 129 
 del Codice;
-• per « Carta Verde »: il certificato internazionale di assicurazione, con cui l’Impresa estende agli Stati 
+• per «Carta Verde»: il certificato internazionale di assicurazione, con cui l’Impresa estende agli Stati 
 indicati, le cui sigle non siano barrate, l’assicurazione r.c. auto prestata con il contratto;
 • per «Veicolo»: il veicolo indicato in polizza;
-• per « Aree equiparate alle strade di uso pubblico »: le aree di proprieta’ di soggetti pubblici o privati 
+• per «Aree equiparate alle strade di uso pubblico»: le aree di proprieta’ di soggetti pubblici o privati 
 cui puo’ accedere una molteplicita’ di veicoli, persone e animali quali, a titolo di esempio, le stazioni 
 di servizio, i parcheggi dei supermercati, i cantieri aperti al pubblico, i parcheggi dei terminal o delle 
 imprese di logistica;
-• per «Aree private »: le aree di proprieta’ di soggetti pubblici o privati cui possono accedere soltanto i 
+• per «Aree private»: le aree di proprieta’ di soggetti pubblici o privati cui possono accedere soltanto i 
 veicoli autorizzati, quali, a titolo di esempio, cantieri recintati, garage e cortili;
 DEFINIZIONI
 
@@ -524,13 +520,13 @@ l’osservazione di eventuali sinistri, e cosi’ distinto: a) periodo iniziale:
 del contratto r.c. auto e termina sessanta giorni prima della scadenza del periodo di assicurazione 
 corrispondente alla prima annualita’ intera di premio; b) periodo successivo: ha durata di dodici mesi e 
 decorre dalla scadenza del periodo precedente;
-• per «Classe di merito CU »: la classe di merito di conversione universale, spettante al veicolo secondo 
+• per «Classe di merito CU»: la classe di merito di conversione universale, spettante al veicolo secondo 
 i «criteri di individuazione della classe di merito di conversione universale» previsti dal regolamento 
 ISVAP n. 9/2015 e successive modificazioni, indicati nell’eventuale documentazione informativa richiesta 
 dalla legge;
-• per «Massimali minimi obbligatori di legge »: i limiti minimi della copertura assicurativa del Contratto 
+• per «Massimali minimi obbligatori di legge»: i limiti minimi della copertura assicurativa del Contratto 
 Base r. comma auto stabiliti dall’art.128 del Codice;
-• per « Aggravamento del rischio »: mutamenti che aggravano il rischio secondo quanto previsto 
+• per «Aggravamento del rischio»: mutamenti che aggravano il rischio secondo quanto previsto 
 dall’articolo 1898 del codice civile.
 DEFINIZIONI
 
@@ -736,7 +732,7 @@ I criteri di determinazione della classe di merito di assegnazione interna Unipo
 - in caso di prima immatricolazione del veicolo, di voltura al PRA, o di prima registrazione nell’Archivio 
 Nazionale dei veicoli, al contratto si applica la classe di merito interna UnipolSai 14 (salvo quanto 
 espressamente indicato all’Art. 14.3 delle Condizioni di assicurazione);
-- in presenza di un’attestazione in corso di validità relativa ad un contratto di altra compagnia , il nuovo 
+- in presenza di un’attestazione in corso di validità relativa ad un contratto di altra compagnia, il nuovo 
 contratto viene assegnato alla classe di merito interna UnipolSai determinata dall’applicazione della 
 tariffa e delle tabelle di corrispondenza in vigore al momento della stipulazione del contratto;
 - in presenza di un’attestazione UnipolSai in corso di validità
@@ -951,7 +947,7 @@ Si tratta di dati personali (come, ad esempio, nome, cognome, residenza, data e 
 recapito telefonico fisso e cellulare e indirizzo di posta elettronica, coordinate bancarie, sinistri con altre 
 Compagnie, informazioni socio-economiche quali dati reddituali, proprietà di beni immobili e mobili 
 registrati, informazioni sulla Sua eventuale attività d’impresa, informazioni sull’affidabilità creditizia) 
-che Lei stesso o altri soggetti (1) ci fornite; tra questi ci possono essere anche categorie particolari di dati 
+che Lei stesso o altri soggetti(1) ci fornite; tra questi ci possono essere anche categorie particolari di dati 
 personali(2), ove necessari per fornirLe i citati servizi e/o prodotti assicurativi. 
 PERCHÉ LE CHIEDIAMO I DATI
 I Suoi dati saranno utilizzati dalla nostra Società per finalità strettamente connesse all’attività assicurativa, 
@@ -965,7 +961,7 @@ In relazione alle finalità di cui al punto (i), il trattamento dei Suoi dati ri
 l’esecuzione delle attività precontrattuali da Lei richieste (tra cui il rilascio del preventivo e la quantificazione 
 del premio), nonché per il perfezionamento ed esecuzione del contratto assicurativo(3), sia per l’adempimento 
 dei collegati obblighi legali e normativi previsti in ambito assicurativo, ivi incluse le disposizioni impartite da 
-soggetti pubblici quali l’Autorità Giudiziaria o le Autorità di vigilanza (4). Il trattamento dei Suoi dati è inoltre 
+soggetti pubblici quali l’Autorità Giudiziaria o le Autorità di vigilanza(4). Il trattamento dei Suoi dati è inoltre 
 necessario per il perseguimento, da parte della nostra Società, delle altre Società del nostro Gruppo e dei 
 terzi destinatari nell’ambito della catena assicurativa (si veda nota 7), dei legittimi interessi correlati allo 
 svolgimento delle attività relative alle finalità di cui ai punti (ii), (iii) e (iv). Potremo invece trattare eventuali 
@@ -997,7 +993,7 @@ A CHI COMUNICHIAMO I SUOI DATI
 strutture della nostra Società preposte alla fornitura dei prodotti e servizi assicurativi che La riguardano e 
 da soggetti esterni di nostra fiducia a cui affidiamo alcuni compiti di natura tecnica od organizzativa. Tali 
 soggetti operano quali responsabili del trattamento per nostro conto (6).
-I Suoi dati potranno essere comunicati ad altre società del Gruppo Unipol (7) a fini amministrativi interni e 
+I Suoi dati potranno essere comunicati ad altre società del Gruppo Unipol(7) a fini amministrativi interni e 
 per il perseguimento di legittimi interessi correlati allo svolgimento delle attività relative alle finalità di 
 ai predetti punti (ii), (iii) e (iv). Per specifiche esigenze di prevenzione ed accertamento delle frodi, i dati 
 potranno essere comunicati anche a società assicurative, non appartenenti al Gruppo, ove indispensabili 
@@ -1021,7 +1017,7 @@ privacy Le attribuisce altresì il diritto di richiedere la limitazione del trat
 presupposti, e l’opposizione al loro trattamento per motivi legati alla Sua situazione particolare, nonché il 
 diritto di revocare il Suo consenso prestato per le finalità di trattamento che lo richiedono (come l’utilizzo 
 di dati relativi alla salute), ferma restando la liceità del trattamento effettuato sino al momento della 
-revoca. Titolare del trattamento dei Suoi dati è UnipolSai Assicurazioni S.p.A. ( www.unipolsai.it) con sede 
+revoca. Titolare del trattamento dei Suoi dati è UnipolSai Assicurazioni S.p.A. (www.unipolsai.it) con sede 
 in Via Stalingrado 45 - 40128 Bologna. Il “Responsabile per la protezione dei dati” è a Sua disposizione per 
 ogni eventuale dubbio o chiarimento: a tale scopo potrà contattarlo presso l’indicata sede di UnipolSai 
 Assicurazioni S.p.A., al recapito privacy@unipolsai.it, oltre che per l’esercizio dei Suoi diritti, anche per 

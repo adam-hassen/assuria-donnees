@@ -448,7 +448,7 @@ Vandalisme
 Dommages causés volontairement par un tiers sans autre 
 motif que l’intention de détruire ou détériorer.
 Véhicule
-Véhicule terrestre à moteur de moins de 50 cm 3, commercialisés et homologués pour circuler en France : le véhicule 
+Véhicule terrestre à moteur de moins de 50 cm3, commercialisés et homologués pour circuler en France : le véhicule 
 est composé du modèle désigné aux dispositions particulières et des éléments prévus au catalogue du constructeur 
 et montés en série par ce dernier. Toute remorque ou semi-remorque construite en vue d’être attelée au véhicule 
 assuré.
@@ -543,7 +543,7 @@ ce qui concerne sa puissance.
 Les exclusions prévues aux 3 premiers alinéas de l’article 
 3 ne dispensent pas l’assuré de l’obligation d’assurance 
 pour les risques qui sont ainsi exclus et auxquels il lui appartient, sous peine d’encourir les pénalités prévues par 
-l’article L211-26 du Code des assurances, de ne pas s’ex poser sans assurance préalable.
+l’article L211-26 du Code des assurances, de ne pas s’exposer sans assurance préalable.
 Toutefois, même si ces conditions ne sont pas remplies, les 
 garanties restent acquises : A l’assuré en cas de vol, violence ou utilisation du véhicule à son insu.
 Au souscripteur ou au propriétaire du véhicule assuré en 
@@ -713,7 +713,7 @@ Article 10 : l’objet de la garantie
 L’assureur s’engage à fournir et à prendre en charge des 
 prestations en vue du règlement amiable ou judiciaire d’un 
 litige entrant dans le cadre de la garantie.
-Par litige, il convient d’entendre : toute situation conflic tuelle ou différend conduisant l’assuré à faire valoir un droit 
+Par litige, il convient d’entendre : toute situation conflictuelle ou différend conduisant l’assuré à faire valoir un droit 
 contesté ou non satisfait, ou à se défendre devant une juridiction répressive ou une commission administrative.
 Article 11 : l’etendue de la garantie
 1. Assurance défense
@@ -992,7 +992,7 @@ Ne sont pas garantis :
 confinement
 VOL
 Article 28 : étendue de la garantie
-L’assureur garantit, dans la limite de sa valeur à dire d’ex pert, les dommages résultant de la disparition ou de la 
+L’assureur garantit, dans la limite de sa valeur à dire d’expert, les dommages résultant de la disparition ou de la 
 détérioration du véhicule assuré, à la suite : du vol de ce 
 véhicule. D’une tentative de vol de ce véhicule, c’est à dire 
 commencement d’exécution d’un vol de ce véhicule (matérialisé par des traces de forcement de la direction) rendant 
@@ -1342,7 +1342,7 @@ informé de ces modifications par l’envoi de l’avis d’échéance.
 Si vous n’acceptez pas la majoration, vous pouvez, dans les 
 30 jours où elle a été portée à votre connaissance, résilier 
 votre contrat soit par lettre, soit par tout autre support durable adressée au siège de l’assureur, soit par déclaration 
-faite contre récépissé auprès de votre « Service produc tion, SOLLY AZAR 60 rue de la chaussée d’Antin 75439 
+faite contre récépissé auprès de votre « Service production, SOLLY AZAR 60 rue de la chaussée d’Antin 75439 
 Paris cedex 09 ». Celle-ci sera effective à réception par l’assureur.
 Votre garantie est maintenue aux conditions antérieures 
 jusqu’à la résiliation qui prend effet 1 mois après que vous 
@@ -1545,7 +1545,7 @@ dans les délais et formes précisés ci-dessus.
 Si le sinistre n’est pas déclaré dans les délais prévus, et si 
 l’assureur établit que ce retard lui a causé un préjudice, l’assureur est en droit d’appliquer une déchéance. Si les autres 
 obligations prévues cidessus ne sont pas respectées, l’assureur peut réclamer à l’assuré une indemnité proportionnée 
-au préjudice que ce manquement peut lui causer. Ces sanc tions ne sont pas applicables si le manquement est dû à un 
+au préjudice que ce manquement peut lui causer. Ces sanctions ne sont pas applicables si le manquement est dû à un 
 cas fortuit ou de force majeure. Si le souscripteur, l’assuré 
 ou l’ayant droit de l’un ou de l’autre, fait volontairement de 
 fausses déclarations sur la nature, les causes, circonstances 
@@ -1562,7 +1562,7 @@ défense de ses intérêts financiers. Si elle est reconnue responsable, l’ass
 L’assureur fait une offre, dans la limite de leurs droits, 
 aux personnes lésées ou à leurs héritiers et s’il y a lieu au 
 conjoint.
-Aucune reconnaissance de responsabilité, aucune transac tion faite en dehors de l’assureur ne lui est opposable.
+Aucune reconnaissance de responsabilité, aucune transaction faite en dehors de l’assureur ne lui est opposable.
 Lorsqu’il invoque une exception de garantie légale ou 
 contractuelle, l’assureur est néanmoins tenu de présenter 
 à la victime une offre d’indemnité telle que prévue aux articles 12 à 20 de la loi n° 85- 677 du 5 juillet 1985.
@@ -1822,7 +1822,7 @@ DG LPA_SOLLY_CYCLO – 02/2021
 méro de série, numéro d’immatriculation, numéro d’identification, date d’achat…)
 • ….
 Dans le cadre du traitement de ces données, nous pouvons 
-être amenés à collecter des données relatives aux infrac tions, condamnations et mesures de sûreté, au moment de 
+être amenés à collecter des données relatives aux infractions, condamnations et mesures de sûreté, au moment de 
 votre souscription au contrat d’assurance, en cours d’exécution de ce contrat ou dans le cadre de la gestion d’un 
 contentieux.
 Certains de nos produits peuvent impliquer le traitement 
@@ -1886,7 +1886,7 @@ Nationale de l’Informatique et des Libertés, à l’adresse suivante : CNIL �
 PARIS CEDEX 07. 
 Pour obtenir une copie de vos données personnelles que 
 nous détenons, pour plus de renseignements ou pour exercer vos droits relatifs à vos données personnelles, veuillez 
-nous contacter à l’adresse ou courriel indiqué dans la sec tion ci-dessous.
+nous contacter à l’adresse ou courriel indiqué dans la section ci-dessous.
 Nous contacter
 Pour toute question ou renseignement relatif à l’utilisation 
 de vos données personnelles, ou pour exercer vos droits 
@@ -2058,7 +2058,7 @@ couvrant le même risque. C’est la nouvelle garantie qui est
 mise en oeuvre, sauf si l’assuré avait connaissance du fait 
 dommageable au jour de la souscription de celle-ci, auquel 
 cas, c’est la garantie précédente qui intervient. Aussi, dès 
-lors qu’il n’y a pas d’interruption entre deux garanties suc cessives et que la réclamation est adressée à l’assuré ou à 
+lors qu’il n’y a pas d’interruption entre deux garanties successives et que la réclamation est adressée à l’assuré ou à 
 son assureur avant l’expiration du délai subséquent de la 
 garantie initiale, l’un des deux assureurs est nécessairement 
 compétent et prend en charge la réclamation. Lorsque la 

@@ -1128,7 +1128,7 @@ che non riporterà i sinistri rimborsati. La richiesta di rimborso non può
 essere esercitata in presenza della formula tariffaria con franchigia. 
 - Per rimborsare i sinistri gestiti in regime di “Risarcimento Diretto”, e per 
 conoscere l’importo liquidato, il contraente deve rivolgersi alla CONSAP 
-- Via Yser 14, 00198 Roma ( www.consap.it) direttamente o delegando il 
+- Via Yser 14, 00198 Roma (www.consap.it) direttamente o delegando il 
 distributore che ha in carico il contratto di assicurazione.
 
 ===== page 29 =====
@@ -1444,7 +1444,7 @@ Che cosa sono i box di consultazione?
 I box di consultazione sono degli appositi spazi contrassegnati da simboli, facilmente individuabili 
 all’interno delle condizioni contrattuali. In essi sono indicati: risposte in caso di dubbi o indicazioni 
 da seguire in caso di necessità 
-? , punti su cui porre particolare attenzione 
+ ? , punti su cui porre particolare attenzione 
  ! , recapiti a cui rivolgersi 
 . 
 E’ bene precisare che tali spazi non hanno alcun valore contrattuale ma ne costituiscono, in alcuni 
@@ -3275,7 +3275,7 @@ anche nel caso in cui vi sia mancanza di copertura delle linee telefoniche e/o d
 GSM/GPRS;
 g) nel caso di mancata trasmissione dell’allarme causata dall’assenza di campo della rete GPS/
 GSM/GPRS, la garanzia assicurativa sarà pienamente operante.
-In caso di Furto, Rapina e Appropriazione indebita, il Contraente/ Assicurato, conferisce alla 
+In caso di Furto, Rapina e Appropriazione indebita, il Contraente/Assicurato, conferisce alla 
 Società la facoltà di assumere direttamente dalla centrale, che gestisce direttamente il servizio 
 di localizzazione satellitare, ogni notizia necessaria per risalire al posizionamento del Veicolo 
 oggetto della garanzia prestata, mediante il monitoraggio delle relative movimentazioni e 
@@ -3433,7 +3433,7 @@ evento previsto dall’oggetto della garanzia;
 • dovuti a vizi di costruzione del Veicolo conosciuti dall’Assicurato. 
 Come assicura
 Art. 3.8.3 - Forma dell’Assicurazione
-L’Assicurazione è prestata “a primo rischio assoluto”, 15 senza l’applicazione della Regola 
+L’Assicurazione è prestata “a primo rischio assoluto”,15 senza l’applicazione della Regola 
 proporzionale e fino alla concorrenza della somma assicurata indicata in Polizza fermo il limite del 
 Valore commerciale del Veicolo, compresi gli Accessori aggiuntivi non di serie. 
 Dall’ammontare del Danno indennizzabile è detratto lo Scoperto, il minimo non indennizzabile o la 
@@ -6677,7 +6677,7 @@ Provider telematico mediante lettera o altri mezzi telematici.
 b) Se il Contraente ha rispettato tutte le condizioni di cui alla precedente lettera a), in caso di 
 Sinistro Rca avvenuto prima dell’attivazione di Unibox o, in caso di vendita/demolizione del 
 Veicolo, nel periodo intercorrente fra la data di smontaggio di Unibox e la consegna a Terzi 
-del Ve icolo stesso, la Società non effettuerà la Rivalsa prevista al punto 1 b) della successiva 
+del Veicolo stesso, la Società non effettuerà la Rivalsa prevista al punto 1 b) della successiva 
 lettera e).
 c) Qualora la Polizza venga sospesa per qualsiasi motivo, la rilevazione dei dati riferiti alle 
 percorrenze del Veicolo proseguirà sino allo smontaggio di Unibox. L’erogazione del servizio 
@@ -7609,7 +7609,7 @@ e salvo il pagamento del relativo Premio.
 Art. 8.2.9 - Documenti da presentare alla Società 
 Nel caso in cui il Sinistro abbia interessato le garanzie Furto e Rapina o Eventi Sociopolitici, 
 l’Assicurato dovrà sempre produrre copia autentica della denuncia (denuncia-querela nel caso 
-di Appropriazione indebita) presentata all’Autorità; in caso di “Danno Totale” , ovvero di Furto o 
+di Appropriazione indebita) presentata all’Autorità; in caso di “Danno Totale”, ovvero di Furto o 
 Rapina o Appropriazione indebita senza ritrovamento del Veicolo, andranno altresì prodotte la 
 dichiarazione di perdita di possesso e l’estratto cronologico del Veicolo, oppure, in sostituzione, il 
 certificato di proprietà del Veicolo ed il relativo certificato dello stato giuridico attuale, rilasciati 
@@ -8853,8 +8853,8 @@ Si tratta di dati personali (come, ad esempio, nome, cognome, residenza, data e 
 professione, recapito telefonico fisso e cellulare e indirizzo di posta elettronica, coordinate 
 bancarie, Sinistri con altre Compagnie, informazioni socio-economiche quali dati reddituali, 
 proprietà di beni immobili e mobili registrati, informazioni sulla Sua eventuale attività d’impresa, 
-informazioni sull’affidabilità creditizia) che Lei stesso o altri soggetti (1) ci fornite; tra questi ci 
-possono essere anche categorie particolari di dati personali (2), ove necessari per fornirLe i citati 
+informazioni sull’affidabilità creditizia) che Lei stesso o altri soggetti(1) ci fornite; tra questi ci 
+possono essere anche categorie particolari di dati personali(2), ove necessari per fornirLe i citati 
 servizi e/o prodotti assicurativi.
 PERCHÉ LE CHIEDIAMO I DATI
 I Suoi dati saranno utilizzati dalla nostra Società per finalità strettamente connesse all’attività 
@@ -8902,7 +8902,7 @@ autorizzato delle strutture della nostra Società preposte alla fornitura dei pr
 assicurativi che La riguardano e da soggetti esterni di nostra fiducia a cui affidiamo alcuni compiti 
 di natura tecnica od organizzativa. Tali soggetti operano quali responsabili del trattamento per 
 nostro conto (6).
-I Suoi dati potranno essere comunicati ad altre società del Gruppo Unipol (7) a fini amministrativi 
+I Suoi dati potranno essere comunicati ad altre società del Gruppo Unipol(7) a fini amministrativi 
 interni e per il perseguimento di legittimi interessi correlati allo svolgimento delle attività 
 relative alle finalità di ai predetti punti (ii), (iii) e (iv). Per specifiche esigenze di prevenzione ed 
 accertamento delle frodi, i dati potranno essere comunicati anche a società assicurative, non 

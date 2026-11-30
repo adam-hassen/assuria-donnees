@@ -706,7 +706,7 @@ dell’indennizzo entro il termine di 15 giorni dalla data dell’atto di liquid
 definitivo.
 Premio Puoi effettuare il pagamento del premio, comprensivo di imposta e del contributo sanitario nazionale attraverso le 
 modalità descritte nel DIP Base.
-Rimborso Se trasferisci la proprietà del tuo veicolo (lo vendi, lo cedi in conto vendita) oppure lo rottami, lo demolisci, lo esporti definiti vamente all’estero e decidi di non sostituirlo con un altro veicolo, oppure nel caso in cui ti sia stato rubato, QUIXA ti restituirà 
+Rimborso Se trasferisci la proprietà del tuo veicolo (lo vendi, lo cedi in conto vendita) oppure lo rottami, lo demolisci, lo esporti definitivamente all’estero e decidi di non sostituirlo con un altro veicolo, oppure nel caso in cui ti sia stato rubato, QUIXA ti restituirà 
 la parte di premio R.C. Auto pagata e non goduta, al netto dell’imposta e del contributo al servizio sanitario nazionale.
 Se ci ripensi entro 14 giorni dalla data di decorrenza della polizza (diritto di recesso), l’impresa è tenuta a rimborsarti il premio 
 per il periodo di rischio non corso al netto dell’imposta e del contributo al Servizio Sanitario Nazionale.
@@ -2851,11 +2851,11 @@ a) Finalità assicurativa1
 Per svolgere adeguatamente l’attività assicurativa (assunzione e gestione 
 dei rischi effettuati dall’impresa di assicurazione) e gestire il rapporto 
 assicurativo, QUIXA ha la necessità di trattare i dati personali a lei riferiti 
-(dati già acquisiti, forniti direttamente da lei o da altri soggetti 2), anche 
+(dati già acquisiti, forniti direttamente da lei o da altri soggetti2), anche 
 mediante la consultazione di banche dati legittimamente accessibili 
 (es. sistemi di informazioni creditizie, utili per verificare il possesso di 
 requisiti specifici richiesti dalle compagnie per l’accesso ad agevolazioni 
-e vantaggi, quali la rateizzazione del premio) e dispositivi tecnologici 3 
+e vantaggi, quali la rateizzazione del premio) e dispositivi tecnologici3 
 e/o dati ancora da acquisire, alcuni dei quali ci debbono essere forniti da 
 lei o da terzi per obbligo di legge4). 
 Per questa finalità, QUIXA utilizzerà i suoi dati personali nell’ambito 
@@ -2895,7 +2895,7 @@ una polizza in scadenza.
 Per queste attività di trattamento non è richiesto il suo consenso, in 
 quanto tali operazioni sono strettamente necessarie per la fornitura di 
 servizi e/o prodotti assicurativi e/o prestazioni da parte di QUIXA e di 
-terzi a cui tali dati saranno comunicati 5.
+terzi a cui tali dati saranno comunicati5.
 Si precisa che, nel caso in cui lei abbia sottoscritto un contratto 
 assicurativo che prevede l’utilizzo della cd. “black Box”, per il trattamento 
 dei dati telematici non è richiesto il suo consenso, poiché lo stesso è 
@@ -2920,7 +2920,7 @@ che operano - in Italia o all’estero - come autonomi titolari, soggetti tutti
 così costituenti la c.d. “catena assicurativa”, in parte anche in funzione 
 meramente organizzativa.
 Il consenso che le chiediamo riguarda pertanto anche gli specifici 
-trattamenti e le comunicazioni all’interno della “catena assicurativa” 7 
+trattamenti e le comunicazioni all’interno della “catena assicurativa”7 
 effettuati dai predetti soggetti.
 Precisiamo che senza i suoi dati personali e sensibili non saremo in 
 grado di fornirle le prestazioni, i servizi e/o i prodotti assicurativi citati. 

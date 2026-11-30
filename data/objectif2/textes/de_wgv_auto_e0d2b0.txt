@@ -178,7 +178,7 @@ Absatz 6 Satz 4 Pflichtversicherungsgesetz).
  wesentliche Merkmale der Versicherungsleistung
 a) Die für das Versicherungsverhältnis geltenden Allgemeinen Versicherungsbedingungen einschließlich der Tarifbestimmungen 
 sowie die Angabe des auf den Vertrag anwendbaren Rechts.
-Für das Versicherungsverhältnis gelten die Allgemeinen Versiche rungsbedingungen für die Kraftfahrtversicherung (AKB) sowie die 
+Für das Versicherungsverhältnis gelten die Allgemeinen Versicherungsbedingungen für die Kraftfahrtversicherung (AKB) sowie die 
 vereinbarten besonderen Bedingungen und Klauseln.
 Auf den Vertrag findet das Recht der Bundesrepublik Deutschland 
 Anwendung.
@@ -190,7 +190,7 @@ Beschreibungen des Versicherungsumfangs.
 aller Steuern und sonstigen Preisbestandteile, 
  zusätzliche Kosten
 Die Angaben zur Beitragshöhe und die Zahlungsperiode ergeben 
-sich aus dem Antrag bzw. der Tarifauskunft. Die gesetzliche Versi cherungsteuer ist in den Beiträgen enthalten.
+sich aus dem Antrag bzw. der Tarifauskunft. Die gesetzliche Versicherungsteuer ist in den Beiträgen enthalten.
 Nebengebühren und Kosten werden nicht erhoben.
 Für die Benutzung von Fernkommunikationsmitteln entstehen Ihnen 
 lediglich Kosten in Höhe der üblichen Grundtarife.
@@ -209,7 +209,7 @@ zum jeweils ersten eines Monats monatlich im Voraus.
 den Beitrag von Ihrem Konto mittels Lastschrift ein, ansonsten müssen Sie den Beitrag überweisen.
 7. Befristung der Gültigkeitsdauer der zur Verfügung 
  gestellten Informationen
-Die Gültigkeitsdauer der vorliegend zur Verfügung gestellten Infor mationen beträgt vier Wochen.
+Die Gültigkeitsdauer der vorliegend zur Verfügung gestellten Informationen beträgt vier Wochen.
 8. Angaben darüber, wie der Vertrag zustande kommt
 Der Vertrag kommt zustande durch den Antrag des Versicherungsnehmers und die Übersendung des Versicherungsscheins durch den 
 Versicherer.
@@ -232,7 +232,7 @@ Die Widerrufsfrist beginnt, nachdem Ihnen
 ▪ das Informationsblatt zu Versicherungsprodukten,
 ▪ und die weiteren in Abschnitt 2 aufgeführten Informationen
 jeweils in Textform zugegangen sind.
-Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Ab sendung des Widerrufs. Der Widerruf ist zu richten an:
+Zur Wahrung der Widerrufsfrist genügt die rechtzeitige Absendung des Widerrufs. Der Widerruf ist zu richten an:
 Wenn Sie Angehöriger des öffentlichen Dienstes in Württemberg 
 sind, Württembergische Gemeinde-Versicherung a.G., Tübinger 
 Straße 55, 70178 Stuttgart, Fax: 0711 1695-1100, E-Mail: 
@@ -244,7 +244,7 @@ eine Eingangsbestätigung mit Informationen zum Inhalt der
 Widerrufserklärung sowie dem Datum und der Uhrzeit ihres 
 Eingangs.
 Widerrufsfolgen
-Beginnt der Versicherungsschutz vor dem Ende der Widerrufsfrist, endet im Falle eines wirksamen Widerrufs der Ver sicherungsschutz und der Versicherer hat Ihnen nur den auf 
+Beginnt der Versicherungsschutz vor dem Ende der Widerrufsfrist, endet im Falle eines wirksamen Widerrufs der Versicherungsschutz und der Versicherer hat Ihnen nur den auf 
 die Zeit nach dem Zugang der Widerrufserklärung entfallenden Teil der Prämien zurückzugewähren. Den Teil der Prämie, 
 der auf die Zeit bis zum Zugang der Widerrufserklärung entfällt, darf der Versicherer in diesem Fall einbehalten; dabei 
 handelt es sich um einen Betrag in Höhe von
@@ -283,7 +283,7 @@ die Möglichkeit einer Beschwerde bei dieser Aufsichtsbehörde.
 Ende der Widerrufsbelehrung
 10. Angaben zur Laufzeit und gegebenenfalls zur 
  Mindestlaufzeit des Vertrages
-Der Vertrag hat eine Laufzeit bis zum 31.12. des laufenden Kalen derjahres, 24.00 Uhr. Er verlängert sich mit Ablauf der Vertragszeit 
+Der Vertrag hat eine Laufzeit bis zum 31.12. des laufenden Kalenderjahres, 24.00 Uhr. Er verlängert sich mit Ablauf der Vertragszeit 
 jeweils um ein Jahr, wenn nicht einen Monat vor dem jeweiligen Ablauf dem Ver sicherer eine Kündigung in Textform (z.B. Brief, Fax oder 
 E-Mail) bzw. dem Versicherungsnehmer eine schriftliche Kündigung 
 zugegangen ist.
@@ -310,7 +310,7 @@ oder gewöhnlicher Aufenthalt zum Zeitpunkt der Klageerhebung nicht
 bekannt ist, gilt das Gericht als vereinbart, das für unseren Geschäftssitz zuständig ist.
 14. Kommunikation während der Laufzeit des 
  Vertrages
- Die Vertragsbedingungen und Vorabinformationen werden in deut scher Sprache mitgeteilt; die Kommunikation während der Laufzeit 
+ Die Vertragsbedingungen und Vorabinformationen werden in deutscher Sprache mitgeteilt; die Kommunikation während der Laufzeit 
 des Vertrages wird in deutscher Sprache geführt.
 15. Außergerichtliches Beschwerde- und Rechtsbehelfs verfahren
 Sie haben Zugang zu einem außergerichtlichen Streitschlichtungsverfahren bei der Verbraucherschlichtungsstelle
@@ -340,7 +340,7 @@ der Abgabe der Widerrufserklärung.
 Besondere Hinweise
 Wenn Sie Ihr Widerrufsrecht nicht ausüben, sind Sie an den 
 Vertrag gebunden. 
-Ihr Widerrufsrecht erlischt, wenn der Vertrag auf Ihren aus drücklichen Wunsch sowohl von Ihnen als auch vom Versicherer vollständig erfüllt ist, bevor Sie Ihr Widerrufsrecht 
+Ihr Widerrufsrecht erlischt, wenn der Vertrag auf Ihren ausdrücklichen Wunsch sowohl von Ihnen als auch vom Versicherer vollständig erfüllt ist, bevor Sie Ihr Widerrufsrecht 
 ausgeübt haben. 
 Ihr Widerrufsrecht erlischt spätestens zwölf Monate und 
 14 Tage nach dem Vertragsschluss.
@@ -429,7 +429,7 @@ groben Fahrlässigkeit  
 Gegen Beitragszuschlag können Sie für Ihren Pkw, Ihr Kraftrad oder 
 Ihr Campingfahrzeug für die Kfz-Haftpflicht- und – sofern vereinbart – 
 für die Vollkaskoversicherung einen Rabattschutz abschließen.
-Ein Schaden pro Jahr ist frei. Trotz dieses Schadens wird Ihr Schadenfreiheitsrabatt im Folgejahr in die nächst günstigere Schaden freiheitsklasse weitergestuft.
+Ein Schaden pro Jahr ist frei. Trotz dieses Schadens wird Ihr Schadenfreiheitsrabatt im Folgejahr in die nächst günstigere Schadenfreiheitsklasse weitergestuft.
 Voraussetzung für den Abschluss des Rabattschutzes ist, dass sich 
 Ihr Vertrag mindestens in der Schadenfreiheitsklasse 4 befindet. Sondereinstufungen werden hierbei nicht berücksichtigt. Im Falle eines 
 Wechsels der Versicherung verfällt der Rabattschutz. Bei der neuen 
@@ -512,7 +512,7 @@ hinaus hat sich unser Unternehmen auf die „Verhaltensregeln für
 den Umgang mit personenbezogenen Daten durch die deutsche Versicherungswirtschaft“ (Code of Conduct) verpflichtet, die die oben 
 genannten Gesetze für die Versicherungswirtschaft präzisieren. Diese können Sie im Internet unter www.wgv.de/datenschutz abrufen.
 Stellen Sie einen Antrag auf Versicherungsschutz, benötigen wir die 
-von Ihnen hierbei gemachten Angaben für den Abschluss des Ver trags und zur Einschätzung des von uns zu übernehmenden Risikos. 
+von Ihnen hierbei gemachten Angaben für den Abschluss des Vertrags und zur Einschätzung des von uns zu übernehmenden Risikos. 
 Kommt der Versicherungsvertrag zustande, verarbeiten wir diese 
 Daten zur Durchführung des Vertragsverhältnisses, z.B. zur Policierung oder Rechnungsstellung. Angaben zum Schaden benötigen wir 
 etwa, um prüfen zu können, ob ein Versicherungsfall eingetreten und 
@@ -522,7 +522,7 @@ sowie die Erbringung von Leistungen ist ohne die Verarbeitung
 Ihrer personenbezogenen Daten nicht möglich.
 Darüber hinaus benötigen wir Ihre personenbezogenen Daten zur 
 Erstellung von versicherungsspezifischen Statistiken, z.B. für die Entwicklung neuer Tarife oder zur Erfüllung aufsichtsrechtlicher Vorgaben. Die Daten aller mit den Unternehmen der WGV Versicherungsgruppe bestehenden Verträge nutzen wir für eine Betrachtung der 
-gesamten Kundenbeziehung, beispielsweise zur Beratung hinsichtlich einer Vertragsanpassung, -ergänzung, für Kulanzentscheidun gen oder für umfassende Auskunftserteilungen.
+gesamten Kundenbeziehung, beispielsweise zur Beratung hinsichtlich einer Vertragsanpassung, -ergänzung, für Kulanzentscheidungen oder für umfassende Auskunftserteilungen.
 Rechtsgrundlage für diese Verarbeitungen personenbezogener Daten für vorvertragliche und vertragliche Zwecke ist Artikel 6 Absatz 1 b 
 DSGVO. Soweit dafür besondere Kategorien personenbezogener 
 Daten (z.B. Ihre Gesundheitsdaten bei Abschluss eines Lebensversicherungsvertrags) erforderlich sind, holen wir Ihre Einwilligung nach 
@@ -552,7 +552,7 @@ sein, Ihre Vertrags- und ggf. Schadendaten an einen Rückversicherer
 zu übermitteln, damit dieser sich ein eigenes Bild über das Risiko 
 oder den Versicherungsfall machen kann. Darüber hinaus ist es möglich, dass der Rückversicherer unser Unternehmen aufgrund seiner 
 besonderen Sachkunde bei der Risiko- oder Leistungsprüfung sowie 
-bei der Bewertung von Verfahrensabläufen unterstützt. Wir übermitteln Ihre Daten an den Rückversicherer nur, soweit dies für die Er füllung unseres Versicherungsvertrags mit Ihnen erforderlich ist bzw. 
+bei der Bewertung von Verfahrensabläufen unterstützt. Wir übermitteln Ihre Daten an den Rückversicherer nur, soweit dies für die Erfüllung unseres Versicherungsvertrags mit Ihnen erforderlich ist bzw. 
 im zur Wahrung unserer berechtigten Interessen erforderlichen Umfang. Nähere Informationen zu den eingesetzten Rückversicherern 
 stellen wir Ihnen unter https://www.wgv.de/datenschutz zur Verfügung.
 Vermittler:
@@ -560,12 +560,12 @@ Soweit Sie hinsichtlich Ihrer Versicherungsverträge von einem Vermittler betreu
 und zur Durchführung des Vertrags benötigten Antrags-, Vertrags- 
 und Schadendaten. Auch übermittelt unser Unternehmen diese Daten 
 an die Sie betreuenden Vermittler, soweit diese die Informationen zu 
-Ihrer Betreuung und Beratung in Ihren Versicherungs- und Finanz dienstleistungsangelegenheiten benötigen.
+Ihrer Betreuung und Beratung in Ihren Versicherungs- und Finanzdienstleistungsangelegenheiten benötigen.
 Datenverarbeitung in der Unternehmensgruppe:
 Spezialisierte Unternehmen bzw. Bereiche unserer Unternehmensgruppe nehmen bestimmte Datenverarbeitungsaufgaben für die in 
 der Gruppe verbundenen Unternehmen zentral wahr. Soweit ein Versicherungsvertrag zwischen Ihnen und einem oder mehreren Unternehmen unserer Gruppe besteht, können Ihre Daten etwa zur zentralen Verwaltung von Anschriftendaten, für den telefonischen Kundenservice, zur Vertrags- und Leistungsbearbeitung, für In- und Exkasso oder zur gemeinsamen Postbearbeitung zentral durch ein Unternehmen der Gruppe verarbeitet werden. In unserer Dienstleisterliste finden Sie die Unternehmen, die an einer zentralisierten Datenverarbeitung teilnehmen.
 Externe Dienstleister:
-Wir bedienen uns zur Erfüllung unserer vertraglichen und gesetzli chen Pflichten zum Teil externer Dienstleister.
+Wir bedienen uns zur Erfüllung unserer vertraglichen und gesetzlichen Pflichten zum Teil externer Dienstleister.
 Eine Auflistung der von uns eingesetzten Auftragnehmer und Dienstleister, zu denen nicht nur vorübergehende Geschäftsbeziehungen 
 bestehen, können Sie in der jeweils aktuellen Version auf unserer 
 Internetseite unter 
@@ -584,7 +584,7 @@ gerne über die genannten Kontaktdaten zur Verfügung.
 Dauer der Datenspeicherung
 Wir löschen Ihre personenbezogenen Daten, sobald sie für die oben 
 genannten Zwecke nicht mehr erforderlich sind. Dabei kann es vorkommen, dass personenbezogene Daten für die Zeit aufbewahrt 
-werden, in der Ansprüche gegen unser Unternehmen geltend ge macht werden können (gesetzliche Verjährungsfrist von drei oder bis 
+werden, in der Ansprüche gegen unser Unternehmen geltend gemacht werden können (gesetzliche Verjährungsfrist von drei oder bis 
 zu dreißig Jahren). Zudem speichern wir Ihre personenbezogenen 
 Daten, soweit wir dazu gesetzlich verpflichtet sind. Entsprechende 
 Nachweis- und Aufbewahrungspflichten ergeben sich unter anderem 
@@ -595,7 +595,7 @@ Jahren.
 8
 Betroffenenrechte
 Sie können unter der oben genannten Adresse Auskunft über die zu 
-Ihrer Person gespeicherten Daten verlangen. Darüber hinaus kön nen Sie unter bestimmten Voraussetzungen die Berichtigung oder 
+Ihrer Person gespeicherten Daten verlangen. Darüber hinaus können Sie unter bestimmten Voraussetzungen die Berichtigung oder 
 die Löschung Ihrer Daten verlangen. Ihnen kann weiterhin ein Recht 
 auf Einschränkung der Verarbeitung Ihrer Daten sowie ein Recht auf 
 Herausgabe der von Ihnen bereitgestellten Daten in einem strukturierten, gängigen und maschinenlesbaren Format zustehen.
@@ -605,8 +605,8 @@ Verarbeiten wir Ihre Daten zur Wahrung berechtigter Interessen, können Sie dies
 sich aus Ihrer besonderen Situation Gründe ergeben, die gegen die Datenverarbeitung sprechen. 
 Beschwerderecht
 Sie haben die Möglichkeit, sich mit einer Beschwerde an den oben 
-genannten Datenschutzbeauftragten oder an eine Datenschutzaufsichtsbehörde zu wenden. Die für uns zuständige Datenschutzauf sichtsbehörde ist:
-Der Landesbeauftragte für den Datenschutz und die Informations freiheit Baden-Württemberg
+genannten Datenschutzbeauftragten oder an eine Datenschutzaufsichtsbehörde zu wenden. Die für uns zuständige Datenschutzaufsichtsbehörde ist:
+Der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg
 Lautenschlagerstraße 20
 70173 Stuttgart
 Telefon: 0711 615541-0
@@ -614,12 +614,12 @@ Telefax: 0711 615541-15
 E-Mail: poststelle@lfdi.bwl.de
 Hinweis- und Informationssystem der Versicherungswirtschaft
 Es besteht die Möglichkeit, dass wir bei Abschluss eines Versicherungsvertrags oder im Rahmen der Schadenbearbeitung Daten zum Versicherungsobjekt (Fahrzeugidentifikationsdaten oder Adresse des 
-Gebäudes) sowie Angaben zu Ihrer Person (Name, Vorname, Ge burtsdatum, Anschrift, frühere Anschriften) an die Besurance HIS 
+Gebäudes) sowie Angaben zu Ihrer Person (Name, Vorname, Geburtsdatum, Anschrift, frühere Anschriften) an die Besurance HIS 
 GmbH übermitteln (HIS-Anfrage). Die Besurance HIS GmbH überprüft anhand dieser Daten, ob zu Ihrer Person und/oder zu Ihrem 
 Versicherungsobjekt im „Hinweis- und Informationssystem der Versicherungswirtschaft“ (HIS) Informationen gespeichert sind, die auf 
-ein erhöhtes Risiko oder Unregelmäßigkeiten in einem Versiche rungsfall hindeuten können. Solche Informationen können nur auf grund einer früheren Meldung eines Versicherungsunternehmens an 
+ein erhöhtes Risiko oder Unregelmäßigkeiten in einem Versicherungsfall hindeuten können. Solche Informationen können nur aufgrund einer früheren Meldung eines Versicherungsunternehmens an 
 das HIS vorliegen (HIS-Einmeldung), über die Sie gegebenenfalls 
-von dem einmeldenden Versicherungsunternehmen gesondert in formiert worden sind. Daten, die aufgrund einer HIS-Einmeldung im 
+von dem einmeldenden Versicherungsunternehmen gesondert informiert worden sind. Daten, die aufgrund einer HIS-Einmeldung im 
 HIS gespeichert sind, werden von der Besurance HIS GmbH an uns, 
 das anfragende Versiche rungsunternehmen, übermittelt.
 Nähere Informationen zum HIS finden Sie auf den folgenden Internetseiten: https://besurance-his.de. Auf Wunsch übersenden wir Ihnen 
@@ -636,9 +636,9 @@ infoscore Consumer Data GmbH, Rheinstr. 99, 76532 Baden-Baden
 Grundlage dieser Bestimmungen dürfen nur erfolgen, soweit dies zur 
 Wahrnehmung berechtigter Interessen unseres Unternehmens oder 
 Dritter erforderlich ist und nicht die Interessen der Grundrechte und 
-Grundfreiheiten der betroffenen Person, die den Schutz personen bezogener Daten erfordern, überwiegen. Detaillierte Informationen 
+Grundfreiheiten der betroffenen Person, die den Schutz personenbezogener Daten erfordern, überwiegen. Detaillierte Informationen 
 zur infoscore Consumer Data GmbH im Sinne des Artikel 14 DSGVO, 
-das heißt Informationen zum Geschäftszweck, zu Zwecken der Datenspeicherung, zu den Datenempfängern, zum Selbstauskunfts recht, zum Anspruch auf Löschung oder Berichtigung etc. finden Sie 
+das heißt Informationen zum Geschäftszweck, zu Zwecken der Datenspeicherung, zu den Datenempfängern, zum Selbstauskunftsrecht, zum Anspruch auf Löschung oder Berichtigung etc. finden Sie 
 unter folgendem Link: https://finance.arvato.com/icdinfoblatt. 
 Auf Wunsch übersenden wir Ihnen diese auch per Post. Gerne können Sie mit uns hierzu unter der Telefonnummer 0711 1695-1500 
 Kontakt aufnehmen.
@@ -667,7 +667,7 @@ Welche vorvertraglichen Anzeigepflichten bestehen?
 Sie sind bis zur Abgabe Ihrer Vertragserklärung verpflichtet, alle Ihnen 
 bekannten gefahrerheblichen Umstände, nach denen wir in Textform 
 gefragt haben, wahrheitsgemäß und vollständig anzuzeigen. Wenn 
-wir nach Ihrer Vertragserklärung, aber vor Vertragsannahme in Textform nach gefahrerheblichen Umständen fragen, sind Sie auch in soweit zur Anzeige verpflichtet. 
+wir nach Ihrer Vertragserklärung, aber vor Vertragsannahme in Textform nach gefahrerheblichen Umständen fragen, sind Sie auch insoweit zur Anzeige verpflichtet. 
 Welche Folgen können eintreten, wenn eine 
  vorvertragliche Anzeigepflicht verletzt wird? 
 1. Rücktritt und Wegfall des Versicherungsschutzes
@@ -675,9 +675,9 @@ Verletzen Sie die vorvertragliche Anzeigepflicht, können wir vom Vertrag zurüc
 Vorsatz noch grobe Fahrlässigkeit vorliegt. 
 Bei grob fahrlässiger Verletzung der Anzeigepflicht haben wir kein 
 Rück trittsrecht, wenn wir den Vertrag auch bei Kenntnis der nicht 
-angezeigten Umstände, wenn auch zu anderen Bedingungen, ge schlossen hätten. 
+angezeigten Umstände, wenn auch zu anderen Bedingungen, geschlossen hätten. 
 Im Fall des Rücktritts besteht kein Versicherungsschutz. Erklären wir 
-den Rücktritt nach Eintritt des Versicherungsfalls, bleiben wir den noch zur Leistung verpflichtet, wenn Sie nachweisen, dass der nicht 
+den Rücktritt nach Eintritt des Versicherungsfalls, bleiben wir dennoch zur Leistung verpflichtet, wenn Sie nachweisen, dass der nicht 
 oder nicht richtig angegebene Umstand 
 – weder für den Eintritt oder die Feststellung des Versicherungsfalls 
 – noch für die Feststellung oder den Umfang unserer Leistungspflicht 
@@ -686,7 +686,7 @@ Anzeigepflicht arglistig verletzt haben.
 Bei einem Rücktritt steht uns der Teil des Beitrags zu, welcher der 
 bis zum Wirksamwerden der Rücktrittserklärung abgelaufenen Vertragszeit entspricht.
 2. Kündigung 
-Können wir nicht vom Vertrag zurücktreten, weil Sie die vorvertragliche Anzeigepflicht lediglich einfach fahrlässig oder schuldlos ver letzt haben, können wir den Vertrag unter Einhaltung einer Frist von 
+Können wir nicht vom Vertrag zurücktreten, weil Sie die vorvertragliche Anzeigepflicht lediglich einfach fahrlässig oder schuldlos verletzt haben, können wir den Vertrag unter Einhaltung einer Frist von 
 einem Monat kündigen.
 Unser Kündigungsrecht ist ausgeschlossen, wenn wir den Vertrag 
 auch bei Kenntnis der nicht angezeigten Umstände, wenn auch zu 
@@ -695,7 +695,7 @@ anderen Bedingungen, geschlossen hätten.
 Können wir nicht zurücktreten oder kündigen, weil wir den Vertrag 
 auch bei Kenntnis der nicht angezeigten Gefahrumstände, wenn 
 auch zu anderen Bedingungen, geschlossen hätten, werden die anderen Bedingungen auf unser Verlangen Vertragsbestandteil. Haben 
-Sie die Anzeigepflicht fahrlässig verletzt, werden die anderen Bedingungen rückwirkend Vertragsbestandteil. Haben Sie die Anzeige pflicht schuldlos verletzt, werden die anderen Bedingungen erst ab 
+Sie die Anzeigepflicht fahrlässig verletzt, werden die anderen Bedingungen rückwirkend Vertragsbestandteil. Haben Sie die Anzeigepflicht schuldlos verletzt, werden die anderen Bedingungen erst ab 
 der laufenden Versicherungsperio de Vertragsbestandteil. 
 Erhöht sich durch die Vertragsänderung der Beitrag um mehr als 
 10 Prozent oder schließen wir die Gefahrabsicherung für den nicht 
@@ -713,7 +713,7 @@ Wir können uns auf die Rechte zum Rücktritt, zur Kündigung oder
 zur Vertragsänderung nicht berufen, wenn wir den nicht angezeigten 
 Gefahr umstand oder die Unrichtigkeit der Anzeige kannten. 
 Unsere Rechte zum Rücktritt, zur Kündigung und zur Vertragsänderung erlöschen mit Ablauf von fünf Jahren nach Vertragsschluss. 
-Dies gilt nicht für Versicherungsfälle, die vor Ablauf dieser Frist eingetreten sind. Die Frist beträgt zehn Jahre, wenn Sie die Anzeige pflicht vorsätzlich oder arg listig verletzt haben. 
+Dies gilt nicht für Versicherungsfälle, die vor Ablauf dieser Frist eingetreten sind. Die Frist beträgt zehn Jahre, wenn Sie die Anzeigepflicht vorsätzlich oder arg listig verletzt haben. 
 5. Stellvertretung durch eine andere Person 
 Lassen Sie sich bei Abschluss des Vertrags durch eine andere Person vertreten, so sind bezüglich der Anzeigepflicht, des Rücktritts, 
 der Kündigung, der Vertragsänderung und der Ausschlussfrist für die 
@@ -946,11 +946,11 @@ Die Kfz-Versicherung umfasst je nach dem Inhalt des Versicherungsvertrags folgen
 In der Kfz-Haftpflichtversicherung ist mitversichert:
 – Kfz-Umweltschadenversicherung (A.7)
 Diese Versicherungen werden als jeweils rechtlich selbstständige 
-Verträge abgeschlossen. Ihrem Versicherungsschein können Sie entnehmen, welche Versicherungen Sie für Ihr Fahrzeug abgeschlos sen haben.
+Verträge abgeschlossen. Ihrem Versicherungsschein können Sie entnehmen, welche Versicherungen Sie für Ihr Fahrzeug abgeschlossen haben.
 Es gilt deutsches Recht. Die Vertragssprache ist deutsch.
 Die Kfz-Versicherung schützt technikneutral
 Kommt es zu einem versicherten Schadenereignis, für das wir nach 
-den AKB eintrittspflichtig sind, besteht Versicherungsschutz unab hängig davon, ob der Fahrer selbst oder das Fahrzeug automatisiert 
+den AKB eintrittspflichtig sind, besteht Versicherungsschutz unabhängig davon, ob der Fahrer selbst oder das Fahrzeug automatisiert 
 oder autonom gefahren ist.
 Dies gilt, wenn beispielsweise aus den folgenden Gründen ein Schadenfall eintritt:
 – Ihnen unterläuft ein Fahrfehler.
@@ -988,7 +988,7 @@ Erklärungen im Rahmen pflichtgemäßen Ermessens abzugeben.
 Mitversicherung von Anhängern, Aufliegern und 
  abgeschleppten Fahrzeugen
 A.1.1.5 Ist mit dem versicherten Kraftfahrzeug ein Anhänger oder 
-Auflieger verbunden, erstreckt sich der Versicherungs schutz auch hierauf. Der Versicherungsschutz umfasst 
+Auflieger verbunden, erstreckt sich der Versicherungsschutz auch hierauf. Der Versicherungsschutz umfasst 
 auch Fahrzeuge, die mit dem versicherten Kraftfahrzeug 
 abgeschleppt oder geschleppt werden, wenn für diese kein 
 eigener Haftpflicht versicherungs schutz besteht. 
@@ -1003,16 +1003,16 @@ Ausland verursachen.
  Versicherungsschutz besteht auch dann, wenn der gemietete Pkw von Ihrem Ehe- oder Lebenspartner, Ihrem 
 Kind oder Ihrem (Schwieger-)Elternteil gefahren wird.
  Hierfür gelten folgende Voraussetzungen:
- – Die Person lebt mit Ihnen in häuslicher Gemein schaft und
+ – Die Person lebt mit Ihnen in häuslicher Gemeinschaft und
  – darf das Selbstfahrervermietfahrzeug gemäß Mietvertrag führen.
  Wir leisten nur abzüglich einer für den gemieteten Pkw 
 im Ausland bestehenden Kfz-Haftpflicht-Deckung.
- Sie haben Versicherungsschutz in dem in A.1.4.1 ausgewiesenen Geltungsbereich, nicht aber in Deutsch land.
- Unsere Zahlungen für ein Schadenereignis sind be schränkt auf die Höhe der Versicherungssummen für 
+ Sie haben Versicherungsschutz in dem in A.1.4.1 ausgewiesenen Geltungsbereich, nicht aber in Deutschland.
+ Unsere Zahlungen für ein Schadenereignis sind beschränkt auf die Höhe der Versicherungssummen für 
 Personen-, Sach- und Vermögensschäden, die Sie mit 
 uns in der Kfz-Haftpflichtversicherung für Ihr Fahrzeug 
-vereinbart haben. Die Höhe Ihrer Versicherungssum men können Sie dem Versicherungsschein entnehmen.
-A.1.1.6 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, haben Sie keinen Versicherungsschutz 
+vereinbart haben. Die Höhe Ihrer Versicherungssummen können Sie dem Versicherungsschein entnehmen.
+A.1.1.6 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, haben Sie keinen Versicherungsschutz 
 beim Führen fremder Fahrzeuge im Ausland. 
 A.1.2 Wer ist versichert?
  Der Schutz der Kfz-Haftpflichtversicherung gilt für Sie und 
@@ -1022,27 +1022,27 @@ für folgende Personen (mitversicherte Personen):
  – den Fahrer des Fahrzeugs, 
  – die Technische Aufsicht für Fahrzeuge mit autonomer 
 Fahrfunktion,
- – den Beifahrer, der im Rahmen seines Arbeitsverhält nisses mit Ihnen oder mit dem Halter den berechtigten 
+ – den Beifahrer, der im Rahmen seines Arbeitsverhältnisses mit Ihnen oder mit dem Halter den berechtigten 
 Fahrer zu seiner Ablösung oder zur Vornahme von Lade- und Hilfsarbeiten nicht nur gelegentlich begleitet,
  – Ihren Arbeitgeber oder öffentlichen Dienstherrn, wenn 
 das Fahrzeug mit Ihrer Zustimmung für dienstliche 
 Zwecke gebraucht wird,
  – den Omnibusschaffner, der im Rahmen seines Arbeitsverhältnisses mit Ihnen oder mit dem Halter des versicherten Fahrzeugs tätig ist, 
- – den Halter, Eigentümer, Fahrer, die Technische Auf sicht, den Beifahrer und Omnibusschaffner eines nach 
+ – den Halter, Eigentümer, Fahrer, die Technische Aufsicht, den Beifahrer und Omnibusschaffner eines nach 
 A.1.1.5 mitversicherten Fahrzeugs. 
- Diese Personen können Ansprüche aus dem Versiche rungsvertrag selbstständig gegen uns erheben. 
+ Diese Personen können Ansprüche aus dem Versicherungsvertrag selbstständig gegen uns erheben. 
 A.1.3 Bis zu welcher Höhe leisten wir (Versicherungssummen)?
 Höchstzahlung
 A.1.3.1 Unsere Zahlungen für ein Schadenereignis sind jeweils 
 beschränkt auf die Höhe der für Personen-, Sach- und 
 Vermögensschäden vereinbarten Versicherungssummen. 
-Mehrere zeitlich zusammenhängende Schäden, die die selbe Ursache haben, gelten als ein einziges Schadenereignis. Die Höhe Ihrer Versicherungssummen können Sie 
+Mehrere zeitlich zusammenhängende Schäden, die dieselbe Ursache haben, gelten als ein einziges Schadenereignis. Die Höhe Ihrer Versicherungssummen können Sie 
 dem Versicherungsschein entnehmen.
  Abweichend hiervon beträgt die Versicherungssumme für 
 die Kfz-Umweltschadenversicherung (A.7) 5 Millionen EUR. 
 Die Gesamtleistung für alle Versicherungsfälle eines Versicherungsjahres beträgt das Doppelte der vereinbarten 
 Versicherungsleistung.
-A.1.3.2 Bei Schäden von Insassen in einem mitversicherten An hänger gelten die gesetzlichen Mindestversicherungssummen.
+A.1.3.2 Bei Schäden von Insassen in einem mitversicherten Anhänger gelten die gesetzlichen Mindestversicherungssummen.
 Übersteigen der Versicherungssummen 
 A.1.3.3 Übersteigen die Ansprüche die Versicherungssummen, 
 richten sich unsere Zahlungen nach den Bestimmungen 
@@ -1068,7 +1068,7 @@ A.1.5.2 Kein Versicherungsschutz besteht für Schäden aus dem
 Gebrauch des Fahrzeugs bei einer Motorsportveranstaltung oder Motorsportaktivität, einschließlich Rennen, Wettbewerben, Trainings, Tests und Demonstrationen, wenn 
  – das Fahrzeug in einem hierfür abgegrenzten Gebiet mit 
 Zugangsbeschränkungen gebraucht wird und 
- – für diesen Gebrauch des Fahrzeugs eine Motorsport haftpflichtversicherung nach Maßgabe des § 5d des 
+ – für diesen Gebrauch des Fahrzeugs eine Motorsporthaftpflichtversicherung nach Maßgabe des § 5d des 
 Pflichtversicherungsgesetzes besteht. 
  Hinweis: Beachten Sie auch Ihre Pflichten nach D.1.1.4 
 und D.1.2.2.
@@ -1082,8 +1082,8 @@ die Zerstörung oder das Abhandenkommen
  – eines mit dem versicherten Fahrzeug verbundenen Anhängers oder Aufliegers,
  – eines mit dem versicherten Fahrzeug geschleppten 
 oder abgeschleppten Fahrzeugs.
- Versicherungsschutz besteht jedoch, wenn mit dem ver sicherten Kraftfahrzeug ein betriebsunfähiges Fahrzeug 
-im Rahmen üblicher Hilfeleistung ohne gewerbliche Ab sicht abgeschleppt wird, und dabei am abgeschleppten 
+ Versicherungsschutz besteht jedoch, wenn mit dem versicherten Kraftfahrzeug ein betriebsunfähiges Fahrzeug 
+im Rahmen üblicher Hilfeleistung ohne gewerbliche Absicht abgeschleppt wird, und dabei am abgeschleppten 
 Fahrzeug Schäden verursacht werden.
 Beschädigung von beförderten Sachen
 A.1.5.5 Kein Versicherungsschutz besteht bei Schadenersatzansprüchen wegen Beschädigung, Zerstörung oder Abhandenkommens von Sachen, die mit dem versicherten Fahrzeug befördert werden. 
@@ -1102,7 +1102,7 @@ Halter oder dem Eigentümer durch den Gebrauch des
 Fahrzeugs zufügt. Versicherungsschutz besteht jedoch für 
 Personenschäden, wenn Sie z.B. als Beifahrer Ihres Fahrzeugs verletzt werden.
 Nichteinhaltung von Liefer- und Beförderungsfristen
-A.1.5.7 Kein Versicherungsschutz besteht für reine Vermögens schäden, die durch die Nichteinhaltung von Liefer- und 
+A.1.5.7 Kein Versicherungsschutz besteht für reine Vermögensschäden, die durch die Nichteinhaltung von Liefer- und 
 Beförderungsfristen entstehen.
 Vertragliche Ansprüche
 A.1.5.8 Kein Versicherungsschutz besteht für Haftpflichtansprüche, 
@@ -1120,17 +1120,17 @@ vereinbart, A.2.2.4 (Camping-Inhaltsschutz).
 A.2.1.2 Mitversicherte Teile und nicht versicherbare 
  Gegenstände
  Versichert sind auch die unter A.2.1.2.1 und A.2.1.2.2 als 
-mitversichert aufgeführten Fahrzeugteile und als mitver sichert aufgeführtes Fahrzeugzubehör, sofern sie straßenverkehrsrechtlich zulässig sind (mitversicherte Teile).
+mitversichert aufgeführten Fahrzeugteile und als mitversichert aufgeführtes Fahrzeugzubehör, sofern sie straßenverkehrsrechtlich zulässig sind (mitversicherte Teile).
  Bei Beschädigung, Zerstörung, Totalschaden oder Verlust 
 von mitversicherten Teilen gelten die nachfolgenden Regelungen in A.2 entsprechend, soweit nichts anderes geregelt ist.
 Beitragsfrei mitversicherte Teile
 A.2.1.2.1 Soweit in A.2.1.2.2 nicht anders geregelt, sind folgende 
-Fahrzeugteile und folgendes Fahrzeugzubehör des ver sicherten Fahrzeugs ohne Mehrbeitrag mitversichert:
+Fahrzeugteile und folgendes Fahrzeugzubehör des versicherten Fahrzeugs ohne Mehrbeitrag mitversichert:
  a Fest im Fahrzeug eingebaute oder fest am Fahrzeug 
 angebaute Fahrzeugteile. Dies gilt bei Campingfahrzeugen und Wohnwagenanhängern auch für Markisen und 
 Vorzelte. Die Entschädigung für Vorzelte beschränkt 
 sich auf 1.500 EUR je Schadenereignis. Abweichend 
-zu A.2.1.2.3 ist auch ein fest mit dem Fahrzeug ver bundenes Dachzelt mitversichert. Dies gilt auch für 
+zu A.2.1.2.3 ist auch ein fest mit dem Fahrzeug verbundenes Dachzelt mitversichert. Dies gilt auch für 
 nicht abnahmepflichtige Einbauten zu Campingzwecken 
 am Fahrzeug. Diese sind bis zu einem Gesamtneuwert 
 von 5.000 EUR (brutto) mitversichert.
@@ -1148,7 +1148,7 @@ Leuchtmittel).
  d Eigene Schutzhelme (auch mit Wechselsprechanlage), 
 solange sie bestimmungsgemäß gebraucht werden 
 oder mit dem abgestellten Fahrzeug so fest verbunden 
-sind, dass ein unbefugtes Entfernen ohne Beschädi gung nicht möglich ist.
+sind, dass ein unbefugtes Entfernen ohne Beschädigung nicht möglich ist.
  e Eigene Planen, Gestelle für Planen (Spriegel).
  f Folgende außerhalb des Fahrzeugs unter Verschluss 
 gehaltene eigene Teile:
@@ -1185,7 +1185,7 @@ ist.
  Bis zur genannten Wertgrenze verzichten wir auf eine Kürzung der Entschädigung wegen Unterversicherung.
 Nicht versicherbare Gegenstände
 A.2.1.2.3 Nicht versicherbar sind alle sonstigen Gegenstände, z.B. 
-Mobiltelefone und mobile Navigationsgeräte, auch bei Verbindung mit dem Fahrzeug durch eine Halterung, Cam pingausrüstung, Garagentoröffner (Sendeteil), Reisegepäck, persön liche Gegenstände der Insassen.
+Mobiltelefone und mobile Navigationsgeräte, auch bei Verbindung mit dem Fahrzeug durch eine Halterung, Campingausrüstung, Garagentoröffner (Sendeteil), Reisegepäck, persön liche Gegenstände der Insassen.
 A.2.2 Welche Ereignisse sind versichert?
 A.2.2.1 Welche Ereignisse sind in der Teilkasko versichert?
  Versicherungsschutz besteht bei Beschädigung, Zerstörung, Totalschaden oder Verlust des Fahrzeugs einschließlich seiner mitversicherten Teile durch die nachfolgenden 
@@ -1200,15 +1200,15 @@ Gasen oder Dämpfen beruhende, plötzlich verlaufende
 Kraftäußerung.
 Entwendung 
 A.2.2.1.2 Versichert ist die Entwendung in nachfolgenden Fällen:
- a Versichert sind Diebstahl und Raub sowie die Herausgabe des Fahrzeugs aufgrund räuberischer Erpres sung.
+ a Versichert sind Diebstahl und Raub sowie die Herausgabe des Fahrzeugs aufgrund räuberischer Erpressung.
  b Unterschlagung ist nur versichert, wenn dem Täter das 
 Fahrzeug weder zum Gebrauch in seinem eigenen Interesse noch zur Veräußerung noch unter Eigentumsvorbehalt überlassen wird.
- c Unbefugter Gebrauch ist nur versichert, wenn der Täter in keiner Weise berechtigt ist, das Fahrzeug zu gebrauchen. Nicht als unbefugter Gebrauch gilt insbe sondere, wenn der Täter vom Verfügungsberechtigten 
+ c Unbefugter Gebrauch ist nur versichert, wenn der Täter in keiner Weise berechtigt ist, das Fahrzeug zu gebrauchen. Nicht als unbefugter Gebrauch gilt insbesondere, wenn der Täter vom Verfügungsberechtigten 
 mit der Betreuung des Fahrzeugs beauftragt wird (z.B. 
 Werkstatt- oder Hotelmitarbeiter). Außerdem besteht 
 kein Versicherungsschutz, wenn der Täter in einem 
 Näheverhältnis zu dem Verfügungsberechtigten steht, 
-z.B. dessen Arbeitnehmer, Familien- oder Haushalts angehöriger ist.
+z.B. dessen Arbeitnehmer, Familien- oder Haushaltsangehöriger ist.
 Naturgewalten
 A.2.2.1.3 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, ist die unmittelbare Einwirkung von Naturgewalten auf das Fahrzeug versichert. Naturgewalten 
 sind Sturm, Hagel, Blitzschlag, Überspannungsschäden durch Blitzschlag, Überschwemmung, Lawinen, 
@@ -1220,36 +1220,36 @@ mindestens Windstärke 7.
 14
  Lawinen sind an Berghängen oder von Hausdächern 
 niedergehende Schnee- oder Eismassen.
- Muren sind Abgänge von Geröll, Schlamm- und Ge steinsmassen auch in Verbindung mit Baumgruppen.
+ Muren sind Abgänge von Geröll, Schlamm- und Gesteinsmassen auch in Verbindung mit Baumgruppen.
  Erdsenkung ist eine naturbedingte Absenkung des Erdbodens über naturbedingten Hohlräumen.
- Als Erdbeben gilt eine naturbedingte, messbare Er schütterung des Erdbodens, die durch geophysikalische Vorgänge im Erdinneren ausgelöst wird.
+ Als Erdbeben gilt eine naturbedingte, messbare Erschütterung des Erdbodens, die durch geophysikalische Vorgänge im Erdinneren ausgelöst wird.
  Eingeschlossen sind Schäden, die dadurch verursacht 
 werden, dass durch diese Naturgewalten Gegenstände auf oder gegen das Fahrzeug geworfen werden.
  Ausgeschlossen sind Schäden, die auf ein durch diese 
 Naturgewalten veranlasstes Verhalten des Fahrers zurückzuführen sind.
-A.2.2.1.3 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, ist nur die unmittelbare Einwirkung von 
+A.2.2.1.3 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, ist nur die unmittelbare Einwirkung von 
 Sturm, Hagel, Blitzschlag, Überspannungsschäden 
 durch Blitzschlag oder Überschwemmung auf das 
 Fahrzeug versichert. 
 Zusammenstoß mit Tieren
 A.2.2.1.4 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, ist der Zusammenstoß des in Fahrt befindlichen Fahrzeugs mit Tieren aller Art ver sichert.
-A.2.2.1.4 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, ist der Zusammenstoß des in Fahrt befindlichen Fahrzeugs mit Haarwild im Sinne von § 2 Ab satz 1 Nr. 1 des Bundesjagdgesetzes (z.B. Reh, Wildschwein) versichert. Sie haben keinen Ver siche rungsschutz für den Zusammenstoß des in Fahrt be find lichen 
+A.2.2.1.4 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, ist der Zusammenstoß des in Fahrt befindlichen Fahrzeugs mit Haarwild im Sinne von § 2 Absatz 1 Nr. 1 des Bundesjagdgesetzes (z.B. Reh, Wildschwein) versichert. Sie haben keinen Ver siche rungsschutz für den Zusammenstoß des in Fahrt be find lichen 
 Fahrzeugs mit anderen Tieren.
 Glasbruch
 A.2.2.1.5 Versichert sind Bruchschäden an der Verglasung des Fahrzeugs. Als Verglasung gelten Glas- und Kunststoffscheiben 
 (z.B. Front-, Heck-, Dach-, Seiten- und Trennscheiben), 
-Spiegelglas und Abdeckungen von Leuchten sowie Solarmodule von Campingfahrzeugen und Wohnwagenanhängern. Nicht zur Verglasung gehören Glas- und Kunststoffteile von Mess-, Assistenz-, Kamera- und Informations systemen, Displays, Monitoren sowie Leuchtmittel. Zu sätzlich übernehmen wir nach einem Glasbruchschaden 
+Spiegelglas und Abdeckungen von Leuchten sowie Solarmodule von Campingfahrzeugen und Wohnwagenanhängern. Nicht zur Verglasung gehören Glas- und Kunststoffteile von Mess-, Assistenz-, Kamera- und Informationssystemen, Displays, Monitoren sowie Leuchtmittel. Zusätzlich übernehmen wir nach einem Glasbruchschaden 
 folgende Kosten:
  – Neukalibrierung von Fahrassistenzsystemen nach einem Austausch der Frontscheibe, 
  – die Innenreinigung nach einem Bruchschaden. 
  Weitere Folgeschäden sind nicht versichert. 
 Kurzschlussschäden an der Verkabelung
 A.2.2.1.6 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, sind Schäden an der Verkabelung des Fahrzeugs durch Kurzschluss einschließlich der dadurch 
-bedingten Schäden an den angeschlossenen Aggre gaten versichert. 
-A.2.2.1.6 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, beschränkt sich der Ersatz von Aggregatsschäden auf 3.000 EUR je Schadenereignis. 
+bedingten Schäden an den angeschlossenen Aggregaten versichert. 
+A.2.2.1.6 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, beschränkt sich der Ersatz von Aggregatsschäden auf 3.000 EUR je Schadenereignis. 
 Tierbiss
 A.2.2.1.7 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, sind Schäden, die unmittelbar durch Tierbiss (z.B. Marder) an Ihrem Fahrzeug verursacht wurden, versichert. Folgeschäden aller Art (z.B. Steuergerät, Motor, Zylinderkopf und andere) sind mitversichert.
-A.2.2.1.7 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, haben Sie keinen Versicherungsschutz bei 
+A.2.2.1.7 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, haben Sie keinen Versicherungsschutz bei 
 Schäden durch Tierbiss.
 A.2.2.2 Welche Ereignisse sind in der Vollkasko versichert?
  Versicherungsschutz besteht bei Beschädigung, Zerstörung, Totalschaden oder Verlust des Fahrzeugs einschließlich seiner mitversicherten Teile durch die nachfolgenden 
@@ -1271,29 +1271,29 @@ Bedienen, falsches Betanken oder verrutschende Ladung.
 einer Materialermüdung, Überbeanspruchung oder Abnutzung haben.
  – Schäden zwischen ziehendem und gezogenem Fahrzeug oder Anhänger ohne Einwirkung von außen, z.B. 
 Rangierschäden am Zugfahrzeug durch den Anhänger. 
-Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abge schlossen wurde, werden abweichend hiervon bei Pkw 
+Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, werden abweichend hiervon bei Pkw 
 auch Schäden ersetzt, die am ziehenden Fahrzeug 
 durch einen Anhänger ohne Einwirkung von außen entstanden sind. Wenn Ihr Vertrag nach dem BASIS-Tarif 
-abgeschlossen wurde, sind diese Schäden nicht ver sichert. 
+abgeschlossen wurde, sind diese Schäden nicht versichert. 
  – Verwindungsschäden. 
- Vorhersehbare Beschädigungen des Fahrzeugs, die üb licherweise im Rahmen der bestimmungsgemäßen Ver wendung des Fahrzeugs entstehen, gelten nicht als Un fallschaden. Beispiel: Schäden an der Lade ober fläche eines Lkw beim Beladen mit Kies.
+ Vorhersehbare Beschädigungen des Fahrzeugs, die üblicherweise im Rahmen der bestimmungsgemäßen Verwendung des Fahrzeugs entstehen, gelten nicht als Unfallschaden. Beispiel: Schäden an der Lade ober fläche eines Lkw beim Beladen mit Kies.
 Mut- oder böswillige Handlungen
 A.2.2.2.3 Versichert sind mut- oder böswillige Handlungen von Personen, die in keiner Weise berechtigt sind, das Fahrzeug 
-zu gebrauchen. Als berechtigt sind insbesondere Perso nen anzusehen, die vom Verfügungsberechtigten mit der 
+zu gebrauchen. Als berechtigt sind insbesondere Personen anzusehen, die vom Verfügungsberechtigten mit der 
 Betreuung des Fahrzeugs beauftragt wurden (z.B. Werkstatt- oder Hotelmitarbeiter) oder in einem Näheverhältnis 
-zu dem Verfügungsberechtigten stehen (z.B. dessen Ar beitnehmer, Familien- oder Haushaltsangehörige).
+zu dem Verfügungsberechtigten stehen (z.B. dessen Arbeitnehmer, Familien- oder Haushaltsangehörige).
 Eigenschäden
 A.2.2.2.4 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, leisten wir in der Vollkasko, abweichend 
 von A.1.5.6, auch für solche Sachschäden, die von Ihnen als Versicherungsnehmer oder von den in A.1.2 
-genannten Personen durch den Gebrauch des versi cherten Fahrzeugs an anderen, auf Sie zugelassenen 
+genannten Personen durch den Gebrauch des versicherten Fahrzeugs an anderen, auf Sie zugelassenen 
 Kraftfahrzeugen (auch auf dem eigenen Grundstück), 
 an Ihnen gehörenden Gebäuden und an Ihren sonstigen Sachen verursacht werden (Eigenschäden).
  Die maximale Entschädigungsleistung beläuft sich auf 
-100.000 EUR pro Versicherungsjahr. Die Selbstbeteiligung für Eigenschäden beträgt 500 EUR je Scha denereignis. Die im Vertrag vereinbarte Selbstbeteiligung für Schäden am Fahrzeug bleibt hiervon unbe rührt.
+100.000 EUR pro Versicherungsjahr. Die Selbstbeteiligung für Eigenschäden beträgt 500 EUR je Schadenereignis. Die im Vertrag vereinbarte Selbstbeteiligung für Schäden am Fahrzeug bleibt hiervon unberührt.
 A.2.2.2.4 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen 
-wurde, besteht kein Versicherungsschutz für Eigen schäden.
+wurde, besteht kein Versicherungsschutz für Eigenschäden.
 Smart-Repair bei Kleinschäden (Parkschadenschutz)
-A.2.2.2.5 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, können Sie bei Kleinschäden an der Ka rosserie Ihres Pkw auch die Schadenbeseitigung durch 
+A.2.2.2.5 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, können Sie bei Kleinschäden an der Karosserie Ihres Pkw auch die Schadenbeseitigung durch 
 das Smart-Repair-Verfahren wählen. Voraussetzung 
 für diese Leistung ist, dass die Reparatur in einer von 
 uns vermittelten Partner-Fachwerkstatt erfolgt.
@@ -1304,12 +1304,12 @@ Versicherungsschutz. Der Ver sicherungsschutz ist auf
 einen Kleinschaden je Versicherungsjahr begrenzt.
  Die Selbstbeteiligung an den Reparaturkosten beträgt 
 50 EUR. Die im Vertrag vereinbarte Selbstbeteiligung 
-für die Vollkaskoversicherung gilt für das Smart-RepairVerfahren nicht. Eine Reparatur nach dem Smart-Repair-Verfahren führt zu keiner Rückstufung im Scha denfall.
-A.2.2.2.5 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, haben Sie keine Möglichkeit bei Kleinschäden an der Karosserie das Smart-Repair-Verfahren zu 
+für die Vollkaskoversicherung gilt für das Smart-RepairVerfahren nicht. Eine Reparatur nach dem Smart-Repair-Verfahren führt zu keiner Rückstufung im Schadenfall.
+A.2.2.2.5 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, haben Sie keine Möglichkeit bei Kleinschäden an der Karosserie das Smart-Repair-Verfahren zu 
 wählen.
 Allgefahrenversicherung
 A.2.2.2.6 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, besteht für Ihr Elektro- oder Hybridfahrzeug 
-über die Schadenereignisse der Teilkasko oder Voll kasko hinaus eine Allgefahrenversicherung für Ihren 
+über die Schadenereignisse der Teilkasko oder Vollkasko hinaus eine Allgefahrenversicherung für Ihren 
 Akkumulator (Akku). Versichert ist die Beschädigung, 
 die Zerstörung oder der Verlust des Akkus durch alle 
 Ereignisse.
@@ -1320,16 +1320,16 @@ Ereignisse.
 oder Hybridfahrzeugs.
  Kein Versicherungsschutz besteht für Schäden,
  – die auf einen der in A.2.9 beschriebenen Leistungsausschlüsse zurückzuführen sind,
- – die durch allmähliche Einwirkung oder durch ge wöhnlichen Alterungsprozess entstehen (z.B. Abnutzung oder Verschleiß),
- – durch Konstruktions- oder Materialfehler des Her stellers oder
- – die am Akku durch chemische Reaktionen ausge löst werden. Dies gilt nicht im Fall einer Tiefenentladung des Akkus.
+ – die durch allmähliche Einwirkung oder durch gewöhnlichen Alterungsprozess entstehen (z.B. Abnutzung oder Verschleiß),
+ – durch Konstruktions- oder Materialfehler des Herstellers oder
+ – die am Akku durch chemische Reaktionen ausgelöst werden. Dies gilt nicht im Fall einer Tiefenentladung des Akkus.
 A.2.2.2.6 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen 
 wurde, besteht keine Allgefahrenversicherung für den 
 Akku Ihres Elektro- oder Hybridfahrzeugs.
 Transport auf einer Fähre
 A.2.2.2.7 Versichert sind Schäden, die bei einem Transport des 
 Fahrzeugs auf einer Fähre dadurch entstehen, dass
- – das Schiff strandet, kollidiert, leckschlägt oder unter geht oder
+ – das Schiff strandet, kollidiert, leckschlägt oder untergeht oder
  – das Fahrzeug aufgrund der Wetterlage oder aufgrund 
 des Seegangs über Bord gespült wird oder
  – das Fahrzeug deshalb über Bord geht, weil der Kapitän 
@@ -1382,7 +1382,7 @@ führt nicht zu einer Rückstufung des Schadenfreiheitsrabatts. Rückstufungsrel
 gemeldete Vollkaskoschaden.
 A.2.2.4 Camping-Inhaltsschutz
 Was ist versichert?
-A.2.2.4.1 Versichert ist der Fahrzeuginhalt Ihres privat- und selbstgenutzten Campingfahrzeugs oder Wohnwagenanhän gers gegen Beschädigung, Zerstörung, Totalschaden oder 
+A.2.2.4.1 Versichert ist der Fahrzeuginhalt Ihres privat- und selbstgenutzten Campingfahrzeugs oder Wohnwagenanhängers gegen Beschädigung, Zerstörung, Totalschaden oder 
 Verlust infolge von Brand und Explosion (A.2.2.1.1), Entwendung (A.2.2.1.2), auch aus dem verschlossenen Campingfahrzeug oder Wohnwagenanhänger, Naturgewalten 
 (A.2.2.1.3), Unfall (A.2.2.2.2) und mut- oder böswillige 
 Handlungen (A.2.2.2.3).
@@ -1399,10 +1399,10 @@ Reiß verschluss oder Türe) oder
  Bis zu welcher Höhe leisten wir (Versicherungs summe)?
 A.2.2.4.3 Unsere Leistung für ein Schadenereignis ist beschränkt 
 auf die Versicherungssumme von 10.000 EUR. Mehrere 
-zeitlich zusammenhängende Schäden, die dieselbe Ur sache haben, gelten als ein einziges Schadenereignis.
+zeitlich zusammenhängende Schäden, die dieselbe Ursache haben, gelten als ein einziges Schadenereignis.
 Bis zur Versicherungssumme mitversicherte Gegenstände 
 A.2.2.4.3.1 Bis zur Versicherungssumme sind die folgenden Gegenstände mitversichert:
- – loses, nicht fest eingebautes Inventar, z.B. Camping möbel, Reiseküche, Kühlboxen, Vorrats-/Multifunktionsschränke, Stromerzeuger, 
+ – loses, nicht fest eingebautes Inventar, z.B. Campingmöbel, Reiseküche, Kühlboxen, Vorrats-/Multifunktionsschränke, Stromerzeuger, 
  – persönliches Reisegepäck und sonstige Gegenstände 
 des persönlichen Bedarfs und
  – Haushaltszubehör und -geräte.
@@ -1418,10 +1418,10 @@ sind die folgenden Gegenstände mitversichert:
  – Navigationsgeräte,
  – nicht versicherungspflichtige Fahrräder mit oder ohne 
 Hilfsmotor (E-Bike oder Elektrofahrrad bzw. Pedelec) 
-und weitere nicht zulassungs- oder versicherungs pflichtige Landfahrzeuge,
+und weitere nicht zulassungs- oder versicherungspflichtige Landfahrzeuge,
  – Sportausrüstung (z.B. Ski, Snowboard, Tauchausrüstung),
  – Faltboote, Schlauchboote, Ruder- und Paddelboote jeweils mit Zubehör (nicht jedoch Motoren), solange sie 
-sich nicht im bestimmungsgemäßen Gebrauch befin den und
+sich nicht im bestimmungsgemäßen Gebrauch befinden und
  – Pelze, Schmuck und Gegenstände aus Edelmetall.
 Nicht versicherbare Gegenstände
 A.2.2.4.3.3 Kein Versicherungsschutz besteht für die nachfolgenden 
@@ -1439,14 +1439,14 @@ des Versicherungsfalls.
 16
  Der Neupreis ist der Wiederbeschaffungswert von Sachen 
 gleicher Art und Güte in neuwertigem Zustand.
- Wir verzichten auf einen Abzug neu für alt. Eine Selbst beteiligung wird nicht abgezogen.
+ Wir verzichten auf einen Abzug neu für alt. Eine Selbstbeteiligung wird nicht abgezogen.
  Haben wir Leistungen im Rahmen des Camping-Inhaltsschutz erbracht, führt dies zu keiner Rückstufung im Schadenfall.
 Was zahlen wir bei Beschädigung?
 A.2.2.4.5 Bei Beschädigung der versicherten Gegenstände zahlen 
 wir die für die Reparatur erforderlichen Kosten, wenn Sie 
 uns dies durch eine Rechnung nachweisen, höchstens 
 jedoch den Neupreis.
- Wir verzichten auf einen Abzug neu für alt. Eine Selbst beteiligung wird nicht abgezogen.
+ Wir verzichten auf einen Abzug neu für alt. Eine Selbstbeteiligung wird nicht abgezogen.
  Haben wir Leistungen im Rahmen des Camping-Inhaltsschutz erbracht, führt dies zu keiner Rückstufung im Schadenfall.
 Sonstige Regelungen
 A.2.2.4.6 Ansonsten gelten die Regelungen nach A.2 (Kaskoversiche rung) entsprechend.
@@ -1464,7 +1464,7 @@ A.2.5.1 Was zahlen wir bei Totalschaden, Zerstörung oder
  Verlust?
 Wiederbeschaffungswert abzüglich Restwert
 A.2.5.1.1 Bei Totalschaden, Zerstörung oder Verlust des Fahrzeugs 
- zahlen wir den Wiederbeschaffungswert unter Abzug ei nes vorhandenen Restwerts des Fahrzeugs. 
+ zahlen wir den Wiederbeschaffungswert unter Abzug eines vorhandenen Restwerts des Fahrzeugs. 
 Neupreisentschädigung bei Totalschaden, Zerstörung oder 
 Verlust 
 A.2.5.1.2 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, erstatten wir bei Pkw, Lastkraftwagen bis 
@@ -1472,14 +1472,14 @@ A.2.5.1.2 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, erstatt
  – innerhalb von 24 Monaten nach dessen Erstzulassung
  – ein Totalschaden, eine Zerstörung oder ein Verlust 
 eintritt oder bei einer Beschädigung die erforderlichen Kosten der Reparatur 80 Prozent des Neupreises betragen und
- – sich das Fahrzeug bei Eintritt des Schadenereignisses im Eigentum dessen befindet, der es als Neufahr zeug vom Kfz-Händler oder Kfz-Hersteller er worben hat.
+ – sich das Fahrzeug bei Eintritt des Schadenereignisses im Eigentum dessen befindet, der es als Neufahr zeug vom Kfz-Händler oder Kfz-Hersteller erworben hat.
  Von der Entschädigungsleistung ziehen wir den Restwert des Fahrzeugs ab.
 A.2.5.1.2 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen 
 wurde, gilt für die Neupreiserstattung bei Pkw statt der 
 24-monatigen Frist eine Frist von nur sechs Monaten.
 A.2.5.1.3 Bei Zerstörung oder Verlust von fest im Fahrzeug eingebauten Radio- und sonstigen Audiosystemen, Video-, technischen Kommunikations- und Leitsystemen (z.B. fest eingebaute Navigationssysteme) erstatten wir den Neupreis. 
 Neupreis ist der vom Hersteller für das Gerät unverbindlich 
-empfohlene Preis am Tag des Schadens unter Berück sichtigung orts- und marktüblicher Rabatte oder falls es 
+empfohlene Preis am Tag des Schadens unter Berücksichtigung orts- und marktüblicher Rabatte oder falls es 
 nicht mehr hergestellt wird für ein vergleichbares Gerät in 
 gleicher Ausführung. 
 A.2.5.1.4 Wir zahlen die über den Wiederbeschaffungswert hinausgehende Neupreis entschädigung nur in der Höhe, in der 
@@ -1488,19 +1488,19 @@ zwei Jahren nach ihrer Feststellung für die Reparatur des
 Fahrzeugs oder den Erwerb eines anderen Fahrzeugs 
 verwendet wird.
 Kaufwertentschädigung für Gebrauchtfahrzeuge
-A.2.5.1.5 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, erstatten wir bei einem von Ihnen erwor benen Gebrauchtfahrzeug dessen Kaufwert, wenn
+A.2.5.1.5 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, erstatten wir bei einem von Ihnen erworbenen Gebrauchtfahrzeug dessen Kaufwert, wenn
  – es als Pkw, Lastkraftwagen bis 3,5 t zulässige Gesamtmasse, Kraftrad, Leichtkraftrad/-roller oder 
 Campingfahrzeug auf Sie zugelassen ist und
  – in den ersten 24 Monaten nach der Zulassung auf 
 Sie
  – Zerstörung, Totalschaden oder Verlust eintritt.
- Ein vorhandener Restwert des Fahrzeugs wird abge zogen.
+ Ein vorhandener Restwert des Fahrzeugs wird abgezogen.
  Kaufwert ist der durch einen von uns beauftragten KfzSachverständigen ermittelte Wiederbeschaffungswert 
 des Fahrzeugs am Tag der erstmaligen Zulassung auf 
-Sie. Berücksichtigt wird dabei auch der Fahrzeugzu stand unmittelbar vor Eintritt des Schadens.
- Die Höchstentschädigung ist begrenzt auf den Kauf preis, den Sie für das Fahrzeug gezahlt haben. Im 
+Sie. Berücksichtigt wird dabei auch der Fahrzeugzustand unmittelbar vor Eintritt des Schadens.
+ Die Höchstentschädigung ist begrenzt auf den Kaufpreis, den Sie für das Fahrzeug gezahlt haben. Im 
 Schadenfall müssen Sie uns auf Verlangen den Kaufvertrag für das Fahrzeug vorlegen.
-A.2.5.1.5 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, besteht kein Anspruch auf die Erstattung 
+A.2.5.1.5 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, besteht kein Anspruch auf die Erstattung 
 einer Kaufwertentschädigung für Gebrauchtfahrzeuge.
 Überführungs- und Zulassungskosten
 A.2.5.1.6 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, ersetzen wir nach Totalschaden, Zerstörung 
@@ -1517,28 +1517,28 @@ notwendigen und angemessenen Entsorgungskosten.
 Dies gilt nur, falls Sie das Ersatzfahrzeug bei uns versichern.
  Dies gilt auch für den Akku eines Elektro- oder Hybridfahrzeugs, wenn beim Akku ein Totalschaden oder eine Zerstörung eintritt. Dies gilt nur, wenn weder eine 
 Verwertung noch eine Rücknahme durch den Hersteller oder Händler möglich ist. 
-A.2.5.1.7 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, werden Entsorgungskosten nicht erstattet.
+A.2.5.1.7 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, werden Entsorgungskosten nicht erstattet.
 Zusätzliche Leistungen bei Elektro- und Hybridfahrzeugen
 A.2.5.1.8 a Wenn Ihr Vertrag nach dem OPTIMAL-Tarif abgeschlossen wurde, zahlen wir bei Elektro- und Hybridfahrzeugen zusätzlich folgende, notwendigen und tatsächlich 
 angefallene Kosten aufgrund eines versicherten Schadenereignisses:
  – Zustandsdiagnostik und die Restwertermittlung des 
 beschädigten Akkus. 
- Hierfür übernehmen wir zusätzlich die dazugehörigen Abschlepp- oder Transportkosten zur nächst gelegenen Akku-Teststation. 
+ Hierfür übernehmen wir zusätzlich die dazugehörigen Abschlepp- oder Transportkosten zur nächstgelegenen Akku-Teststation. 
  Voraussetzung ist, dass die Beauftragung durch uns 
-erfolgt oder wir der Beauftragung zugestimmt ha ben. 
+erfolgt oder wir der Beauftragung zugestimmt haben. 
  – Verbringung oder Lagerung des Fahrzeugs in einem 
 Wassercontainer oder einem anderen dem Zweck 
 nach vergleichbarem Gehäuse. 
- Voraussetzung ist, dass dies erfolgt, um eine dro hende Entzündung zu verhindern.
+ Voraussetzung ist, dass dies erfolgt, um eine drohende Entzündung zu verhindern.
  – Fahrzeugabstellung. 
  Voraussetzung ist, dass die Fahrzeugabstellung notwendig ist, um ein Entzünden anderer Fahrzeuge 
-oder Gegenstände zu verhindern und der vorge schriebene Mindestabstand eingehalten wird. Diese Leistung übernehmen wir für maximal 14 Tage.
+oder Gegenstände zu verhindern und der vorgeschriebene Mindestabstand eingehalten wird. Diese Leistung übernehmen wir für maximal 14 Tage.
  – Ausbau- und Verbringungskosten des Akkus zur 
 nächstgelegenen Rücknahmestelle. 
  Voraussetzung ist, dass der Akku zur Erfüllung einer 
 gesetzlichen Rücknahmepflicht ausgebaut werden 
 muss und kein Dritter hierzu verpflichtet ist.
-A.2.5.1.8 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlos sen wurde, besteht kein Versicherungsschutz für die 
+A.2.5.1.8 b Wenn Ihr Vertrag nach dem BASIS-Tarif abgeschlossen wurde, besteht kein Versicherungsschutz für die 
 Zusatzleistungen für Elektro- und Hybridfahrzeuge.
 Was versteht man unter Totalschaden, Wiederbeschaffungswert, Restwert und Neupreis?
 A.2.5.1.9 Ein Totalschaden liegt vor, wenn die erforderlichen Kosten 
@@ -1570,7 +1570,7 @@ Schadenfalls fällig gewesene, nicht bezahlte Raten sowie Verzugszinsen.
  Unsere Ersatzleistung ist begrenzt auf den Neupreis 
 nach A.2.5.1.12.
  Die GAP-Deckung gilt nicht, wenn bei einem Elektrofahrzeug ausschließlich der Akku geleast ist.
- Etwaige Ersatzleistungen eines gegnerischen Haft pflichtversicherers werden angerechnet. Leistungen 
+ Etwaige Ersatzleistungen eines gegnerischen Haftpflichtversicherers werden angerechnet. Leistungen 
 können nur in Anspruch genommen werden, wenn und 
 soweit diese nicht durch anderweitige Versicherungen 
 (z.B. GAP-Deckung beim Leasing- oder Kreditgeber) 
@@ -1587,7 +1587,7 @@ wurde, haben Sie keinen Versicherungsschutz in der
 GAP-Deckung.
 A.2.5.2 Was zahlen wir bei Beschädigung?
  Hinweis zur Möglichkeit einer nachhaltigen Reparatur
- Sofern Sie an einer nachhaltigen Reparatur Ihres Fahr zeugs (z.B. Reparatur statt Austausch) interessiert sind, 
+ Sofern Sie an einer nachhaltigen Reparatur Ihres Fahrzeugs (z.B. Reparatur statt Austausch) interessiert sind, 
 nehmen Sie gerne Kontakt mit uns auf. Gemeinsam mit 
 Ihnen prüfen wir dann, ob der Schaden für eine nachhaltige Reparatur in einer Partnerwerkstatt geeignet ist.
 Reparatur
@@ -1601,26 +1601,26 @@ Fehlt dieser Nachweis oder übersteigen die erforderlichen Reparaturkosten den W
 zahlen wir entsprechend nach A.2.5.2.1.b.
  b Wenn das Fahrzeug nicht, nicht vollständig oder nicht 
 fachgerecht repariert wird, gilt: 
- Wir zahlen die erforderlichen Kosten einer vollständi gen Reparatur bis zur Höhe des um den Restwert verminderten Wiederbeschaffungswerts (siehe A.2.5.1.10 
+ Wir zahlen die erforderlichen Kosten einer vollständigen Reparatur bis zur Höhe des um den Restwert verminderten Wiederbeschaffungswerts (siehe A.2.5.1.10 
 und A.2.5.1.11).
  Hinweis: Beachten Sie auch die Regelung zur Neupreisentschädigung in A.2.5.1.2.
 Abschleppen
 A.2.5.2.2 Bei Beschädigung des Fahrzeugs ersetzen wir die Kosten 
 für das Abschleppen vom Schadenort bis zur nächstgelegenen für die Reparatur geeigneten Werkstatt. Dabei darf 
 einschließlich unserer Leistungen nach A.2.5.2.1 die Obergrenze nach A.2.5.2.1 a oder A.2.5.2.1 b nicht überschritten werden. 
- Wir zahlen nicht, wenn ein Dritter Ihnen gegenüber ver pflichtet ist, diese Kosten zu übernehmen.
+ Wir zahlen nicht, wenn ein Dritter Ihnen gegenüber verpflichtet ist, diese Kosten zu übernehmen.
 Verzicht Abzug neu für alt
 A.2.5.2.3 Werden bei der Reparatur alte Teile gegen Neuteile ausgetauscht oder wird das Fahrzeug ganz oder teilweise neu 
 lackiert, verzichten wir bei den Kosten der Ersatzteile und 
 der Lackierung auf einen Abzug aufgrund des Alters und 
 der Abnutzung (neu für alt).
- Dies gilt nicht beim Akku eines Elektro- oder Hybridfahr zeugs. Hier erstatten wir in den ersten drei Betriebsjahren 
+ Dies gilt nicht beim Akku eines Elektro- oder Hybridfahrzeugs. Hier erstatten wir in den ersten drei Betriebsjahren 
 den Neupreis. Ab dem vierten Betriebsjahr nehmen wir für 
 jedes an gefan gene Betriebsjahr einen Abzug neu für alt 
 in Höhe von 10 Prozent vor.
 A.2.5.2.4 Was leisten wir bei Werkstattbindung (Kaskoversicherung SELECT)?
  Haben wir eine Werkstattbindung vereinbart, dann gilt bei 
-einem Kaskoschaden an Ihrem Fahrzeug oder den mit versicherten Teilen innerhalb Deutschlands Folgendes:
+einem Kaskoschaden an Ihrem Fahrzeug oder den mitversicherten Teilen innerhalb Deutschlands Folgendes:
 Auswahl der Werkstatt bei Beschädigung des Fahrzeugs
 A.2.5.2.4.1 Im Schadenfall rufen Sie uns an, am besten noch von der 
 Unfallstelle aus. Wir wählen die Werkstatt aus, in der Ihr 
@@ -1628,9 +1628,9 @@ Fahrzeug repariert wird, vermitteln den Reparaturauftrag
 und tragen die Kosten der Reparatur.
 Transport zur Werkstatt
 A.2.5.2.4.2 Wir vermitteln den Transport des Fahrzeugs auf unsere 
-Kosten vom Schadenort in die von uns gewählte Werk statt, wenn das Fahrzeug nicht mehr fahrfähig oder verkehrssicher ist.
+Kosten vom Schadenort in die von uns gewählte Werkstatt, wenn das Fahrzeug nicht mehr fahrfähig oder verkehrssicher ist.
  Ist Ihr Fahrzeug fahrfähig und verkehrssicher, dann übernehmen wir die Transportkosten von Ihrem Wohnort in die 
-von uns gewählte Werkstatt nur dann, wenn die Entfer nung zwischen Ihrem Wohnort und der Werkstatt mehr als 
+von uns gewählte Werkstatt nur dann, wenn die Entfernung zwischen Ihrem Wohnort und der Werkstatt mehr als 
 15 km beträgt. Gleiches gilt für den Rücktransport Ihres 
 Fahrzeugs nach der Reparatur. 
 Reparatur bei Kaskoversicherung SELECT
@@ -1643,7 +1643,7 @@ wurde.
 Garantie
 A.2.5.2.4.4 Für die Fahrzeugreparatur erhalten Sie sechs Jahre Garantie.
 Einschränkung der Leistung
-A.2.5.2.4.5 Wir übernehmen nur 85 Prozent der nach A.2.5.2.1 be rechneten Kosten (ohne Berücksichtigung der Fahrzeugtransportkosten), wenn
+A.2.5.2.4.5 Wir übernehmen nur 85 Prozent der nach A.2.5.2.1 berechneten Kosten (ohne Berücksichtigung der Fahrzeugtransportkosten), wenn
  a Sie vor der Reparaturvergabe keinen Kontakt mit uns 
 aufnehmen, wir deshalb die Werkstatt nicht auswählen 
 können und die Reparatur in einer anderen Werkstatt 
@@ -1692,7 +1692,7 @@ Sie über das Wiederauffinden informiert haben. Kosten
 für die Rückholung zahlen wir nicht.
  Werden wir nicht Eigentümer, rechnen wir den erzielbaren 
 Veräußerungserlös des wiederaufgefundenen Fahrzeugs 
-auf unsere Entschädigung an. Wenn wir Sie bereits ent schädigt haben, müssen Sie uns den erzielbaren Verkaufserlös zurückzahlen.
+auf unsere Entschädigung an. Wenn wir Sie bereits entschädigt haben, müssen Sie uns den erzielbaren Verkaufserlös zurückzahlen.
 A.2.5.5.4 Haben wir die Versicherungsleistung wegen einer Pflichtverletzung (z.B. nach D.1.1, E.1.1 oder E.1.3 oder wegen 
 grober Fahrlässigkeit nach A.2.9.1 Satz 2) gekürzt und 
 wird das Fahrzeug wieder aufgefunden, gilt:
@@ -1720,20 +1720,20 @@ werden Folgeschäden wie Verlust von Treibstoff und Betriebsmitteln (z.B. Öl, K
 Verwaltungskosten, Nutzungsausfall oder Kosten eines 
 Mietfahrzeugs.
 Rest- und Altteile
-A.2.5.7.2 Rest- und Altteile sowie das unreparierte Fahrzeug ver bleiben bei Ihnen und werden zum Veräußerungswert auf 
+A.2.5.7.2 Rest- und Altteile sowie das unreparierte Fahrzeug verbleiben bei Ihnen und werden zum Veräußerungswert auf 
 die Entschädigung angerechnet.
 A.2.5.8 Selbstbeteiligung
  Ist eine Selbstbeteiligung vereinbart, wird diese bei jedem 
 Schadenereignis von der Entschädigung abgezogen. Ihrem Versicherungsschein können Sie entnehmen, ob und 
-in welcher Höhe Sie eine Selbstbeteiligung vereinbart haben. Bei Eigenschäden gemäß A.2.2.2.4 a gilt eine zu sätzliche Selbstbeteiligung in Höhe von 500 EUR je Schadenereignis.
+in welcher Höhe Sie eine Selbstbeteiligung vereinbart haben. Bei Eigenschäden gemäß A.2.2.2.4 a gilt eine zusätzliche Selbstbeteiligung in Höhe von 500 EUR je Schadenereignis.
  Wird ein Bruchschaden an der Windschutzscheibe nicht 
 durch Austausch, sondern durch Reparatur der Scheibe 
 nach Abstimmung mit uns in einer von uns vermittelten 
 Fachwerkstatt beseitigt, ersetzen wir die Reparaturkosten 
 ohne Abzug einer vereinbarten Selbstbeteiligung.
 A.2.6 Sachverständigenverfahren bei Meinungsverschiedenheit über die Schadenhöhe
-A.2.6.1 Bei Meinungsverschiedenheiten zur Schadenhöhe ein schließlich der Feststellung des Wiederbeschaffungswerts 
-oder über den Umfang der erforderlichen Reparaturarbeiten kann vor Klageerhebung ein Sachverständigenaus schuss entscheiden.
+A.2.6.1 Bei Meinungsverschiedenheiten zur Schadenhöhe einschließlich der Feststellung des Wiederbeschaffungswerts 
+oder über den Umfang der erforderlichen Reparaturarbeiten kann vor Klageerhebung ein Sachverständigenausschuss entscheiden.
  Das Sachverständigenverfahren kann von Ihnen oder uns 
 beauftragt werden, sobald der strittige Betrag 1.000 EUR 
 übersteigt.
@@ -1742,7 +1742,7 @@ A.2.6.2 Für den Ausschuss benennen Sie und wir je einen Kraftfahrzeugsachverst�
 von dem jeweils Anderen bestimmt.
 A.2.6.3 Soweit sich der Ausschuss nicht einigt, entscheidet ein 
 weiterer Kraftfahrzeugsachverständiger als Obmann. Er 
-soll vor Beginn des Verfahrens von dem Ausschuss ge wählt werden. Einigt sich der Ausschuss nicht über die 
+soll vor Beginn des Verfahrens von dem Ausschuss gewählt werden. Einigt sich der Ausschuss nicht über die 
 Person des Obmanns, wird er über das zuständige Amtsgericht benannt. Die Entscheidung des Obmanns muss 
 zwischen den jeweils von den beiden Sachverständigen 
 geschätzten Beträgen liegen.
@@ -1750,28 +1750,28 @@ A.2.6.4 Die Kosten des Sachverständigenverfahrens sind im Verhältnis des Obsie
 Ihnen zu tragen.
  Hinweis: Außerdem haben Sie die Möglichkeit, den Rechtsweg zu beschreiten.
 A.2.7 Fälligkeit unserer Zahlung
-A.2.7.1 Sobald wir unsere Zahlungspflicht und die Höhe der Entschädigung festgestellt haben, zahlen wir diese spätes tens innerhalb von zwei Wochen.
+A.2.7.1 Sobald wir unsere Zahlungspflicht und die Höhe der Entschädigung festgestellt haben, zahlen wir diese spätestens innerhalb von zwei Wochen.
 A.2.7.2 Sie können einen angemessenen Vorschuss auf die Entschädigung verlangen, wenn
  – wir unsere Zahlungspflicht festgestellt haben und
  – sich die Höhe der Entschädigung nicht innerhalb eines 
 Monats nach Schadenanzeige feststellen lässt.
-A.2.7.3 Ist das Fahrzeug entwendet worden, ist zunächst abzu warten, ob es wieder auf gefunden wird. Deshalb zahlen 
+A.2.7.3 Ist das Fahrzeug entwendet worden, ist zunächst abzuwarten, ob es wieder auf gefunden wird. Deshalb zahlen 
 wir die Entschädigung frühes tens nach Ablauf eines Monats nach Eingang der in Textform abgegebenen Schadenanzeige.
 A.2.8 Können wir unsere Leistung vom Fahrer zurückfordern, wenn Sie nicht selbst gefahren sind?
  Fährt eine andere Person berechtigterweise das Fahrzeug 
 und kommt es zu einem Schadenereignis, fordern wir von 
-dieser Person unsere Leistungen bei schuldloser oder einfach fahrlässiger Herbeiführung des Schadens nicht zu rück. 
+dieser Person unsere Leistungen bei schuldloser oder einfach fahrlässiger Herbeiführung des Schadens nicht zurück. 
  Jedoch sind wir bei grob fahrlässiger Herbeiführung des 
-Schadens berechtigt, unsere Leistung soweit zurückzu fordern, wie dies der Schwere des Verschuldens ent spricht. Lebt der Fahrer bei Eintritt des Schadens mit Ihnen in häuslicher Gemeinschaft, fordern wir unsere Er satzleistung selbst bei grob fahrlässiger Herbeiführung des 
+Schadens berechtigt, unsere Leistung soweit zurückzufordern, wie dies der Schwere des Verschuldens entspricht. Lebt der Fahrer bei Eintritt des Schadens mit Ihnen in häuslicher Gemeinschaft, fordern wir unsere Ersatzleistung selbst bei grob fahrlässiger Herbeiführung des 
 Schadens nicht zurück.
  Bei vorsätzlicher Herbeiführung des Schadens sind wir 
 berechtigt, unsere Leistungen in voller Höhe zurückzufordern.
  Die Absätze 1 bis 3 gelten entsprechend, wenn eine in der 
 Kfz-Haftpflichtversicherung gemäß A.1.2 mitversicherte 
-Person sowie der Mieter oder der Entleiher einen Scha den herbeiführt.
+Person sowie der Mieter oder der Entleiher einen Schaden herbeiführt.
 A.2.9 Was ist nicht versichert?
 Grobe Fahrlässigkeit
-A.2.9.1 Bei der grob fahrlässigen Herbeiführung des Versiche rungsfalls verzichten wir auf den Einwand der groben Fahrlässigkeit. Ausgenommen von diesem Verzicht sind:
+A.2.9.1 Bei der grob fahrlässigen Herbeiführung des Versicherungsfalls verzichten wir auf den Einwand der groben Fahrlässigkeit. Ausgenommen von diesem Verzicht sind:
  – die grob fahrlässige Ermöglichung des Diebstahls des 
 Fahrzeugs oder seiner Teile,
  – die Herbeiführung eines Schadens infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel. 
@@ -1789,7 +1789,7 @@ Motorsportveranstaltungen oder -aktivitäten
 A.2.9.3 Kein Versicherungsschutz besteht für Schäden aus dem 
 Gebrauch des Fahrzeugs bei einer behördlich genehmigten Motorsportveranstaltung oder Motorsportaktivität, 
 bei der es auf die Erzielung einer Höchstgeschwindigkeit 
-ankommt, einschließlich Rennen, Wettbewerben, Trai nings, Tests und Demonstrationen.
+ankommt, einschließlich Rennen, Wettbewerben, Trainings, Tests und Demonstrationen.
  Darüber hinaus besteht auch kein Versicherungsschutz 
 für jegliche Motorsportaktivität, auch wenn es dabei nicht 
 auf die Erzielung einer Höchstgeschwindigkeit ankommt.
@@ -1824,15 +1824,15 @@ mitgeführter Wohnwagen-, Gepäck- oder Bootsanhänger.
 Versichert sind ebenfalls das Gepäck und die Ladung, sofern diese nicht zu gewerblichen Zwecken mitgeführt werden.
 A.3.4 In welchen Ländern besteht Versicherungsschutz?
  Sie haben mit dem Schutzbrief Versicherungsschutz in 
-den geographischen Grenzen Europas sowie den außereuropäischen Gebieten, die zum Geltungsbereich der Europäischen Union gehören, soweit nachfolgend nicht et was anderes geregelt ist.
+den geographischen Grenzen Europas sowie den außereuropäischen Gebieten, die zum Geltungsbereich der Europäischen Union gehören, soweit nachfolgend nicht etwas anderes geregelt ist.
 A.3.5 Begriffsdefinitionen
 Was versteht man unter Panne oder Unfall?
 A.3.5.1 Unter Panne ist jeder Betriebs-, Bruch- oder Bremsschaden zu verstehen. Unfall ist ein unmittelbar von außen 
 plötzlich mit mechanischer Gewalt auf das Fahrzeug einwirkendes Ereignis. Als Panne gilt bei Elektrofahrzeugen 
 auch ein leerer Akku.
 Was versteht man unter einer Reise?
-A.3.5.2 Reise ist jede Abwesenheit von Ihrem ständigen Wohn sitz. Als Ihr ständiger Wohnsitz gilt der Ort in Deutschland, 
-an dem Sie behördlich gemeldet sind und sich überwie gend aufhalten.
+A.3.5.2 Reise ist jede Abwesenheit von Ihrem ständigen Wohnsitz. Als Ihr ständiger Wohnsitz gilt der Ort in Deutschland, 
+an dem Sie behördlich gemeldet sind und sich überwiegend aufhalten.
 Was versteht man unter Krankheit?
 A.3.5.3 Als unvorhersehbar gilt eine Erkrankung, wenn diese nicht 
 bereits innerhalb der letzten sechs Wochen vor Beginn 
@@ -1847,7 +1847,7 @@ an der Schadenstelle durch ein Pannenhilfsfahrzeug und
 übernehmen die hierdurch entstehenden Kosten. Wird die 
 Hilfe nicht durch unsere Vermittlung organisiert, beläuft 
 sich der Höchstbetrag für diese Leistung einschließ lich 
-der vom Pannenhilfsfahrzeug mitgeführten und verwen deten Kleinteile auf 150 EUR.
+der vom Pannenhilfsfahrzeug mitgeführten und verwendeten Kleinteile auf 150 EUR.
 Abschleppen des Fahrzeugs 
 A.3.6.2 Kann das Fahrzeug an der Schadenstelle nicht wieder fahrbereit gemacht werden, vermitteln wir das Abschleppen des 
 Fahrzeugs vom Schadenort bis zur nächstgelegenen für die 
@@ -1888,7 +1888,7 @@ wird und
  – bis zur Durchführung des Rücktransports oder der Verzollung bzw. Verschrottung untergestellt werden muss.
  Wir übernehmen die Kosten höchstens für zwei Wochen.
 Ersatzteilversand
-A.3.7.3 Können Ersatzteile zur Wiederherstellung der Fahrbereitschaft des Fahrzeugs an einem ausländischen Schadenort oder in dessen Nähe nicht beschafft werden, organi sieren wir für Sie, dass Sie diese auf schnellstmöglichem 
+A.3.7.3 Können Ersatzteile zur Wiederherstellung der Fahrbereitschaft des Fahrzeugs an einem ausländischen Schadenort oder in dessen Nähe nicht beschafft werden, organisieren wir für Sie, dass Sie diese auf schnellstmöglichem 
 Wege erhalten. 
  Wir übernehmen alle entstehenden Versandkosten.
 Fahrzeugtransport nach Fahrzeugausfall
@@ -1918,7 +1918,7 @@ Fahrzeug verschrotten, um die Verzollung zu vermeiden,
 Übernachtung nach Fahrzeugausfall
 A.3.7.6 Wir helfen Ihnen auf Wunsch bei der Beschaffung einer 
 Übernachtungsmöglichkeit und übernehmen die Kosten 
-für höchstens drei Übernachtungen. Wenn Sie die Leis tung Weiter- oder Rückfahrt nach A.3.7.7 in Anspruch nehmen, zahlen wir nur eine Übernachtung. Sobald das Fahrzeug Ihnen wieder fahrbereit zur Verfügung steht, besteht 
+für höchstens drei Übernachtungen. Wenn Sie die Leistung Weiter- oder Rückfahrt nach A.3.7.7 in Anspruch nehmen, zahlen wir nur eine Übernachtung. Sobald das Fahrzeug Ihnen wieder fahrbereit zur Verfügung steht, besteht 
 kein Anspruch auf weitere Übernachtungskosten. 
  Wir übernehmen die Kosten bis höchstens 100 EUR je 
 Übernachtung und Person. Ferner übernehmen wir die 
@@ -1934,7 +1934,7 @@ und
  – eine Rückfahrt vom Zielort zu Ihrem Wohnsitz in 
 Deutsch land,
  – eine Fahrt einer Person von Ihrem Wohnsitz in Deutschland oder vom Zielort zum Schadenort, wenn das Fahrzeug dort fahrbereit gemacht worden ist.
- Die Kostenerstattung erfolgt bei einer einfachen Entfer nung unter 1.200 Bahnkilometern bis zur Höhe der Bahnkosten 1. Klasse einschließlich Zuschlägen, bei größerer 
+ Die Kostenerstattung erfolgt bei einer einfachen Entfernung unter 1.200 Bahnkilometern bis zur Höhe der Bahnkosten 1. Klasse einschließlich Zuschlägen, bei größerer 
 Entfernung bis zur Höhe der Kosten eines Linienflugs der 
 Economy-Klasse sowie für nachgewiesene Taxifahrten bis 
 zu 50 EUR.
@@ -1952,7 +1952,7 @@ A.3.7.9 Wenn Sie auf einer Fahrt oder Reise wegen Verlust des
 Fahrzeugschlüssels mit dem versicherten Fahrzeug nicht 
 mehr weiterfahren können, vermitteln wir die Beschaffung 
 von Ersatzschlüsseln und übernehmen die Kosten für den 
-Versand. Nicht versichert sind die Kosten für die Ersatz schlüssel.
+Versand. Nicht versichert sind die Kosten für die Ersatzschlüssel.
 Fahrzeugabholung nach Fahrerausfall
 A.3.7.10 Wir vermitteln die Verbringung des Fahrzeugs zu Ihrem 
 Wohnsitz in Deutschland, wenn
@@ -1969,11 +1969,11 @@ in jedem Fall die bis zur Abholung der berechtigten Insassen entstehenden und du
 die Kosten einer Rückfahrt zum Wohnsitz des Insassen 
 in Deutschland per Bahn oder Linienflug nach A.3.7.7.
 Krankenrücktransport
-A.3.7.11 Müssen Sie oder eine mitversicherte Person infolge Er krankung an Ihren ständigen Wohnsitz in Deutschland zurücktransportiert werden, vermitteln wir die Durchführung 
+A.3.7.11 Müssen Sie oder eine mitversicherte Person infolge Erkrankung an Ihren ständigen Wohnsitz in Deutschland zurücktransportiert werden, vermitteln wir die Durchführung 
 des Rücktransports. Wir übernehmen dessen Kosten. Art 
 und Zeitpunkt des Rücktransports müssen medizinisch 
 notwendig sein. Unsere Leistung erstreckt sich auch auf 
-die Begleitung des Erkrankten durch einen Arzt oder Sanitäter, wenn diese behördlich oder medizinisch vorge schrieben ist. Außerdem über nehmen wir die bis zum 
+die Begleitung des Erkrankten durch einen Arzt oder Sanitäter, wenn diese behördlich oder medizinisch vorgeschrieben ist. Außerdem über nehmen wir die bis zum 
 Rücktransport entstehenden Übernachtungskosten. Diese 
 müssen jedoch durch die Erkrankung bedingt sein und 
 sind begrenzt auf höchstens drei Übernachtungen bis zu 
@@ -1997,14 +1997,14 @@ Erkrankten durch ihm nahestehende Personen bis zu einem Betrag von 500 EUR.
 Im Todesfall
 A.3.7.14 Im Fall Ihres Todes auf einer Fahrt oder Reise mit dem 
 versicherten Fahrzeug innerhalb des Geltungsbereichs 
-nach A.3.4 vermitteln wir nach Abstimmung mit den An gehörigen
+nach A.3.4 vermitteln wir nach Abstimmung mit den Angehörigen
  – die Bestattung am Ort des Todes oder
  – die Überführung nach Deutschland 
  und übernehmen hierfür die Kosten.
  Diese Leistung gilt auch beim Tod eines berechtigten Insassen.
 Versand von Arzneimitteln
 A.3.7.15 Wenn Sie oder ein berechtigter Insasse des versicherten 
-Fahrzeugs auf einer Auslandsreise verschreibungspflichtige Arzneimittel zur Aufrechterhaltung oder Wiederher stellung der Gesundheit benötigen und diese weder von 
+Fahrzeugs auf einer Auslandsreise verschreibungspflichtige Arzneimittel zur Aufrechterhaltung oder Wiederherstellung der Gesundheit benötigen und diese weder von 
 Ihnen noch von einem Arzt vor Ort beschafft werden können, vermitteln wir den Versand der Arzneimittel und übernehmen die Kosten für den Versand.
  Über die Notwendigkeit des Arzneimittelversands entscheidet der von uns eingeschaltete Arzt nach Rücksprache 
 mit Ihrem behandelnden Arzt im Ausland oder Ihrem Hausarzt. Ein Arzneimittelversand erfolgt nicht, wenn keine Ausfuhr- oder Einfuhrgenehmigung erlangt werden kann oder 
@@ -2028,12 +2028,12 @@ Auslandsreise mit dem versicherten Fahrzeug durch
  – Tod, Erkrankung oder Verletzung von berechtigten Insassen,
  – den Verlust Ihrer Reisezahlungsmittel aufgrund von 
 Dieb stahl, Raub oder sonstigem Abhandenkommen,
- – Panne, Unfall oder Diebstahl des versicherten Fahr zeugs
+ – Panne, Unfall oder Diebstahl des versicherten Fahrzeugs
  in eine finanzielle Notlage kommen, stellen wir den Kontakt zur jeweiligen Hausbank her. Sofern erforderlich, sind 
 wir bei der Über mittlung eines von der Hausbank zur Verfügung gestellten Betrags behilflich. Wenn eine Kontaktaufnahme zur Hausbank innerhalb von 24 Stunden nach 
 dem der Schadenmeldung folgenden Werktag nicht möglich ist, stellen wir Ihnen einen Betrag bis zu 1.500 EUR 
 zur Verfügung. Dieser Betrag ist innerhalb eines Monats 
-nach Beendigung der Reise in einer Summe an uns zu rückzuzahlen. Wenn mehrere Personen infolge desselben
+nach Beendigung der Reise in einer Summe an uns zurückzuzahlen. Wenn mehrere Personen infolge desselben
 
 ===== page 21 =====
 21
@@ -2042,15 +2042,15 @@ Personen zusammen.
 Reiserückruf
 A.3.7.18 Auf Wunsch von Ihnen oder Ihnen nahestehenden Personen veranlassen wir die Ausstrahlung von Reiserückrufen 
 durch Rundfunkanstalten im Falle von
- – Tod, schwerem Unfall oder plötzlicher schwerer Erkrankung von Ihnen oder Ihnen nahen Familienangehöri gen,
- – Schäden an Ihrem Eigentum infolge von Feuer, Ele mentarereignis oder vorsätzlicher Straftat eines Dritten
+ – Tod, schwerem Unfall oder plötzlicher schwerer Erkrankung von Ihnen oder Ihnen nahen Familienangehörigen,
+ – Schäden an Ihrem Eigentum infolge von Feuer, Elementarereignis oder vorsätzlicher Straftat eines Dritten
  sofern der Schaden im Verhältnis zu Ihrer wirtschaftlichen 
 Lage und Ihrem Vermögen erheblich ist.
 Rückreise in besonderen Fällen
 A.3.7.19 Wenn Sie oder ein berechtigter Insasse des versicherten 
 Fahrzeugs die Fahrt oder Reise im Ausland nicht planmäßig oder zu einem anderen als ursprünglich vorgesehenen 
 Zeitpunkt beenden können, weil
- – ein nicht mitreisender naher Verwandter schwer er krankt oder verstorben ist, oder
+ – ein nicht mitreisender naher Verwandter schwer erkrankt oder verstorben ist, oder
  – eine erhebliche Schädigung Ihres Eigentums oder des 
 Eigentums eines berechtigten Insassen infolge von 
 Feuer, Elementarereignis oder vorsätzlicher Straftat eines Dritten eingetreten ist,
@@ -2068,19 +2068,19 @@ und Dolmetscherkosten bis zu 500 EUR sowie eine von
 den Behörden verlangte Strafkaution von bis zu 2.500 EUR 
 vor. Die von uns verauslagten Kosten müssen von Ihnen 
 oder den berechtigten Insassen innerhalb eines Monats 
-nach Beendigung der Reise in einer Summe an uns zu rückgezahlt werden.
+nach Beendigung der Reise in einer Summe an uns zurückgezahlt werden.
 Rücktransport von Haustieren
 A.3.7.21 Wenn Sie oder ein berechtigter Insasse des versicherten 
 Fahrzeugs aufgrund von Tod, Erkrankung oder Verletzung 
 einen mitgeführten Hund oder eine mitgeführte Katze nicht 
 mehr versorgen können, vermitteln wir den Heimtransport 
 der Tiere und übernehmen die hierdurch entstehenden 
-Kosten. Ist nach dem Heimtransport eine Weiterversor gung nicht möglich, vermitteln wir eine anderweitige Unterbringung oder Versorgung der Tiere. Die hierdurch entstehenden Kosten übernehmen wir höchstens für zwei 
+Kosten. Ist nach dem Heimtransport eine Weiterversorgung nicht möglich, vermitteln wir eine anderweitige Unterbringung oder Versorgung der Tiere. Die hierdurch entstehenden Kosten übernehmen wir höchstens für zwei 
 Wochen.
 A.3.8 Was ist nicht versichert?
 Vorsatz und grobe Fahrlässigkeit
 A.3.8.1 Kein Versicherungsschutz besteht für Schäden, die Sie 
-vorsätzlich herbeiführen. Bei grob fahrlässiger Ermögli chung des Diebstahls des Fahrzeugs oder seiner Teile 
+vorsätzlich herbeiführen. Bei grob fahrlässiger Ermöglichung des Diebstahls des Fahrzeugs oder seiner Teile 
 oder bei der Herbeiführung des Schadens infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel sind wir berechtigt, unsere Leistung in einem 
 der Schwere Ihres Verschuldens entsprechenden Verhältnis zu kürzen.
 Motorsportveranstaltungen oder -aktivitäten
@@ -2104,13 +2104,13 @@ A.3.9 Anrechnung ersparter Aufwendungen
  Haben Sie aufgrund unserer Leistungen Kosten erspart, 
 die Sie ohne das Schadenereignis hätten aufwenden müssen, können wir diese von unserer Zahlung abziehen.
 A.3.10 Verpflichtung Dritter
- Soweit im Schadenfall ein Dritter Ihnen gegenüber auf grund eines Vertrags oder einer Mitgliedschaft in einem 
+ Soweit im Schadenfall ein Dritter Ihnen gegenüber aufgrund eines Vertrags oder einer Mitgliedschaft in einem 
 Verband oder Verein zur Leistung oder zur Hilfe verpflichtet ist, gehen diese Ansprüche unseren Leistungsverpflichtungen vor.
 A.4 Kfz-Unfallversicherung – wenn Insassen 
  verletzt oder getötet werden
 A.4.1 Was ist versichert?
 Unfälle bei Gebrauch des Fahrzeugs 
-A.4.1.1 Wir bieten den vereinbarten Versicherungsschutz bei Unfällen der versicherten Person, die in unmittelbarem Zu sammenhang mit dem Gebrauch Ihres Fahrzeugs oder 
+A.4.1.1 Wir bieten den vereinbarten Versicherungsschutz bei Unfällen der versicherten Person, die in unmittelbarem Zusammenhang mit dem Gebrauch Ihres Fahrzeugs oder 
 eines damit verbundenen Anhängers stehen (z.B. Fahren, 
 Ein- und Aussteigen, Be- und Entladen).
 Unfallbegriff 
@@ -2128,23 +2128,23 @@ oder zerreißt.
 Bänder noch Kapseln. Deshalb werden Sie von dieser 
 Regelung nicht erfasst.
  Eine erhöhte Kraftanstrengung ist eine Bewegung, deren 
-Muskeleinsatz über die normalen Handlungen des tägli chen Lebens hinausgeht. Maßgeblich für die Beurteilung 
+Muskeleinsatz über die normalen Handlungen des täglichen Lebens hinausgeht. Maßgeblich für die Beurteilung 
 des Muskel einsatzes sind die individuellen körperlichen 
 Verhältnisse der versicherten Person.
 A.4.2 Wer ist versichert?
 A.4.2.1 Pauschalsystem
  Mit der Kfz-Unfallversicherung nach dem Pauschalsystem 
 sind die jeweiligen berechtigten Insassen des Fahrzeugs 
-ver sichert. Bei zwei und mehr berechtigten Insassen er höht sich die Ver sicherungssumme um 50 Prozent und 
+ver sichert. Bei zwei und mehr berechtigten Insassen erhöht sich die Ver sicherungssumme um 50 Prozent und 
 teilt sich durch die Gesamtzahl der Insassen, unabhängig 
 davon, ob diese zu Schaden kommen. 
 A.4.2.2 Was versteht man unter berechtigten Insassen?
- Berechtigte Insassen sind Personen (Fahrer und alle weiteren Insassen), die sich mit Wissen und Willen des Verfügungsberechtigten in oder auf dem versicherten Fahr zeug befinden oder in unmittelbarem Zusammenhang mit 
+ Berechtigte Insassen sind Personen (Fahrer und alle weiteren Insassen), die sich mit Wissen und Willen des Verfügungsberechtigten in oder auf dem versicherten Fahrzeug befinden oder in unmittelbarem Zusammenhang mit 
 ihrer Beförderung beim Gebrauch des Fahrzeugs tätig 
 werden.
 A.4.3 In welchen Ländern besteht Versicherungsschutz?
- Sie haben in der Kfz-Unfallversicherung Versicherungs schutz in den geographischen Grenzen Europas sowie 
-den außereuropäischen Gebieten, die zum Geltungsbe reich der Euro päischen Union gehören.
+ Sie haben in der Kfz-Unfallversicherung Versicherungsschutz in den geographischen Grenzen Europas sowie 
+den außereuropäischen Gebieten, die zum Geltungsbereich der Euro päischen Union gehören.
 A.4.4 Welche Leistungen umfasst die Kfz-Unfallversicherung? 
  Ihrem Versicherungsschein können Sie entnehmen, welche der nachstehenden Leistungen mit welchen Versicherungssummen vereinbart sind.
 A.4.5 Leistung bei Invalidität 
@@ -2186,7 +2186,7 @@ A.4.5.2.1 Die Invaliditätsleistung erhalten Sie als Einmalzahlung.
  – der unfallbedingte Invaliditätsgrad.
 Bemessung des Invaliditätsgrads, Zeitraum für die Bemessung
 A.4.5.2.2 Der Invaliditätsgrad richtet sich
- – nach der Gliedertaxe (A.4.5.2.3), sofern die betroffe nen Körper teile oder Sinnesorgane dort genannt sind,
+ – nach der Gliedertaxe (A.4.5.2.3), sofern die betroffenen Körper teile oder Sinnesorgane dort genannt sind,
  – ansonsten danach, in welchem Umfang die normale 
 körperliche oder geistige Leistungsfähigkeit dauerhaft 
 beeinträchtigt ist (A.4.5.2.4).
@@ -2232,7 +2232,7 @@ oder Sinnesorgane
 A.4.5.2.6 Durch einen Unfall können mehrere Körperteile oder Sinnesorgane beeinträchtigt sein. Dann werden die Invaliditätsgrade, die nach den vorstehenden Bestimmungen ermittelt wurden, zusammengerechnet.
  Mehr als 100 Prozent werden jedoch nicht berücksichtigt.
 Invaliditätsleistung bei Tod der versicherten Person 
-A.4.5.2.7 Stirbt die versicherte Person vor der Bemessung der In validität, zahlen wir eine Invaliditätsleistung unter folgenden Voraussetzungen:
+A.4.5.2.7 Stirbt die versicherte Person vor der Bemessung der Invalidität, zahlen wir eine Invaliditätsleistung unter folgenden Voraussetzungen:
  – Die versicherte Person ist nicht unfallbedingt innerhalb 
 des ersten Jahres nach dem Unfall verstorben und
  – die sonstigen Voraussetzungen für die Invaliditätsleistung nach A.4.5.1 sind erfüllt.
@@ -2261,7 +2261,7 @@ mitgewirkt haben (Mitwirkungsanteil), mindert sich
 A.4.7.2.2 Beträgt der Mitwirkungsanteil weniger als 25 Prozent, nehmen wir keine Minderung vor.
 A.4.8 Fälligkeit
  Wir erbringen unsere Leistungen, nachdem wir die Erhebungen abgeschlossen haben, die zur Feststellung des 
-Versicherungsfalls und des Umfangs unserer Leistungs pflicht notwendig sind. Dazu gilt Folgendes:
+Versicherungsfalls und des Umfangs unserer Leistungspflicht notwendig sind. Dazu gilt Folgendes:
 Erklärung über die Leistungspflicht
 A.4.8.1 Wir sind verpflichtet, innerhalb eines Monats in Textform 
 zu erklären, ob und in welchem Umfang wir unsere Leistungspflicht anerkennen. Bei Invaliditätsleistung beträgt 
@@ -2335,14 +2335,14 @@ wenn die überwiegende Ursache ein unter diesen Vertrag
 fallendes Unfallereignis nach A.4.1.2 ist.
 Infektionen
 A.4.10.7 Kein Versicherungsschutz besteht bei Infektionen. Bei 
-Wundstarrkrampf und Tollwut besteht jedoch Versiche rungsschutz, wenn die Krankheitserreger durch ein versichertes Unfallereignis sofort oder später in den Körper 
+Wundstarrkrampf und Tollwut besteht jedoch Versicherungsschutz, wenn die Krankheitserreger durch ein versichertes Unfallereignis sofort oder später in den Körper 
 gelangen. Bei anderen Infektionen besteht Versicherungsschutz, wenn die Krankheitserreger durch ein versichertes 
 Unfallereignis, das nicht nur geringfügige Haut- oder 
 Schleimhautverletzungen verursacht, sofort oder später 
-in den Körper gelangen. Bei Infektionen, die durch Heil maßnahmen verursacht sind, besteht Versicherungs schutz, wenn die Heilmaßnahmen durch ein unter diesen 
+in den Körper gelangen. Bei Infektionen, die durch Heilmaßnahmen verursacht sind, besteht Versicherungsschutz, wenn die Heilmaßnahmen durch ein unter diesen 
 Vertrag fallendes Unfallereignis veranlasst waren. 
 Psychische Reaktionen
-A.4.10.8 Kein Versicherungsschutz besteht bei krankhaften Stö rungen infolge psychischer Reaktionen, auch wenn diese 
+A.4.10.8 Kein Versicherungsschutz besteht bei krankhaften Störungen infolge psychischer Reaktionen, auch wenn diese 
 durch einen Unfall verursacht wurden.
 Bauch- und Unterleibsbrüche
 A.4.10.9 Kein Versicherungsschutz besteht bei Bauch- oder Unterleibsbrüchen. Versicherungsschutz besteht jedoch, wenn 
@@ -2360,14 +2360,14 @@ von außen auf seinen Körper wirkendes Ereignis (Unfallereignis) unfreiwillig e
 Aussteigen oder das Be- und Entladen.
 A.5.2 Wer ist versichert?
  Versichert ist der berechtigte Fahrer des Fahrzeugs. Berechtigter Fahrer ist eine Person, die mit Wissen und Willen des Verfügungsberechtigten das Fahrzeug lenkt.
- Im Todesfall des Fahrers sind seine Hinterbliebenen be züglich ihrer gesetzlichen Unterhaltsansprüche mitversichert.
+ Im Todesfall des Fahrers sind seine Hinterbliebenen bezüglich ihrer gesetzlichen Unterhaltsansprüche mitversichert.
 A.5.3 Versicherte Fahrzeuge
  Die Fahrerschutzversicherung kann nur für Pkw und Campingfahrzeuge vereinbart werden. Versicherungsschutz 
-besteht für das im Versicherungsschein genannte Fahr zeug, für das auch eine Kfz-Haftpflichtversicherung bei 
+besteht für das im Versicherungsschein genannte Fahrzeug, für das auch eine Kfz-Haftpflichtversicherung bei 
 uns besteht.
 A.5.4 In welchen Ländern besteht Versicherungsschutz?
  In der Fahrerschutzversicherung besteht Versicherungsschutz in den geographischen Grenzen Europas sowie 
-den außereuropäischen Gebieten, die zum Geltungsbe reich der Euro päischen Union gehören.
+den außereuropäischen Gebieten, die zum Geltungsbereich der Euro päischen Union gehören.
 A.5.5 Was leisten wir in der Fahrerschutzversicherung?
 Was wir ersetzen 
 A.5.5.1 Wir ersetzen den unfallbedingten Personenschaden (z.B. 
@@ -2386,13 +2386,13 @@ Dritten (z.B. Schädiger, Haftpflichtversicherer, Krankenkasse, Rentenversicheru
 Arbeitgeber) Anspruch auf Ersatz Ihres Schadens oder 
 Anspruch auf deckungsgleiche (kongruente) Leistungen 
 haben.
- Ausnahme: Soweit Sie einen solchen Anspruch nicht erfolgversprechend durchsetzen können, leisten wir den noch, wenn nachfolgende Voraussetzungen vorliegen: 
+ Ausnahme: Soweit Sie einen solchen Anspruch nicht erfolgversprechend durchsetzen können, leisten wir dennoch, wenn nachfolgende Voraussetzungen vorliegen: 
  − Sie haben den Anspruch in Textform geltend gemacht. 
  − Sie haben weitere zur Durchsetzung Ihres Anspruchs 
 erforderliche Anstrengungen unternommen, die Ihnen 
 billigerweise zumutbar waren. 
  − Sie haben Ihren Anspruch wirksam an uns abgetreten. 
- Hinweis: Ansprüche gegen Dritte sind nicht immer wirk sam abtretbar. Unter anderem können Ansprüche gegen 
+ Hinweis: Ansprüche gegen Dritte sind nicht immer wirksam abtretbar. Unter anderem können Ansprüche gegen 
 Sozial versicherungsträger (z.B. Krankenkasse, Rentenversicherungsträger) häufig nicht oder nur mit deren Zustimmung abgetreten werden. In diesen Fällen können wir 
 nicht im Voraus Leistungen erbringen, sondern erst dann, 
 wenn abschließend geklärt ist, dass keine Ansprüche gegenüber Dritten bestehen. 
@@ -2426,11 +2426,11 @@ A.5.7.1 Kein Versicherungsschutz besteht bei Unfällen, die dem
 Fahrer dadurch zustoßen, dass er vorsätzlich eine Straftat 
 begeht oder versucht.
 Psychische Reaktionen
-A.5.7.2 Kein Versicherungsschutz besteht bei krankhaften Stö rungen infolge psychischer Reaktionen, auch wenn diese 
+A.5.7.2 Kein Versicherungsschutz besteht bei krankhaften Störungen infolge psychischer Reaktionen, auch wenn diese 
 durch einen Unfall verursacht wurden.
 Schäden an der Bandscheibe
 A.5.7.3 Kein Versicherungsschutz besteht bei Schäden an Bandscheiben. Versicherungsschutz besteht jedoch, wenn ein 
-unter diesen Vertrag fallendes Unfallereignis diese Ge sundheitsschäden überwiegend (das heißt: zu mehr als 
+unter diesen Vertrag fallendes Unfallereignis diese Gesundheitsschäden überwiegend (das heißt: zu mehr als 
 50 Prozent) verursacht.
 Ansprüche Dritter
 A.5.7.4 Ansprüche, die von anderen Versicherern, Arbeitgebern, 
@@ -2458,7 +2458,7 @@ Ihren Personen- und Sachschaden, für den der Unfallgegner einzutreten hat, so, 
 Kfz-haftpflichtver sichert wäre.
 Personen- und Sachschaden
 A.6.1.2 Ein Personenschaden liegt vor, wenn eine Person verletzt 
-oder getötet wird. Ein Sachschaden liegt vor, wenn Sa chen beschädigt oder zerstört werden oder abhanden kommen.
+oder getötet wird. Ein Sachschaden liegt vor, wenn Sachen beschädigt oder zerstört werden oder abhandenkommen.
 Gegnerisches Fahrzeug
 A.6.1.3 Beim gegnerischen Unfallfahrzeug muss es sich um ein 
 versicherungspflichtiges Kraftfahrzeug handeln, das im 
@@ -2466,7 +2466,7 @@ Ausland zugelassen ist. Außerdem muss der Schaden beim
 Gebrauch des gegnerischen Unfallfahrzeugs entstehen.
 Reise und Fahrt
 A.6.1.4 Versichert sind Reisen oder Fahrten mit dem versicherten 
-Fahrzeug. Bei einem Auslandsaufenthalt besteht der Versicherungsschutz höchstens für die Dauer von drei Mo naten.
+Fahrzeug. Bei einem Auslandsaufenthalt besteht der Versicherungsschutz höchstens für die Dauer von drei Monaten.
 A.6.2 Wer ist versichert?
  Versichert sind Sie, die berechtigten Fahrzeuginsassen, 
 der Halter und der Eigentümer des Fahrzeugs.
@@ -2487,9 +2487,9 @@ A.6.5 Bis zu welcher Höhe leisten wir (Versicherungssummen)?
 Unsere Leistung für ein Schadenereignis ist beschränkt 
 auf die Höhe der Versicherungssumme für Personen-, 
 Sach- und Vermögensschäden, die Sie mit uns in der KfzHaftpflichtversicherung für Schadenfälle in Deutschland 
-für Ihr Fahrzeug vereinbart haben. Mehrere zeitlich zu sammenhängende Schäden, die dieselbe Ursache haben, 
+für Ihr Fahrzeug vereinbart haben. Mehrere zeitlich zusammenhängende Schäden, die dieselbe Ursache haben, 
 gelten als ein einziges Schadenereignis. Die Höhe Ihrer 
-Versicherungssumme können Sie dem Versicherungs schein entnehmen. Leistungen werden auf die Kfz-Haft pflichtversicherungssummen angerechnet.
+Versicherungssumme können Sie dem Versicherungsschein entnehmen. Leistungen werden auf die Kfz-Haftpflichtversicherungssummen angerechnet.
 A.6.6 Welches Recht gilt?
  Wir leisten nach deutschem Recht. Bei straßenverkehrsrechtlichen Fragen wenden wir das Recht des Unfall landes 
 an.
@@ -2517,10 +2517,10 @@ A.6.8.2 Wenden Sie sich nach einem Schadenereignis allerdings
 zuerst an uns, sind wir Ihnen gegenüber abweichend von 
 A.6.8.1 zur Leistung verpflichtet.
 Anrechnung
-A.6.8.3 Leistungen eines Dritten, insbesondere die eines ausländischen Kfz-Haftpflichtversicherers, rechnen wir auf un sere Leistungen an.
+A.6.8.3 Leistungen eines Dritten, insbesondere die eines ausländischen Kfz-Haftpflichtversicherers, rechnen wir auf unsere Leistungen an.
 A.6.9 Fälligkeit, Zahlung für eine mitversicherte Person
 Fälligkeit der Leistung und Vorschusszahlung
-A.6.9.1 Sobald wir unsere Zahlungspflicht und die Höhe der Entschädigung festgestellt haben, zahlen wir diese spätes tens innerhalb von zwei Wochen aus.
+A.6.9.1 Sobald wir unsere Zahlungspflicht und die Höhe der Entschädigung festgestellt haben, zahlen wir diese spätestens innerhalb von zwei Wochen aus.
  Haben wir unsere Zahlungspflicht festgestellt, lässt sich 
 jedoch die Höhe der Entschädigung nicht innerhalb eines 
 Monats nach der Schadenanzeige feststellen, können Sie 
@@ -2538,7 +2538,7 @@ A.7 Kfz-Umweltschadenversicherung – für
 A.7.1 Was ist versichert?
 Sie haben mit Ihrem Fahrzeug die Umwelt geschädigt
 A.7.1.1 Wir stellen Sie von öffentlich-rechtlichen Ansprüchen zur 
-Sanierung von Umweltschäden nach dem Umweltscha densgesetz (USchadG) frei. Voraussetzung ist, dass diese durch einen Unfall, eine Panne oder eine plötzliche und 
+Sanierung von Umweltschäden nach dem Umweltschadensgesetz (USchadG) frei. Voraussetzung ist, dass diese durch einen Unfall, eine Panne oder eine plötzliche und 
 unfallartige Störung des bestimmungsgemäßen Gebrauchs 
 des Fahrzeugs (Betriebsstörung) verursacht worden sind.
  Ausgenommen vom Versicherungsschutz sind Ansprüche, 
@@ -2555,7 +2555,7 @@ Regulierungsvollmacht
 A.7.1.4 Wir sind bevollmächtigt, alle uns zur Abwicklung des Schadens zweckmäßig erscheinenden Erklärungen im Rahmen 
 pflichtgemäßen Ermessens abzugeben. Dies schließt Erklärungen zur Abwehr unberechtigter Inanspruchnahme 
 durch die Behörde oder einen sonstigen Dritten ein.
- Kommt es in einem Versicherungsfall zu einem Verwal tungsverfahren oder Rechtsstreit gegen Sie, so sind wir 
+ Kommt es in einem Versicherungsfall zu einem Verwaltungsverfahren oder Rechtsstreit gegen Sie, so sind wir 
 zur Verfahrens- und Prozessführung bevollmächtigt. Wir 
 führen das Verwaltungsverfahren oder den Rechtsstreit in 
 Ihrem Namen auf unsere Kosten.
@@ -2566,7 +2566,7 @@ A.7.3 Versicherungssumme, Höchstzahlung
 für alle Versicherungsfälle eines Versicherungsjahres beträgt das Doppelte der vereinbarten Versicherungssumme.
 A.7.4 In welchen Ländern besteht Versicherungsschutz?
 Geltungsbereich
- Abweichend von A.1.4 besteht Versicherungsschutz au ßerhalb des Anwendungsbereichs des USchadG auch in 
+ Abweichend von A.1.4 besteht Versicherungsschutz außerhalb des Anwendungsbereichs des USchadG auch in 
 den Ländern des Europäischen Wirtschaftsraums (EWR), 
 soweit die EU-Umwelthaftungsrichtlinie (2004/35/EG) gilt 
 oder sinngemäße Anwendung findet. Versicherungsschutz 
@@ -2584,9 +2584,9 @@ Ausbringungsschäden
 A.7.5.3 Nicht versichert sind Schäden, die durch Lieferung, Verwen dung oder Freisetzung von Klärschlamm, Jauche, Gülle, festem Stalldung, Pflanzenschutz-, Dünge- oder Schädlingsbekämpfungsmitteln resultieren. Versicherungsschutz 
 besteht jedoch, wenn diese Stoffe durch plötzliche und unfallartige Ereignisse bestimmungswidrig und unbeabsichtigt 
 in die Umwelt gelangen, diese Stoffe durch Niederschläge 
-plötzlich abgeschwemmt werden oder in andere Grund stücke abdriften.
+plötzlich abgeschwemmt werden oder in andere Grundstücke abdriften.
 Bewusste Verstöße gegen Regelungen, die dem Umweltschutz dienen
-A.7.5.4 Nicht versichert sind Schäden, die durch bewusste Ver stöße gegen dem Umweltschutz dienende Gesetze, Verordnungen, behördliche Anordnungen oder Verfügungen 
+A.7.5.4 Nicht versichert sind Schäden, die durch bewusste Verstöße gegen dem Umweltschutz dienende Gesetze, Verordnungen, behördliche Anordnungen oder Verfügungen 
 entstehen.
 Vertragliche Ansprüche
 A.7.5.5 Nicht versichert sind Ansprüche, die aufgrund vertraglicher 
@@ -2610,7 +2610,7 @@ Bestimmungen vorläufigen Versicherungsschutz:
 Kfz-Haftpflichtversicherung
 B.2.1 Händigen wir Ihnen die Versicherungsbestätigung aus oder 
 nennen wir Ihnen bei elektronischer Versicherungsbestätigung die Versicherungsbestätigungs-Nummer, haben Sie 
-in der Kfz-Haftpflichtversicherung vorläufigen Versiche rungsschutz zu dem vereinbarten Zeitpunkt, spätestens 
+in der Kfz-Haftpflichtversicherung vorläufigen Versicherungsschutz zu dem vereinbarten Zeitpunkt, spätestens 
 ab dem Tag, an dem das Fahrzeug unter Verwendung der 
 Versicherungsbestätigung zugelassen wird. Ist das Fahrzeug bereits auf Sie zugelassen, beginnt der vorläufige 
 Versicherungsschutz ab dem vereinbarten Zeitpunkt. 
@@ -2627,7 +2627,7 @@ wenn
  – wir Ihren Antrag unverändert angenommen haben und
  – Sie den ersten oder einmaligen Beitrag nicht unverzüglich nach Ablauf von zwei Wochen nach Zugang des 
 Versicherungsscheins bezahlt haben.
- Sie haben dann von Anfang an keinen Versicherungs schutz; dies gilt nur, wenn Sie die nicht rechtzeitige Zahlung zu vertreten haben.
+ Sie haben dann von Anfang an keinen Versicherungsschutz; dies gilt nur, wenn Sie die nicht rechtzeitige Zahlung zu vertreten haben.
 Kündigung des vorläufigen Versicherungsschutzes
 B.2.5 Sie und wir sind berechtigt, den vorläufigen Versicherungsschutz jederzeit zu kündigen. Unsere Kündigung wird erst 
 nach Ablauf von zwei Wochen ab Zugang der Kündigung 
@@ -2651,7 +2651,7 @@ Sie haben diesen Beitrag dann unverzüglich zu zahlen.
 Weicht der Ver sicherungsschein von Ihrem Antrag oder 
 getroffenen Vereinbarungen ab, ist der erste oder einmalige Beitrag frühestens einen Monat nach Zugang des Versicherungsscheins zu zahlen.
 Nicht rechtzeitige Zahlung
-C.1.2 Zahlen Sie den ersten oder einmaligen Beitrag nicht rechtzeitig, haben Sie von Anfang an keinen Versicherungs schutz, es sei denn, Sie haben die Nichtzahlung oder verspätete Zahlung nicht zu vertreten. Haben Sie die nicht 
+C.1.2 Zahlen Sie den ersten oder einmaligen Beitrag nicht rechtzeitig, haben Sie von Anfang an keinen Versicherungsschutz, es sei denn, Sie haben die Nichtzahlung oder verspätete Zahlung nicht zu vertreten. Haben Sie die nicht 
 rechtzeitige Zahlung jedoch zu vertreten, beginnt der Versicherungsschutz erst ab der Zahlung des Beitrags.
 C.1.3 Außerdem können wir vom Vertrag zurücktreten, solange 
 der Beitrag nicht gezahlt ist. Der Rücktritt ist ausgeschlossen, wenn Sie die verspätete Zahlung nicht zu vertreten 
@@ -2674,7 +2674,7 @@ C.2.4 Sind Sie mit der Zahlung dieser Beträge nach Ablauf der
 zweiwöchigen Zahlungsfrist noch in Verzug, können wir 
 den Vertrag mit sofortiger Wirkung kündigen. Unsere Kündigung wird unwirksam, wenn Sie diese Beträge innerhalb 
 eines Monats ab Zugang der Kündigung zahlen. Haben 
-wir die Kündigung zusammen mit der Mahnung ausge sprochen, wird die Kündigung unwirksam, wenn Sie in nerhalb eines Monats nach Ablauf der in der Mahnung 
+wir die Kündigung zusammen mit der Mahnung ausgesprochen, wird die Kündigung unwirksam, wenn Sie innerhalb eines Monats nach Ablauf der in der Mahnung 
 genannten Zahlungsfrist zahlen. 
  Für Schadenereignisse, die in der Zeit nach Ablauf der 
 zweiwöchigen Zahlungsfrist bis zu Ihrer Zahlung eintreten, 
@@ -2691,7 +2691,7 @@ Fahrzeugs und dem Beginn der Versicherung des anderen Fahrzeugs sind nicht mehr 
 vergangen,
  – Fahrzeugart und Verwendungszweck der Fahrzeuge 
 sind gleich. 
- Kündigen wir das Versicherungsverhältnis wegen Nicht zahlung, können wir von Ihnen eine Geschäftsgebühr entsprechend C.1.3 verlangen.
+ Kündigen wir das Versicherungsverhältnis wegen Nichtzahlung, können wir von Ihnen eine Geschäftsgebühr entsprechend C.1.3 verlangen.
 C.4 Zahlungsperiode
  Beiträge für Ihre Versicherung müssen Sie entsprechend 
 der vereinbarten Zahlungsperiode (= Versicherungsperiode) 
@@ -2737,7 +2737,7 @@ angegebenen Zweck verwendet werden (siehe Anhang 3
 zur Begriffsbestimmung für Art und Verwendung des Fahrzeugs).
 Nutzung nur durch den berechtigten Fahrer
 D.1.1.2 Das Fahrzeug darf nur von einem berechtigten Fahrer gebraucht werden. Berechtigter Fahrer ist, wer das Fahrzeug 
-mit Wissen und Willen des Verfügungsberechtigten ge braucht. Außerdem dürfen Sie, der Halter oder der Eigentümer des Fahrzeugs es nicht wissentlich ermöglichen, 
+mit Wissen und Willen des Verfügungsberechtigten gebraucht. Außerdem dürfen Sie, der Halter oder der Eigentümer des Fahrzeugs es nicht wissentlich ermöglichen, 
 dass das Fahrzeug von einem unberechtigten Fahrer gebraucht wird.
 Fahren nur mit Fahrerlaubnis
 D.1.1.3 Der Fahrer des Fahrzeugs darf das Fahrzeug auf öffentlichen Wegen oder Plätzen nur mit der erforderlichen Fahrerlaubnis benutzen. Außerdem dürfen Sie, der Halter oder 
@@ -2746,12 +2746,12 @@ hat.
 Nicht genehmigte Rennen
 D.1.1.4 Das Fahrzeug darf nicht zu behördlich nicht genehmigten 
 Fahrveranstaltungen verwendet werden, bei denen es auf 
-Erzielung einer Höchstgeschwindigkeit ankommt (Ren nen). Dies gilt auch für die dazugehörigen Übungsfahrten.
+Erzielung einer Höchstgeschwindigkeit ankommt (Rennen). Dies gilt auch für die dazugehörigen Übungsfahrten.
  Hinweis: Beachten Sie auch Ihre Pflichten nach D.1.2.2 
 und die Ausschlüsse nach A.1.5.2, A.2.9.3, A.3.8.2, 
 A.4.10.3, A.5.7.5 und A.6.7.1.
 Fahrzeuge mit Wechselkennzeichen
-D.1.1.5 Der Fahrer darf ein mit einem Wechselkennzeichen zu gelassenes Fahrzeug auf öffentlichen Wegen oder Plätzen 
+D.1.1.5 Der Fahrer darf ein mit einem Wechselkennzeichen zugelassenes Fahrzeug auf öffentlichen Wegen oder Plätzen 
 nur benutzen, wenn das Wechselkennzeichen vollständig 
 angebracht ist.
 
@@ -2771,11 +2771,11 @@ der durch alkoholische Getränke oder andere berauschende Mittel nicht in der La
 Fahrerschutzversicherung besteht für solche Fahrten nach 
 A.2.9.1, A.3.8.1, A.4.10.2, D.1.4.1 kein oder eingeschränkter Versicherungsschutz.
 Motorsportveranstaltungen oder -aktivitäten 
-D.1.2.2 Das Fahrzeug darf nur dann bei einer Motorsportveran staltung oder Motorsportaktivität, einschließlich Rennen, 
+D.1.2.2 Das Fahrzeug darf nur dann bei einer Motorsportveranstaltung oder Motorsportaktivität, einschließlich Rennen, 
 Wettbewerben, Trainings, Tests und Demonstrationen, gebraucht werden, wenn 
  – das Fahrzeug in einem hierfür abgegrenzten Gebiet mit 
 Zugangsbeschränkungen gebraucht wird und 
- – für diesen Gebrauch des Fahrzeugs eine Motorsport haftpflichtversicherung nach Maßgabe § 5d des Pflichtversicherungsgesetzes besteht. 
+ – für diesen Gebrauch des Fahrzeugs eine Motorsporthaftpflichtversicherung nach Maßgabe § 5d des Pflichtversicherungsgesetzes besteht. 
  Außerdem dürfen Sie, der Halter oder der Eigentümer das 
 Fahrzeug nur unter den genannten Voraussetzungen für 
 diese Fahrten gebrauchen lassen. 
@@ -2794,23 +2794,23 @@ D.1.4.1 Das Fahrzeug darf nicht gefahren werden, wenn der Fahrer durch alkoholis
 Mittel nicht in der Lage ist, das Fahrzeug sicher zu führen.
  Hinweis: Auch in der Kfz-Haftpflicht-, Kasko-, Schutzbrief- 
 und Kfz-Unfallversicherung besteht für solche Fahrten 
-nach D.1.2, A.2.9.1, A.3.8.1, A.4.10.2 kein oder einge schränkter Versicherungsschutz.
+nach D.1.2, A.2.9.1, A.3.8.1, A.4.10.2 kein oder eingeschränkter Versicherungsschutz.
 Gurtpflicht
-D.1.4.2 Der Fahrer muss während der Fahrt einen vorgeschrie benen Sicherheitsgurt angelegt haben, es sei denn, das 
+D.1.4.2 Der Fahrer muss während der Fahrt einen vorgeschriebenen Sicherheitsgurt angelegt haben, es sei denn, das 
 Nichtanlegen ist gesetzlich erlaubt.
 D.2 Welche Folgen hat eine Verletzung dieser 
 Pflichten?
 Leistungsfreiheit bzw. Leistungskürzung
 D.2.1 Verletzen Sie vorsätzlich eine Ihrer in D.1 geregelten Pflichten, haben Sie keinen Versicherungsschutz. Verletzen Sie 
 Ihre Pflichten grob fahrlässig, sind wir berechtigt, unsere 
-Leistung in einem der Schwere Ihres Verschuldens ent sprechenden Verhältnis zu kürzen. Weisen Sie nach, dass 
+Leistung in einem der Schwere Ihres Verschuldens entsprechenden Verhältnis zu kürzen. Weisen Sie nach, dass 
 Sie die Pflicht nicht grob fahrlässig verletzt haben, bleibt 
 der Versicherungsschutz bestehen.
  Bei einer Verletzung der Pflicht in der Kfz-Haftpflichtversicherung aus D.1.2.1 Satz 2 sind wir Ihnen, dem Halter oder 
-Eigentümer gegenüber nicht von der Leistungspflicht befreit, soweit Sie, der Halter oder Eigentümer als Fahr zeuginsasse, der das Fahrzeug nicht geführt hat, einen 
+Eigentümer gegenüber nicht von der Leistungspflicht befreit, soweit Sie, der Halter oder Eigentümer als Fahrzeuginsasse, der das Fahrzeug nicht geführt hat, einen 
 Personen schaden erlitten haben. In Betracht kommende 
 Schadenersatzansprüche können jedoch gekürzt werden 
-oder entfallen, wenn und soweit Ihnen ein eigenes Ver schulden an dem erlittenen Personenschaden zur Last 
+oder entfallen, wenn und soweit Ihnen ein eigenes Verschulden an dem erlittenen Personenschaden zur Last 
 fällt.
 D.2.2 Abweichend von D.2.1 sind wir zur Leistung verpflichtet, 
 soweit die Pflicht verletzung weder für den Eintritt des Versicherungsfalls noch für den Umfang unserer Leistungspflicht ursächlich ist. Dies gilt nicht, wenn Sie die Pflicht 
@@ -2823,7 +2823,7 @@ und den mitversicherten Personen gegenüber auf den Betrag von höchstens je 5.0
 vorgenommenen Gefahrerhöhung (§§ 23, 26 Versicherungsvertragsgesetz) vollständig oder teilweise von der 
 Leistungspflicht befreit sind.
 D.2.4 Gegenüber einem Fahrer, der das Fahrzeug durch eine 
-vorsätzlich begangene Straftat erlangt (z.B. durch Dieb stahl), sind wir vollständig von der Verpflichtung zur Leistung frei.
+vorsätzlich begangene Straftat erlangt (z.B. durch Diebstahl), sind wir vollständig von der Verpflichtung zur Leistung frei.
 E Ihre Pflichten im Schadenfall und Folgen 
 einer Pflichtverletzung
 E.1 Welche Pflichten haben Sie im Schadenfall?
@@ -2835,7 +2835,7 @@ E.1.1.2 Ermittelt die Polizei, die Staatsanwaltschaft oder eine andere Behörde 
 Dies gilt auch, wenn Sie uns das Schadenereignis bereits 
 gemeldet haben.
 Aufklärungspflicht
-E.1.1.3 Sie müssen alles tun, was zur Aufklärung des Versiche rungsfalls und des Umfangs unserer Leistungspflicht er forderlich ist. Sie müssen dabei insbesondere folgende 
+E.1.1.3 Sie müssen alles tun, was zur Aufklärung des Versicherungsfalls und des Umfangs unserer Leistungspflicht erforderlich ist. Sie müssen dabei insbesondere folgende 
 Pflichten beachten:
  – Sie dürfen den Unfallort nicht verlassen, ohne die gesetzlich erforderlichen Feststellungen zu ermöglichen 
 oder die dabei erforderliche Wartezeit zu beachten. Ist 
@@ -2853,22 +2853,22 @@ diese zu beschaffen.
 erforderlichen Weisungen befolgen, soweit dies für Sie 
 zumutbar ist.
  – Sie müssen uns Untersuchungen zu den Umständen 
-des Schadenereignisses und zu unserer Leistungs pflicht ermöglichen, soweit es Ihnen zumutbar ist.
+des Schadenereignisses und zu unserer Leistungspflicht ermöglichen, soweit es Ihnen zumutbar ist.
 Schadenminderungspflicht
 E.1.1.4 Sie sind verpflichtet, bei Eintritt des Schadenereignisses 
 nach Möglichkeit für die Abwendung und Minderung des 
 Schadens zu sorgen.
- Sie haben hierbei unsere Weisungen, soweit für Sie zu mutbar, zu befolgen.
+ Sie haben hierbei unsere Weisungen, soweit für Sie zumutbar, zu befolgen.
 E.1.2 Zusätzlich in der Kfz-Haftpflichtversicherung
 Bei außergerichtlich geltend gemachten Ansprüchen
 E.1.2.1 Werden gegen Sie Ansprüche geltend gemacht, sind Sie 
 verpflichtet, uns dies innerhalb einer Woche nach der Erhebung des Anspruchs mitzuteilen.
 Anzeige von Kleinschäden
 E.1.2.2 Wenn Sie einen Sachschaden, der voraussichtlich nicht 
-mehr als 500 EUR beträgt, selbst regulieren oder regulieren wollen, müssen Sie uns den Schadenfall erst anzei gen, wenn Ihnen die Selbstregulierung nicht gelingt.
+mehr als 500 EUR beträgt, selbst regulieren oder regulieren wollen, müssen Sie uns den Schadenfall erst anzeigen, wenn Ihnen die Selbstregulierung nicht gelingt.
 Bei gerichtlich geltend gemachten Ansprüchen
 E.1.2.3 Wird ein Anspruch gegen Sie gerichtlich geltend gemacht 
-(z.B. Klage, Mahnbescheid), haben Sie uns dies unver züglich anzuzeigen.
+(z.B. Klage, Mahnbescheid), haben Sie uns dies unverzüglich anzuzeigen.
 E.1.2.4 Sie müssen uns die Führung des Rechtsstreits überlassen. 
 Wir sind berechtigt, auch in Ihrem Namen einen Rechtsanwalt zu beauftragen. Diesem müssen Sie Vollmacht sowie alle erforderlichen Auskünfte erteilen und angeforderte Unterlagen zur Verfügung stellen.
 
@@ -2903,37 +2903,37 @@ Original belege zum Nachweis der Schadenhöhe vorlegen
 und die behandelnden Ärzte im Rahmen von § 213 Versicherungsvertragsgesetz von der Schweigepflicht entbinden.
 E.1.5 Zusätzlich in der Kfz-Unfallversicherung
 Anzeige des Todesfalls innerhalb 48 Stunden 
-E.1.5.1 Hat der Unfall den Tod einer versicherten Person zur Folge, müssen die aus dem Versicherungsvertrag Begüns tigten uns dies innerhalb von 48 Stunden melden. Dies 
+E.1.5.1 Hat der Unfall den Tod einer versicherten Person zur Folge, müssen die aus dem Versicherungsvertrag Begünstigten uns dies innerhalb von 48 Stunden melden. Dies 
 gilt auch, wenn der Unfall schon angezeigt ist. Uns ist das 
 Recht zu verschaffen, eine Obduktion durch einen von 
 uns beauftragten Arzt vornehmen zu lassen.
 Medizinische Versorgung
-E.1.5.2 Nach einem Unfall, der zu einer Leistung durch uns führen kann, müssen Sie unverzüglich einen Arzt hinzuzie hen, seine Anordnungen befolgen und uns unterrichten.
+E.1.5.2 Nach einem Unfall, der zu einer Leistung durch uns führen kann, müssen Sie unverzüglich einen Arzt hinzuziehen, seine Anordnungen befolgen und uns unterrichten.
 Medizinische Aufklärung
 E.1.5.3 Für die Prüfung unserer Leistungspflicht benötigen wir 
 mög licherweise Auskünfte von
  – Ärzten, die Sie vor oder nach dem Unfall behandelt 
 oder untersucht haben.
  – anderen Versicherern, Versicherungsträgern und Behörden.
- Sie müssen es uns ermöglichen, die erforderlichen Aus künfte zu erhalten. Dazu können Sie den Ärzten und den 
+ Sie müssen es uns ermöglichen, die erforderlichen Auskünfte zu erhalten. Dazu können Sie den Ärzten und den 
 genannten Stellen erlauben, uns die Auskünfte direkt zu 
 erteilen. Ansonsten müssen Sie die Auskünfte selbst einholen und uns zur Verfügung stellen.
  Wir beauftragen Ärzte, falls dies für die Prüfung unserer 
-Leistungspflicht erforderlich ist. Von diesen Ärzten müs sen Sie sich untersuchen lassen. Wir tragen die notwendigen Kosten und den Verdienstausfall, der durch die Untersuchung entsteht.
+Leistungspflicht erforderlich ist. Von diesen Ärzten müssen Sie sich untersuchen lassen. Wir tragen die notwendigen Kosten und den Verdienstausfall, der durch die Untersuchung entsteht.
  Sie haben erforderlichenfalls darauf hinzuwirken, dass angeforderte Berichte alsbald erstellt werden.
 Frist zur Feststellung und Geltendmachung der Invalidität
 E.1.5.4 Beachten Sie auch die 15-Monatsfrist für die Feststellung 
 und Geltendmachung der Invalidität nach A.4.5.1.3.
 E.1.6 Zusätzlich in der Fahrerschutzversicherung
 Medizinische Versorgung
-E.1.6.1 Nach einem Unfall, der zu einer Leistung durch uns führen kann, müssen Sie unverzüglich einen Arzt hinzuzie hen, seine Anordnungen befolgen und uns unterrichten.
+E.1.6.1 Nach einem Unfall, der zu einer Leistung durch uns führen kann, müssen Sie unverzüglich einen Arzt hinzuziehen, seine Anordnungen befolgen und uns unterrichten.
 Medizinische Aufklärung
 E.1.6.2 Für die Prüfung unserer Leistungspflicht benötigen wir 
 mög licherweise Auskünfte von
  – Ärzten, die Sie vor oder nach dem Unfall behandelt 
 oder untersucht haben.
  – anderen Versicherern, Versicherungsträgern und Behörden.
- Sie müssen es uns ermöglichen, die erforderlichen Aus künfte zu erhalten. Dazu können Sie den Ärzten und den 
+ Sie müssen es uns ermöglichen, die erforderlichen Auskünfte zu erhalten. Dazu können Sie den Ärzten und den 
 genannten Stellen erlauben, uns die Auskünfte direkt zu 
 erteilen. Ansonsten müssen Sie die Auskünfte selbst einholen und uns zur Verfügung stellen.
  Wir beauftragen Ärzte, falls dies für die Prüfung unserer 
@@ -2942,8 +2942,8 @@ Sie sich untersuchen lassen. Wir tragen die notwendigen
 Kosten und den Verdienstausfall, der durch die Untersuchung entsteht.
  Sie haben erforderlichenfalls darauf hinzuwirken, dass angeforderte Berichte alsbald erstellt werden.
 Aufklärung Ihrer Ansprüche gegen Dritte
-E.1.6.3 Sie müssen alles tun, was der Aufklärung möglicher An sprüche gegen Dritte dienen kann. Insbesondere müssen 
-Sie unsere Fragen zu möglichen Ansprüchen gegen Dritte, die sich auf den Umfang unserer Leistungspflicht auswirken können, wahrheitsgemäß und vollständig beant worten. Entsprechende Nachweise müssen Sie uns vorlegen.
+E.1.6.3 Sie müssen alles tun, was der Aufklärung möglicher Ansprüche gegen Dritte dienen kann. Insbesondere müssen 
+Sie unsere Fragen zu möglichen Ansprüchen gegen Dritte, die sich auf den Umfang unserer Leistungspflicht auswirken können, wahrheitsgemäß und vollständig beantworten. Entsprechende Nachweise müssen Sie uns vorlegen.
 Wahrung Ihrer Ansprüche gegen Dritte
 E.1.6.4 Sie haben Ihren Anspruch gegen den Dritten unter Beachtung der Form- und Fristvorschriften zu wahren, soweit 
 Ihnen dies zumutbar ist.
@@ -2981,9 +2981,9 @@ oder gerichtlichen Verfahrens.
 E.1.8.3 Sie müssen nach Möglichkeit für die Abwendung und Minderung des Schadens sorgen. Unsere Weisungen sind zu 
 befolgen, soweit es für Sie zumutbar ist. Sie haben uns 
 ausführliche und wahrheitsgemäße Schadenberichte zu 
-erstatten und uns bei der Schadenermittlung und -regu lierung zu unterstützen. Alle Umstände, die für die Bearbeitung des Schadens wichtig sind, müssen Sie uns mitteilen. Außerdem müssen Sie uns alle dafür angeforderten 
+erstatten und uns bei der Schadenermittlung und -regulierung zu unterstützen. Alle Umstände, die für die Bearbeitung des Schadens wichtig sind, müssen Sie uns mitteilen. Außerdem müssen Sie uns alle dafür angeforderten 
 Schriftstücke übersenden. 
-E.1.8.4 Maßnahmen und Pflichten im Zusammenhang mit Um weltschäden sind unverzüglich mit uns abzustimmen.
+E.1.8.4 Maßnahmen und Pflichten im Zusammenhang mit Umweltschäden sind unverzüglich mit uns abzustimmen.
 
 ===== page 29 =====
 29
@@ -2997,7 +2997,7 @@ E.2 Welche Folgen hat eine Verletzung dieser
  Pflichten?
 Leistungsfreiheit bzw. Leistungskürzung
 E.2.1 Verletzen Sie vorsätzlich eine Ihrer in E.1.1 bis E.1.8 geregelten Pflichten, haben Sie keinen Versicherungsschutz. 
- Verletzen Sie Ihre Pflichten grob fahrlässig, sind wir be rechtigt, unsere Leistung in einem der Schwere Ihres Verschuldens entsprechenden Verhältnis zu kürzen. Weisen 
+ Verletzen Sie Ihre Pflichten grob fahrlässig, sind wir berechtigt, unsere Leistung in einem der Schwere Ihres Verschuldens entsprechenden Verhältnis zu kürzen. Weisen 
 Sie nach, dass Sie die Pflicht nicht grob fahrlässig verletzt 
 haben, bleibt der Versicherungsschutz bestehen.
  Für die vollständige oder teilweise Leistungsfreiheit bei 
@@ -3045,10 +3045,10 @@ F Rechte und Pflichten der mitversicherten
 Pflichten mitversicherter Personen
 F.1 Für mitversicherte Personen finden die Regelungen zu 
 Ihren Pflichten sinngemäße Anwendung. Dies gilt für die 
-Technische Aufsicht nur insoweit, wie es nach der Kraft fahrzeug-Pflichtversicherungsverordnung zulässig ist.
+Technische Aufsicht nur insoweit, wie es nach der Kraftfahrzeug-Pflichtversicherungsverordnung zulässig ist.
 Ausübung der Rechte
 F.2 Die Ausübung der Rechte der versicherten Personen aus 
-dem Versicherungsvertrag steht nur Ihnen als Versiche rungsnehmer zu, soweit nichts anderes geregelt ist. Eine 
+dem Versicherungsvertrag steht nur Ihnen als Versicherungsnehmer zu, soweit nichts anderes geregelt ist. Eine 
 andere Regelung ist das Geltendmachen von Ansprüchen 
 in der Kfz-Haftpflichtversicherung nach A.1.2.
 Auswirkungen einer Pflichtverletzung auf mitversicherte 
@@ -3065,20 +3065,20 @@ G Laufzeit und Kündigung des Vertrags,
  Veräußerung des Fahrzeugs, Wagniswegfall
 G.1 Wie lange läuft der Versicherungsvertrag?
 Vertragsdauer
-G.1.1 Die Laufzeit Ihres Vertrags ergibt sich aus Ihrem Versi cherungsschein.
+G.1.1 Die Laufzeit Ihres Vertrags ergibt sich aus Ihrem Versicherungsschein.
 Automatische Verlängerung
-G.1.2 Ist der Vertrag mit einer Laufzeit von einem Jahr abge schlossen, verlängert er sich zum Ablauf um jeweils ein 
+G.1.2 Ist der Vertrag mit einer Laufzeit von einem Jahr abgeschlossen, verlängert er sich zum Ablauf um jeweils ein 
 weiteres Jahr, wenn nicht Sie oder wir den Vertrag kündigen. 
  Dies gilt auch, wenn für die erste Laufzeit nach Abschluss 
 des Vertrags deshalb weniger als ein Jahr vereinbart ist, 
 um die folgenden Versicherungsjahre zu einem bestimmten Kalendertag beginnen zu lassen.
 Verträge mit einer Laufzeit unter einem Jahr
 G.1.3 Ist die Laufzeit ausdrücklich mit weniger als einem Jahr 
-vereinbart, endet der Vertrag zu dem vereinbarten Zeit punkt, ohne dass es einer Kündigung bedarf.
+vereinbart, endet der Vertrag zu dem vereinbarten Zeitpunkt, ohne dass es einer Kündigung bedarf.
 G.2 Wann und aus welchem Anlass können Sie 
 den Versicherungsvertrag kündigen?
 Kündigung zum Ablauf des Versicherungsjahres
-G.2.1 Sie können den Vertrag zum Ablauf des Versicherungs jahres kündigen. Die Kündigung ist nur wirksam, wenn sie 
+G.2.1 Sie können den Vertrag zum Ablauf des Versicherungsjahres kündigen. Die Kündigung ist nur wirksam, wenn sie 
 uns spätestens einen Monat vor Ablauf zugeht.
 Kündigung des vorläufigen Versicherungsschutzes
 G.2.2 Sie sind berechtigt, einen vorläufigen Versicherungsschutz 
@@ -3119,14 +3119,14 @@ nach J.1 bis J.3 den Beitrag, können Sie den Vertrag innerhalb eines Monats nac
 über die Beitragserhöhung kündigen. Die Kündigung ist 
 sofort wirksam, frühestens jedoch zu dem Zeitpunkt, zu 
 dem die Beitragserhöhung wirksam geworden wäre. Wir 
-teilen Ihnen die Beitragserhöhung spätestens einen Mo nat vor dem Wirksamwerden mit und weisen Sie auf Ihr 
+teilen Ihnen die Beitragserhöhung spätestens einen Monat vor dem Wirksamwerden mit und weisen Sie auf Ihr 
 Kündigungsrecht hin.
 Kündigungsrecht bei geänderter Verwendung des Fahrzeugs
 G.2.8 Ändert sich die Art und Verwendung des Fahrzeugs nach 
 K.5 und erhöht sich der Beitrag dadurch um mehr als 
 10 Prozent, können Sie den Vertrag innerhalb eines Monats nach Zugang unserer Mitteilung ohne Einhaltung einer Frist kündigen.
 Kündigungsrecht bei Bedingungsänderung
-G.2.9 Machen wir von unserem Recht zur Bedingungsanpas sung nach N Gebrauch, können Sie den Vertrag innerhalb 
+G.2.9 Machen wir von unserem Recht zur Bedingungsanpassung nach N Gebrauch, können Sie den Vertrag innerhalb 
 von sechs Wochen nach Zugang unserer Mitteilung über 
 die Bedingungsanpassung kündigen. Die Kündigung ist 
 sofort wirksam, frühestens jedoch zum Zeitpunkt des Wirksamwerdens der Bedingungsänderung. Wir teilen Ihnen 
@@ -3134,7 +3134,7 @@ die Änderung spätestens sechs Wochen vor dem Wirksamwerden mit und weisen Sie 
 G.3 Wann und aus welchem Anlass können wir 
 den Versicherungsvertrag kündigen?
 Kündigung zum Ablauf
-G.3.1 Wir können den Vertrag zum Ablauf des Versicherungs jahres kündigen. Die Kündigung ist nur wirksam, wenn sie 
+G.3.1 Wir können den Vertrag zum Ablauf des Versicherungsjahres kündigen. Die Kündigung ist nur wirksam, wenn sie 
 Ihnen spätestens einen Monat vor Ablauf zugeht.
 Kündigung des vorläufigen Versicherungsschutzes
 G.3.2 Wir sind berechtigt, einen vorläufigen Versicherungsschutz 
@@ -3144,7 +3144,7 @@ Kündigung nach einem Schadenereignis
 G.3.3 Nach dem Eintritt eines Schadenereignisses können wir 
 den Vertrag kündigen. Die Kündigung muss Ihnen innerhalb eines Monats nach Beendigung der Verhandlungen 
 über die Entschädigung oder innerhalb eines Monats zugehen, nachdem wir in der Kfz-Haftpflichtversicherung unsere Leis tungspflicht anerkannt oder zu Unrecht abgelehnt 
-haben. Das Gleiche gilt, wenn wir Ihnen in der Kfz-Haft pflichtversicherung die Weisung erteilen, es über den Anspruch des Dritten zu einem Rechtsstreit kommen zu lassen. Außerdem können wir in der Kfz-Haftpflichtversicherung den Vertrag bis zum Ablauf eines Monats seit der 
+haben. Das Gleiche gilt, wenn wir Ihnen in der Kfz-Haftpflichtversicherung die Weisung erteilen, es über den Anspruch des Dritten zu einem Rechtsstreit kommen zu lassen. Außerdem können wir in der Kfz-Haftpflichtversicherung den Vertrag bis zum Ablauf eines Monats seit der 
 Rechtskraft des im Rechtsstreit mit dem Dritten ergangenen Urteils kündigen. Unsere Kündigung wird einen Monat 
 nach ihrem Zugang bei Ihnen wirksam.
 Kündigung bei Nichtzahlung des Folgebeitrags
@@ -3152,11 +3152,11 @@ G.3.4 Haben Sie einen ausstehenden Folgebeitrag zuzüglich
 Kosten und Zinsen trotz unserer Zahlungsaufforderung 
 nach C.2.2 nicht innerhalb der zweiwöchigen Frist gezahlt, 
 können wir den Vertrag mit sofortiger Wirkung kündigen. 
-Unsere Kündigung wird unwirksam, wenn Sie diese Be träge innerhalb eines Monats ab Zugang der Kündigung 
+Unsere Kündigung wird unwirksam, wenn Sie diese Beträge innerhalb eines Monats ab Zugang der Kündigung 
 zahlen (siehe auch C.2.4).
 Kündigung bei Verletzung Ihrer Pflichten bei Gebrauch des 
 Fahrzeugs
-G.3.5 Haben Sie eine Ihrer Pflichten bei Gebrauch des Fahr zeugs nach D verletzt, können wir innerhalb eines Monats, 
+G.3.5 Haben Sie eine Ihrer Pflichten bei Gebrauch des Fahrzeugs nach D verletzt, können wir innerhalb eines Monats, 
 nachdem wir von der Pflichtverletzung Kenntnis erlangt 
 haben, den Vertrag mit sofortiger Wirkung kündigen. Dies 
 gilt nicht, wenn Sie nachweisen, dass Sie die Pflicht weder vorsätzlich noch grob fahrlässig verletzt haben.
@@ -3168,7 +3168,7 @@ die Kündigung nach Ablauf von einem Monat nach ihrem
 Zugang bei Ihnen wirksam.
 Kündigung bei Veräußerung oder Zwangsversteigerung des 
 Fahrzeugs
-G.3.7 Bei Veräußerung oder Zwangsversteigerung des Fahr zeugs nach G.7 können wir dem Erwerber gegenüber kündigen. Wir haben die Kündigung innerhalb eines Monats 
+G.3.7 Bei Veräußerung oder Zwangsversteigerung des Fahrzeugs nach G.7 können wir dem Erwerber gegenüber kündigen. Wir haben die Kündigung innerhalb eines Monats 
 ab dem Zeitpunkt auszusprechen, zu dem wir von der 
 Veräußerung oder Zwangsversteigerung Kenntnis erlangt 
 haben. Unsere Kündigung wird einen Monat nach ihrem 
@@ -3179,7 +3179,7 @@ sind jeweils rechtlich selbstständige Verträge. Die Kündigung eines dieser Ve
 anderer nicht. Abweichend hiervon enden bei einer Kündigung der Kfz-Haftpflichtversicherung die anderen für das 
 versicherte Fahrzeug bestehenden Versicherungen mit 
 der Beendigung der Kfz-Haftpflichtversicherung.
-G.4.2 Sie und wir sind berechtigt, bei Vorliegen eines Kündi gungsanlasses zu einem dieser Verträge die gesamte KfzVersicherung für das Fahrzeug zu kündigen.
+G.4.2 Sie und wir sind berechtigt, bei Vorliegen eines Kündigungsanlasses zu einem dieser Verträge die gesamte KfzVersicherung für das Fahrzeug zu kündigen.
 G.4.3 Kündigen wir von mehreren für das Fahrzeug abgeschlossenen Verträgen nur einen, können Sie die Kündigung auf 
 die gesamte Kfz-Versicherung ausdehnen. Hierzu müssen 
 Sie uns innerhalb von zwei Wochen nach Zugang unserer 
@@ -3210,7 +3210,7 @@ entweder von Ihnen oder vom Erwerber verlangen.
 Anzeige der Veräußerung
 G.7.4 Sie und der Erwerber sind verpflichtet, uns die Veräußerung des Fahrzeugs unverzüglich anzuzeigen. Unterbleibt 
 die Mitteilung, droht unter den Voraussetzungen des § 97 
-Versicherungsvertragsgesetz der Verlust des Versiche rungsschutzes.
+Versicherungsvertragsgesetz der Verlust des Versicherungsschutzes.
 Kündigung des Vertrags
 G.7.5 Im Falle der Veräußerung können der Erwerber nach G.2.5 
 und G.2.6 oder wir nach G.3.7 den Vertrag kündigen. Dann 
@@ -3238,16 +3238,16 @@ H.1.2 Der Vertrag geht in eine beitragsfreie Ruheversicherung
 H.1.3 Die Regelungen nach H.1.1 und H.1.2 gelten nicht für 
 Wohnwagenanhänger sowie bei Verträgen mit ausdrücklich kürzerer Vertragsdauer als ein Jahr.
 Umfang der Ruheversicherung
-H.1.4 Mit der beitragsfreien Ruheversicherung gewähren wir Ihnen während der Dauer der Außerbetriebsetzung einge schränkten Versicherungsschutz.
+H.1.4 Mit der beitragsfreien Ruheversicherung gewähren wir Ihnen während der Dauer der Außerbetriebsetzung eingeschränkten Versicherungsschutz.
  Der Ruheversicherungsschutz umfasst
  – die Kfz-Haftpflichtversicherung,
  – die Teilkaskoversicherung, wenn für das Fahrzeug zum 
 Zeitpunkt der Außerbetriebsetzung eine Voll- oder eine 
 Teilkaskoversicherung bestand und
  – die Kfz-Umweltschadenversicherung.
- Kein Versicherungsschutz besteht für den Camping-In haltsschutz während der beitragsfreien Ruheversicherung.
+ Kein Versicherungsschutz besteht für den Camping-Inhaltsschutz während der beitragsfreien Ruheversicherung.
 Ihre Pflichten bei der Ruheversicherung
-H.1.5 Während der Dauer der Ruheversicherung sind Sie ver pflichtet, das Fahrzeug
+H.1.5 Während der Dauer der Ruheversicherung sind Sie verpflichtet, das Fahrzeug
  – in einem Einstellraum (z.B. einer Einzel- oder Sammelgarage) oder
  – auf einem umfriedeten Abstellplatz (z.B. durch Zaun, 
 Hecke, Mauer umschlossen)
@@ -3264,8 +3264,8 @@ Ruheversicherung mit einer Versicherungsbestätigung eines anderen Versicherers 
 den Vertrag fortzusetzen und den anderen Versicherer zur 
 Aufhebung des Vertrags aufzufordern.
 H.2 Welche Besonderheiten gelten bei Saisonkennzeichen?
-H.2.1 Für Fahrzeuge, die mit einem Saisonkennzeichen zuge lassen sind, gewähren wir den vereinbarten Versicherungsschutz während des auf dem amtlichen Kennzeichen dokumentierten Zeitraums (Saison).
-H.2.2 Außerhalb der Saison haben Sie Ruheversicherungs schutz nach H.1.4 und H.1.5.
+H.2.1 Für Fahrzeuge, die mit einem Saisonkennzeichen zugelassen sind, gewähren wir den vereinbarten Versicherungsschutz während des auf dem amtlichen Kennzeichen dokumentierten Zeitraums (Saison).
+H.2.2 Außerhalb der Saison haben Sie Ruheversicherungsschutz nach H.1.4 und H.1.5.
 H.2.3 Für Fahrten außerhalb der Saison haben Sie innerhalb 
 des für den Halter zuständigen Zulassungsbezirks und 
 eines angrenzenden Bezirks in der Kfz-Haftpflicht ver sicherung Versicherungsschutz, wenn diese Fahrten
@@ -3274,8 +3274,8 @@ eines angrenzenden Bezirks in der Kfz-Haftpflicht ver sicherung Versicherungssch
 Abgasuntersuchung
  durchgeführt werden.
 H.2.4 Für Verträge von Wohnwagenanhängern wird abweichend 
-von H.2.1 der Jahresbeitrag berechnet. Versicherungs schutz besteht auch außerhalb des Saisonzeitraums.
-H.2.5 Wird ein Vertrag für ein Fahrzeug, das mit einem Saisonkennzeichen zugelassen ist, während des Saisonzeit raums beendet, erfolgt die Abrechnung des Vertrags zum 
+von H.2.1 der Jahresbeitrag berechnet. Versicherungsschutz besteht auch außerhalb des Saisonzeitraums.
+H.2.5 Wird ein Vertrag für ein Fahrzeug, das mit einem Saisonkennzeichen zugelassen ist, während des Saisonzeitraums beendet, erfolgt die Abrechnung des Vertrags zum 
 Zeitpunkt der Beendigung.
 H.3 Fahrten mit ungestempelten Kennzeichen
 Versicherungsschutz in der Kfz-Haftpflichtversicherung
@@ -3324,7 +3324,7 @@ I.1 Einstufung in Schadenfreiheitsklassen
  In der Kfz-Haftpflicht- und der Vollkaskoversicherung richtet sich die Einstufung Ihres Vertrags in eine SF-Klasse 
 und der sich daraus ergebende Beitragssatz nach Ihrem 
 Schadenverlauf. Siehe dazu die Tabellen in Anhang 1.
- Dies gilt nicht für Sonderfahrzeuge jeder Art ausgenom men Krankenwagen, Anhänger, Auflieger und Wechselaufbauten jeder Art, Fahrzeuge mit rotem Kenn zeichen oder 
+ Dies gilt nicht für Sonderfahrzeuge jeder Art ausgenommen Krankenwagen, Anhänger, Auflieger und Wechselaufbauten jeder Art, Fahrzeuge mit rotem Kenn zeichen oder 
 Kurzzeitkennzeichen.
 I.2 Ersteinstufung
 I.2.1 Ersteinstufung in SF-Klasse 0
@@ -3338,12 +3338,12 @@ Sonderersteinstufung in SF-Klasse 1/2
 I.2.2.1 Beginnt Ihr Vertrag für einen Pkw, ein Kraftrad oder ein 
 Campingfahrzeug ohne Übernahme eines Schadenverlaufs nach I.6, wird er in die SF-Klasse 1/2 eingestuft, wenn
  – auf Sie bereits ein Pkw, ein Kraftrad oder ein Campingfahrzeug zugelassen ist und der Vertrag zu diesem 
-Zeitpunkt in der Kfz-Haftpflichtversicherung mindes tens in die SF-Klasse 1/2 eingestuft ist, oder
+Zeitpunkt in der Kfz-Haftpflichtversicherung mindestens in die SF-Klasse 1/2 eingestuft ist, oder
  – auf Ihren Ehepartner, Ihren eingetragenen Lebenspartner oder Ihren mit Ihnen in häuslicher Gemeinschaft 
 lebenden Lebenspartner bereits ein Pkw, ein Kraftrad 
 oder ein Campingfahrzeug zugelassen ist und der Vertrag zu diesem Zeitpunkt in der Kfz-Haftpflichtversicherung mindestens in die SF-Klasse 1/2 eingestuft ist 
 bzw. ein Pkw, ein Kraftrad oder ein Campingfahrzeug 
-auf ein Elternteil zugelassen ist, bei unserer Gesell schaft versichert und in der Kfz-Haftpflichtversicherung 
+auf ein Elternteil zugelassen ist, bei unserer Gesellschaft versichert und in der Kfz-Haftpflichtversicherung 
 mindestens in die SF-Klasse 1/2 eingestuft ist, oder
  – Sie seit mindestens drei Jahren eine Fahrerlaubnis für 
 Pkw oder Krafträder besitzen, die von einem Mitgliedstaat des Europäischen Wirtschaftsraums erteilt wurde 
@@ -3362,32 +3362,32 @@ und Fahrer alter mindestens 23 Jahre
 I.2.2.3 Beginnt Ihr Vertrag für einen Pkw, ein Kraftrad oder ein 
 Campingfahrzeug ohne Übernahme eines Schadenverlaufs nach I.6, wird er in die gleiche SF-Klasse wie das 
 Erstfahrzeug eingestuft, wenn
- – auf Sie, Ihren Ehepartner, Ihren eingetragenen Lebenspartner oder Ihren mit Ihnen in häuslicher Gemein schaft lebenden Lebenspartner bereits ein Pkw, ein 
+ – auf Sie, Ihren Ehepartner, Ihren eingetragenen Lebenspartner oder Ihren mit Ihnen in häuslicher Gemeinschaft lebenden Lebenspartner bereits ein Pkw, ein 
 Kraftrad oder ein Campingfahrzeug zugelassen und 
 bei unserer Gesellschaft versichert ist und der Vertrag 
 zu diesem Zeitpunkt in der Kfz-Haftpflichtversicherung 
 in die SF-Klasse 1, 2 oder 3 eingestuft ist, 
- – Sie und der jeweilige Fahrer mindestens das 23. Le bensjahr vollendet haben und
+ – Sie und der jeweilige Fahrer mindestens das 23. Lebensjahr vollendet haben und
  – das Fahrzeug auf Sie zugelassen ist.
- Liegt diese Voraussetzung nicht mehr vor, wird Ihr Vertrag ab diesem Zeitpunkt in diejenige SF-Klasse ein gestuft, die sich ergeben hätte, wenn der Vertrag bei 
+ Liegt diese Voraussetzung nicht mehr vor, wird Ihr Vertrag ab diesem Zeitpunkt in diejenige SF-Klasse eingestuft, die sich ergeben hätte, wenn der Vertrag bei 
 Beginn nach I.2.2.1 eingestuft worden wäre.
  Sondereinstufung in SF-Klasse 4 bei Zweitwagen und 
  Fahrer alter mindestens 23 Jahre
 I.2.2.4 Beginnt Ihr Vertrag für einen Pkw, ein Kraftrad oder ein 
 Campingfahrzeug ohne Übernahme eines Schadenverlaufs nach I.6, wird er in die SF-Klasse 4 eingestuft, wenn
- – auf Sie, Ihren Ehepartner, Ihren eingetragenen Lebenspartner oder Ihren mit Ihnen in häuslicher Gemein schaft lebenden Lebenspartner bereits ein Pkw, ein 
+ – auf Sie, Ihren Ehepartner, Ihren eingetragenen Lebenspartner oder Ihren mit Ihnen in häuslicher Gemeinschaft lebenden Lebenspartner bereits ein Pkw, ein 
 Kraftrad oder ein Campingfahrzeug zugelassen und 
 bei unserer Gesellschaft versichert ist und der Vertrag 
 zu diesem Zeitpunkt in der Kfz-Haftpflichtversicherung 
 mindestens in die SF-Klasse 4 eingestuft ist,
- – Sie und der jeweilige Fahrer mindestens das 23. Le bensjahr vollendet haben und
+ – Sie und der jeweilige Fahrer mindestens das 23. Lebensjahr vollendet haben und
  – das Fahrzeug auf Sie zugelassen ist.
- Liegt diese Voraussetzung nicht mehr vor, wird Ihr Vertrag ab diesem Zeitpunkt in diejenige SF-Klasse ein gestuft, die sich ergeben hätte, wenn der Vertrag bei 
+ Liegt diese Voraussetzung nicht mehr vor, wird Ihr Vertrag ab diesem Zeitpunkt in diejenige SF-Klasse eingestuft, die sich ergeben hätte, wenn der Vertrag bei 
 Beginn nach I.2.2.1 eingestuft worden wäre.
 Sondereinstufung YoungDriver
 I.2.2.5 Beginnt Ihr Vertrag für ein Fahrzeug ohne Übernahme eines Schadenverlaufs nach I.6 und hat für Sie ein YoungDriver-Vertrag bei unserer Gesellschaft bestanden, rechnen wir Ihnen beim Abschluss einer Kfz-Ver sicherung auf 
 Ihren Namen bei den WGV Ver siche rungen einmalig eine 
-bestimmte SF-Klasse an. Diese richtet sich nach der Vereinbarung „A.2 Ansammeln schadenfreier Jahre“ (Allge meine Bedingungen für die YoungDriver-Versicherung) 
+bestimmte SF-Klasse an. Diese richtet sich nach der Vereinbarung „A.2 Ansammeln schadenfreier Jahre“ (Allgemeine Bedingungen für die YoungDriver-Versicherung) 
 Ihres YoungDriver-Vertrags.
 I.2.3 Anrechnung des Schadenverlaufs der Kfz-Haftpflichtver sicherung in der Vollkaskoversicherung
  Ist das versicherte Fahrzeug ein Pkw, ein Kraftrad oder 
@@ -3461,16 +3461,16 @@ I.3.6.1 Wenn Sie bei unserer Gesellschaft einen Pkw, ein Kraftrad oder ein Campi
 Sie für die Kfz-Haftpflicht- und – sofern vereinbart – für 
 die Vollkaskoversicherung gegen Beitragszuschlag einen 
 Rabattschutz abschließen. Wenn zum Zeitpunkt des Schadens der Rabattschutz besteht, wird pro Versicherungsjahr 
-jeweils ein belastender Schaden gemäß I.4.2 so behan delt, als sei er nicht gemeldet worden. Ihr Vertrag wird trotz 
-des Schadens im Folgejahr in die nächst bessere Scha denfreiheitsklasse gestuft. Die Regelungen gemäß I.5 bleiben hiervon unberührt.
+jeweils ein belastender Schaden gemäß I.4.2 so behandelt, als sei er nicht gemeldet worden. Ihr Vertrag wird trotz 
+des Schadens im Folgejahr in die nächst bessere Schadenfreiheitsklasse gestuft. Die Regelungen gemäß I.5 bleiben hiervon unberührt.
 Voraussetzungen
 I.3.6.2 Der Rabattschutz kann vereinbart werden, wenn sich Ihr 
 Vertrag in der Kfz-Haftpflicht- und – sofern vereinbart – in 
-der Vollkaskoversicherung mindestens in der Schaden freiheitsklasse 4 befindet (Sondereinstufungen werden dabei nicht berücksichtigt). 
+der Vollkaskoversicherung mindestens in der Schadenfreiheitsklasse 4 befindet (Sondereinstufungen werden dabei nicht berücksichtigt). 
  Wird neben der Kfz-Haftpflicht- auch eine Vollkaskoversicherung abgeschlossen, kann der Rabattschutz nur für 
 beide Versicherungsarten gleichzeitig abgeschlossen werden.
 Wegfall der Voraussetzungen
-I.3.6.3 Stellt sich nachträglich heraus, dass die genannten Vor aussetzungen bei Beginn des Rabattschutzes nicht erfüllt 
+I.3.6.3 Stellt sich nachträglich heraus, dass die genannten Voraussetzungen bei Beginn des Rabattschutzes nicht erfüllt 
 sind, entfällt dieser rückwirkend für beide Versicherungsarten. Der Beitragszuschlag für den Rabattschutz wird Ihnen rückwirkend ab Vertragsbeginn erstattet. In diesem 
 Fall erfolgt – sofern zwischenzeitlich ein Schadenfall eingetreten ist – eine Rückstufung des Vertrags gemäß Anhang 1.
  Der Rabattschutz endet während der Vertragslaufzeit zu 
@@ -3484,7 +3484,7 @@ Rückstufung. Dies gilt für die Kfz-Haftpflicht- als auch für
 die Vollkaskoversicherung.
 Laufzeit und Kündigung
 I.3.6.5 Den Rabattschutz können Sie für die Dauer eines Versicherungsjahres abschließen. Wenn Sie den Rabattschutz 
-nicht spätestens einen Monat vor Ablauf des Versiche rungsjahres in Textform kündigen, verlängert sich dieser 
+nicht spätestens einen Monat vor Ablauf des Versicherungsjahres in Textform kündigen, verlängert sich dieser 
 um jeweils ein Jahr. Nach Wirksamwerden der Kündigung 
 erfolgt für jeden belastenden Schaden eine Rückstufung 
 gemäß Anhang 1.
@@ -3495,15 +3495,15 @@ I.4 Was bedeutet schadenfreier oder schadenbelasteter Verlauf?
 I.4.1 Schadenfreier Verlauf
 I.4.1.1 Ein schadenfreier Verlauf des Vertrags liegt unter folgenden Voraussetzungen vor:
  – Der Versicherungsschutz hat von Anfang bis Ende eines Kalenderjahres ununterbrochen bestanden und
- – uns wurde in dieser Zeit kein Schadenereignis gemeldet, für das wir Entschädigungen leisten oder Rück stellungen bilden mussten. Dazu zählen nicht Kosten 
+ – uns wurde in dieser Zeit kein Schadenereignis gemeldet, für das wir Entschädigungen leisten oder Rückstellungen bilden mussten. Dazu zählen nicht Kosten 
 für Gutachter, Rechtsberatung und Prozesse.
 I.4.1.2 Trotz Meldung eines Schadenereignisses gilt der Vertrag 
 jeweils als schadenfrei, wenn eine der folgenden Voraussetzungen vorliegt:
  a Wir leisten Entschädigungen oder bilden Rückstellungen: 
  – nur aufgrund von Abkommen der Versicherungsunternehmen untereinander oder mit Sozialversicherungsträgern oder 
- – wegen der Ausgleichspflicht aufgrund einer Mehr fachversicherung.
+ – wegen der Ausgleichspflicht aufgrund einer Mehrfachversicherung.
  b Wir lösen Rückstellungen für das Schadenereignis in 
-den drei auf die Schadenmeldung folgenden Kalenderjahren auf, ohne eine Entschädigung geleistet zu ha ben.
+den drei auf die Schadenmeldung folgenden Kalenderjahren auf, ohne eine Entschädigung geleistet zu haben.
  c Der Schädiger oder dessen Haftpflichtversicherung erstatten uns unsere Entschädigung in vollem Umfang.
  d Wir leisten in der Vollkaskoversicherung oder bilden 
 Rückstellungen für ein Schadenereignis, das unter die 
@@ -3516,9 +3516,9 @@ zwar in vollem Umfang haftet,
  – Sie aber gegenüber dem Haftpflichtversicherer keinen Anspruch haben, weil dieser den Versicherungsschutz ganz oder teilweise versagt hat.
  f Ein Schaden, der ausschließlich öffentlich-rechtliche 
 Ansprüche auslöst, die nach A.7 versichert sind, führt 
-zu keiner Rückstufung Ihres Kfz-Haftpflichtversiche rungsvertrags.
+zu keiner Rückstufung Ihres Kfz-Haftpflichtversicherungsvertrags.
  g Eine Reparatur nach dem Smart-Repair-Verfahren führt 
-zu keiner Rückstufung Ihres Vollkasko-Schadenfrei heitsrabatts.
+zu keiner Rückstufung Ihres Vollkasko-Schadenfreiheitsrabatts.
 I.4.2 Schadenbelasteter Verlauf
 I.4.2.1 Ein schadenbelasteter Verlauf des Vertrags liegt vor, wenn 
 Sie uns während eines Kalenderjahres ein oder mehrere 
@@ -3537,7 +3537,7 @@ Sie nach Abschluss der Schadenregulierung über die Höhe unserer Entschädigung
 nicht mehr als 1.000 EUR beträgt.
  Erstatten Sie uns die Entschädigung der Kfz-Haft pflichtver sicherung bzw. der Vollkasko innerhalb von zwölf Monaten nach unserer Mitteilung, wird der jeweilige Vertrag 
 als schadenfrei behandelt.
- Haben wir Sie über den Abschluss der Schadenregulie rung und über die Höhe des Erstattungsbetrags unterrichtet und müssen wir eine weitere Entschädigung leisten, 
+ Haben wir Sie über den Abschluss der Schadenregulierung und über die Höhe des Erstattungsbetrags unterrichtet und müssen wir eine weitere Entschädigung leisten, 
 führt dies nicht zu einer Erhöhung des Erstattungsbetrags.
 I.6 Übernahme eines Schadenverlaufs
 I.6.1 In welchen Fällen wird ein Schadenverlauf 
@@ -3552,14 +3552,14 @@ I.6.1.1 Sie haben das versicherte Fahrzeug anstelle eines anderen Fahrzeugs ange
 Rabatttausch
 I.6.1.2 a Sie besitzen neben dem versicherten Fahrzeug noch 
 ein anderes Fahrzeug. Sie veräußern dieses oder setzen es ohne Ruheversicherung außer Betrieb und beantragen die Übernahme des Schadenverlaufs.
-I.6.1.2 b Sie versichern ein weiteres Fahrzeug. Dieses soll überwiegend von demselben Personenkreis benutzt wer den, wie das bereits versicherte Fahrzeug. Sie bean tragen, dass der Schadenverlauf von dem bisherigen 
+I.6.1.2 b Sie versichern ein weiteres Fahrzeug. Dieses soll überwiegend von demselben Personenkreis benutzt werden, wie das bereits versicherte Fahrzeug. Sie beantragen, dass der Schadenverlauf von dem bisherigen 
 auf das weitere Fahrzeug übertragen wird.
 Schadenverlauf einer anderen Person
 I.6.1.3 Das Fahrzeug einer anderen Person wurde überwiegend 
 von Ihnen gefahren und Sie beantragen die Übernahme 
 des Schadenverlaufs.
 Versichererwechsel
-I.6.1.4 Sie sind mit einem Fahrzeug von einem anderen Versi cherer zu uns gewechselt.
+I.6.1.4 Sie sind mit einem Fahrzeug von einem anderen Versicherer zu uns gewechselt.
 I.6.2 Welche Voraussetzungen gelten für die Übernahme?
  Für die Übernahme eines Schadenverlaufs gelten folgende 
 Voraussetzungen:
@@ -3585,12 +3585,12 @@ Kraftomnibusse sowie Abschleppwagen.
 einen Lkw über 3,5 t zulässige Gesamtmasse oder eine Zugmaschine im Werkverkehr.
  – von einem Pkw mit 7 bis 9 Plätzen einschließlich Mietwagen und Taxen auf einen Kraftomnibus mit nicht 
 mehr als 20 Plätzen (ohne Fahrersitz).
- Bei landwirtschaftlichen Zugmaschinen ist eine Übertra gung nur dann möglich, wenn auch das Ersatzfahrzeug 
+ Bei landwirtschaftlichen Zugmaschinen ist eine Übertragung nur dann möglich, wenn auch das Ersatzfahrzeug 
 eine landwirtschaftliche Zugmaschine ist.
 Gemeinsame Übernahme des Schadenverlaufs in der 
 Kfz-Haftpflicht- und der Vollkaskoversicherung
-I.6.2.2 Wir übernehmen die Schadenverläufe in der Kfz-Haft pflicht- und in der Vollkaskoversicherung nur zusammen.
- Dies gilt nicht, wenn der Versicherungsnehmer die Voll kaskoversicherung aus einem anderen für ihn bestehenden Vertrag aufgibt, um den Schadenverlauf für das versicherte Fahrzeug zu nutzen.
+I.6.2.2 Wir übernehmen die Schadenverläufe in der Kfz-Haftpflicht- und in der Vollkaskoversicherung nur zusammen.
+ Dies gilt nicht, wenn der Versicherungsnehmer die Vollkaskoversicherung aus einem anderen für ihn bestehenden Vertrag aufgibt, um den Schadenverlauf für das versicherte Fahrzeug zu nutzen.
 Zusätzliche Regelung für die Übernahme des Schaden verlaufs 
 von einer anderen Person nach I.6.1.3
 I.6.2.3 Wir übernehmen den Schadenverlauf von einer anderen 
@@ -3607,7 +3607,7 @@ und Schwiegerkinder oder
  – Ihren Arbeitgeber.
  b Sie machen den Zeitraum, in dem das Fahrzeug der 
 anderen Person überwiegend von Ihnen gefahren wurde, glaubhaft; hierzu gehört insbesondere
- – eine Erklärung in Textform von Ihnen und der an deren Person; ist die andere Person verstorben, ist 
+ – eine Erklärung in Textform von Ihnen und der anderen Person; ist die andere Person verstorben, ist 
 die Erklärung durch Sie ausreichend;
  – die Vorlage einer Kopie Ihres Führerscheins zum 
 Nachweis dafür, dass Sie für den entsprechenden 
@@ -3636,7 +3636,7 @@ höchstens zehn Jahre, übernehmen wir den Schadenverlauf, wie er vor der Unterb
  c Beträgt die Unterbrechung mehr als zehn Jahre, übernehmen wir den schadenfreien Verlauf nicht. Die Einstufung erfolgt dann nach I.2.1 bzw. I.2.2.
 Im Folgejahr nach der Übernahme
 I.6.3.2 In dem auf die Übernahme folgenden Kalenderjahr richtet 
-sich die Einstufung des Vertrags nach dessen Schaden verlauf und danach, wie lange der Versicherungsschutz 
+sich die Einstufung des Vertrags nach dessen Schadenverlauf und danach, wie lange der Versicherungsschutz 
 in dem Kalenderjahr der Übernahme bestand:
  a Bestand der Versicherungsschutz im Kalenderjahr der 
 Übernahme mindestens sechs Monate, wird der Vertrag entsprechend seines Verlaufs so eingestuft, als 
@@ -3644,7 +3644,7 @@ hätte er ein volles Kalenderjahr bestanden.
  b Bestand der Versicherungsschutz im Kalenderjahr der 
 Übernahme weniger als sechs Monate, unterbleibt eine Besserstufung trotz schadenfreien Verlaufs.
 I.6.4 Übernahme des Schadenverlaufs nach Betriebsübergang
- Haben Sie einen Betrieb und dessen zugehörige Fahr zeuge übernommen, übernehmen wir den Schadenverlauf 
+ Haben Sie einen Betrieb und dessen zugehörige Fahrzeuge übernommen, übernehmen wir den Schadenverlauf 
 dieser Fahrzeuge unter folgenden Voraussetzungen:
  – Der bisherige Betriebsinhaber ist mit der Übernahme 
 des Schadenverlaufs durch Sie einverstanden und gibt 
@@ -3657,16 +3657,16 @@ I.7.1 Die Schadenverläufe in der Kfz-Haftpflicht- und der Vollkaskoversicherung
 werden.
 I.7.2 Nach einer Abgabe des Schadenverlaufs Ihres Vertrags 
 stufen wir diesen in die SF-Klasse ein, die Sie bei Erst einstufung Ihres Vertrags nach I.2 bekommen hätten. Befand 
-sich Ihr Vertrag in der SF-Klasse M, bleibt diese Einstu fung bestehen.
-I.7.3 Wir sind berechtigt, den Mehrbeitrag aufgrund der Um stellung Ihres Vertrags nachzuerheben.
+sich Ihr Vertrag in der SF-Klasse M, bleibt diese Einstufung bestehen.
+I.7.3 Wir sind berechtigt, den Mehrbeitrag aufgrund der Umstellung Ihres Vertrags nachzuerheben.
 I.8 Auskünfte über den Schadenverlauf
-I.8.1 Wir sind berechtigt, uns bei Übernahme eines Schaden verlaufs folgende Auskünfte vom Vorversicherer geben zu 
+I.8.1 Wir sind berechtigt, uns bei Übernahme eines Schadenverlaufs folgende Auskünfte vom Vorversicherer geben zu 
 lassen:
  – Art und Verwendung des Fahrzeugs,
  – Beginn und Ende des Vertrags für das Fahrzeug,
  – Schadenverlauf des Fahrzeugs in der Kfz-Haftpflicht- 
 und der Vollkaskoversicherung,
- – Unterbrechungen des Versicherungsschutzes des Fahrzeugs, die sich noch nicht auf dessen letzte Neuein stufung ausgewirkt haben,
+ – Unterbrechungen des Versicherungsschutzes des Fahrzeugs, die sich noch nicht auf dessen letzte Neueinstufung ausgewirkt haben,
  – ob für ein Schadenereignis Rückstellungen innerhalb 
 von drei Jahren nach deren Bildung aufgelöst worden 
 sind, ohne dass Zahlungen geleis tet worden sind und
@@ -3675,12 +3675,12 @@ I.8.2 Versichern Sie nach Beendigung Ihres Vertrags in der KfzHaftpflicht- und d
 bei einem anderen Versicherer, sind wir berechtigt und 
 verpflichtet, diesem auf Anfrage Auskünfte zu Ihrem Vertrag und dem versicherten Fahrzeug nach I.8.1 zu geben. 
  Unsere Auskunft bezieht sich nur auf den tatsächlichen 
-Schadenverlauf. Sondereinstufungen werden nicht be rücksichtigt. 
+Schadenverlauf. Sondereinstufungen werden nicht berücksichtigt. 
 J Beitragsänderung aufgrund tariflicher 
  Maßnahmen
 J.1 Typklasse
  Richtet sich der Versicherungsbeitrag nach dem Typ Ihres 
-Fahrzeugs, können Sie Ihrem Versicherungsschein ent nehmen, welcher Typklasse Ihr Fahrzeug zu Beginn des 
+Fahrzeugs, können Sie Ihrem Versicherungsschein entnehmen, welcher Typklasse Ihr Fahrzeug zu Beginn des 
 Vertrags zugeordnet worden ist.
  Ein unabhängiger Treuhänder ermittelt jährlich, ob und in 
 welchem Umfang sich der Schadenbedarf Ihres Fahrzeugtyps im Verhältnis zu dem aller Fahrzeugtypen erhöht oder 
@@ -3693,14 +3693,14 @@ des nächsten Versicherungsjahres wirksam.
 35
 J.2 Regionalklasse
  Richtet sich der Versicherungsbeitrag nach dem Wohnsitz 
-des Halters, wird Ihr Fahrzeug einer Regionalklasse zugeordnet. Maßgeblich ist der Wohnsitz, den uns die Zu lassungsbehörde zu Ihrem Fahrzeug mitteilt. Ihrem Ver sicherungsschein können Sie entnehmen, welcher Regionalklasse Ihr Fahrzeug zu Beginn des Vertrags zugeordnet worden ist.
+des Halters, wird Ihr Fahrzeug einer Regionalklasse zugeordnet. Maßgeblich ist der Wohnsitz, den uns die Zulassungsbehörde zu Ihrem Fahrzeug mitteilt. Ihrem Versicherungsschein können Sie entnehmen, welcher Regionalklasse Ihr Fahrzeug zu Beginn des Vertrags zugeordnet worden ist.
  Ein unabhängiger Treuhänder ermittelt jährlich, ob und in 
 welchem Umfang sich der Schadenbedarf der Region, in 
 welcher der Wohnsitz des Halters liegt, im Verhältnis zu 
 allen Regionen erhöht oder verringert hat. Ändert sich der 
 Schadenbedarf Ihrer Region im Verhältnis zu dem aller 
 Regionen, kann dies zu einer Zuordnung in eine andere 
-Regionalklasse führen. Die damit verbundene Beitrags änderung wird mit Beginn des nächsten Versicherungs jahres wirksam.
+Regionalklasse führen. Die damit verbundene Beitragsänderung wird mit Beginn des nächsten Versicherungsjahres wirksam.
  J.3 Tarifänderung 
 J.3.1 Jährliche Beitragsüberprüfung
  Wir sind berechtigt und verpflichtet, die Beiträge für die 
@@ -3711,7 +3711,7 @@ müssen wir die Merkmale zur Beitragsberechnung des bei
 Abschluss des Vertrags geltenden Tarifs berücksichtigen. 
 Wir dürfen den Ansatz für versicherungstechnischen Gewinn, wie er eventuell bei dem bei Abschluss des Vertrags 
 geltenden Tarif kalkuliert worden war, nicht erhöhen.
- Bei der Beitragsüberprüfung werden die Kfz-Haftpflicht versicherungsverträge, die nach versicherungsmathematischen Grundsätzen einen gleichartigen Risikoverlauf erwarten lassen, zusammengefasst. Dabei ist die Neube rechnung stets auf der Basis einer ausreichend großen 
+ Bei der Beitragsüberprüfung werden die Kfz-Haftpflichtversicherungsverträge, die nach versicherungsmathematischen Grundsätzen einen gleichartigen Risikoverlauf erwarten lassen, zusammengefasst. Dabei ist die Neuberechnung stets auf der Basis einer ausreichend großen 
 Zahl gleichartiger Risiken durchzuführen. 
  Die Beitragsüberprüfung richtet sich nach der Schaden- 
 und Kostenentwicklung in der Vergangenheit sowie nach 
@@ -3722,7 +3722,7 @@ statistischen Erkenntnisse des Gesamtverbands der Deutschen Versicherungswirtsch
 des unabhängigen Treuhänders insbesondere zu den Typ- 
 und Regionalklassen zu berücksichtigen. 
 J.3.2 Auswirkung auf den Beitrag
- Abweichende Vereinbarungen (z.B. Zuschläge oder Ra batte) bleiben unberührt. Für die Ermittlung des neuen 
+ Abweichende Vereinbarungen (z.B. Zuschläge oder Rabatte) bleiben unberührt. Für die Ermittlung des neuen 
 Beitrags werden Änderungen nach J.5 sowie Änderungen 
 der Zuordnung des Vertrags zu den Regionalklassen (J.2) 
 und den Typklassen (J.1) einbezogen, wenn sie gleichzeitig wirksam werden.
@@ -3739,7 +3739,7 @@ die rechtzeitige Absendung der Mitteilung wird die Frist
 gewahrt.
  Dies gilt nicht für Beitragsänderungen, die sich aufgrund 
 einer Änderung der Merkmale zur Beitragsberechnung gemäß K.2, der Zuordnung eines Vertrags zu den Tarifgruppen (Anhang 2) und Regionalklassen (K.3) oder aufgrund 
-des Schadenverlaufs des konkreten Versicherungsver trags ergeben.
+des Schadenverlaufs des konkreten Versicherungsvertrags ergeben.
 J.3.3 Wirksamwerden der geänderten Beiträge
  Der neu kalkulierte Beitrag wird ab Beginn des nächsten 
 Versicherungsjahres wirksam.
@@ -3752,7 +3752,7 @@ J.4 Kündigungsrecht
  Führt eine Änderung nach J.1 bis J.3 in der Kfz-Haftpflichtversicherung zu einer Beitragserhöhung, so haben Sie nach 
 G.2.7 ein Kündigungsrecht. Werden mehrere Änderungen 
 gleichzeitig wirksam, so besteht Ihr Kündigungsrecht nur, 
-wenn die Änderungen in Summe zu einer Beitragserhö hung führen.
+wenn die Änderungen in Summe zu einer Beitragserhöhung führen.
  Dies gilt für die Kaskoversicherung, den Schutzbrief und 
 die Fahrerschutzversicherung entsprechend.
 J.5 Gesetzliche Änderung des Leistungsumfangs 
@@ -3770,8 +3770,8 @@ Lebensalter ergibt sich aus der Differenz zwischen dem
 jeweiligen Kalenderjahr und Ihrem Geburtsjahr. Das für 
 die Beitragsberechnung relevante Lebensalter wird für das 
 zum Versicherungsbeginn laufende Versicherungsjahr bestimmt. Für die folgenden Versicherungsjahre wird das 
-relevante Lebensalter jährlich zum 01.01. des Kalender jahres neu ermittelt. Dadurch kann es zu einer Beitrags ermäßigung oder -erhöhung kommen.
- Erhöht sich der Beitrag, können Sie innerhalb eines Monats nach Eingang unserer Mitteilung mit sofortiger Wir kung, frühes tens jedoch zum Zeitpunkt des Wirksamwerdens der Erhöhung, den Versicherungsvertrag kündigen. 
+relevante Lebensalter jährlich zum 01.01. des Kalenderjahres neu ermittelt. Dadurch kann es zu einer Beitragsermäßigung oder -erhöhung kommen.
+ Erhöht sich der Beitrag, können Sie innerhalb eines Monats nach Eingang unserer Mitteilung mit sofortiger Wirkung, frühes tens jedoch zum Zeitpunkt des Wirksamwerdens der Erhöhung, den Versicherungsvertrag kündigen. 
 In die Berechnung des Beitragsunterschieds werden Änderungen aufgrund von J.1, J.2 und J.3 sowie J.5 und J.7 
 einbezogen, wenn sie gleichzeitig wirksam werden.
 J.7 Beitragsberechnung nach der Haltedauer 
@@ -3807,7 +3807,7 @@ K.2.3 Ändert sich die im Versicherungsschein aufgeführte Jahresfahrleistung, g
 nach der Jahresfahrleistung und nach dem Tachostand. 
 Während des Berechnungszeitraums unterstellen wir eine 
 gleichmäßige Nutzung des Fahrzeugs.
- Führt eine Änderung des Fahrerkreises zu einer Neube rechnung des Beitrags, kann eine weitere Änderung des 
+ Führt eine Änderung des Fahrerkreises zu einer Neuberechnung des Beitrags, kann eine weitere Änderung des 
 Fahrerkreises erst ab Beginn des folgenden Quartals wieder zu einer günstigeren Beitragsberechnung führen.
 K.2.4 Auf die Beitragsberechnung wirken sich Fahrten, die von 
 Kaufinteressenten, Angestellten eines Kfz-Reparaturbetriebs, Hotel angestellten in Ausübung ihres Dienstes oder 
@@ -3818,16 +3818,16 @@ K.3.1 Der Beitrag in der Kfz-Haftpflicht- und Kaskoversicherung
 berechnet sich nach dem Wohnsitz des Fahrzeughalters. 
 Wechselt der Halter seinen Wohn sitz und wird dadurch 
 das Fahrzeug einer anderen Region zugeordnet, richtet 
-sich der Beitrag ab der Ummeldung bei der Zulassungs behörde nach der neuen Region. Dies kann eine Beitragsänderung zur Folge haben.
+sich der Beitrag ab der Ummeldung bei der Zulassungsbehörde nach der neuen Region. Dies kann eine Beitragsänderung zur Folge haben.
 K.3.2 Maßgebend für die Zuordnung zu einer Region ist der 
-Wohnort des Fahrzeughalters und die dazugehörige Postleitzahl. Ihrem Versicherungsschein können Sie entneh men, ob der Beitrag nach Regionen berechnet wird.
+Wohnort des Fahrzeughalters und die dazugehörige Postleitzahl. Ihrem Versicherungsschein können Sie entnehmen, ob der Beitrag nach Regionen berechnet wird.
 K.4 Ihre Mitteilungspflichten zu den Merkmalen 
 zur Beitragsberechnung
 Anzeige von Änderungen 
 K.4.1 Die Änderung eines im Versicherungsschein aufgeführten 
-Merkmals zur Beitragsberechnung müssen Sie uns un verzüglich anzeigen.
+Merkmals zur Beitragsberechnung müssen Sie uns unverzüglich anzeigen.
 Überprüfung der Merkmale zur Beitragsberechnung
-K.4.2 Wir sind berechtigt zu überprüfen, ob die bei Ihrem Ver trag berücksichtigten Merkmale zur Beitragsberechnung 
+K.4.2 Wir sind berechtigt zu überprüfen, ob die bei Ihrem Vertrag berücksichtigten Merkmale zur Beitragsberechnung 
 zutreffen. Auf Anforderung haben Sie uns entsprechende 
 Bestätigungen oder Nachweise vorzulegen.
 Folgen von unzutreffenden Angaben
@@ -3841,12 +3841,12 @@ zu mehreren Merkmalen zur Beitragsberechnung gemacht
 verdoppelt sich die Vertragsstrafe.
 Folgen von Nichtangaben
 K.4.5 Kommen Sie unserer Aufforderung schuldhaft nicht nach, 
-Bestätigungen oder Nachweise vorzulegen, sind wir be rechtigt, den Beitrag rückwirkend ab Beginn des laufenden 
+Bestätigungen oder Nachweise vorzulegen, sind wir berechtigt, den Beitrag rückwirkend ab Beginn des laufenden 
 Versicherungsjahres nach den für Sie ungünstigsten Annahmen zu berechnen, 
  – wenn wir Sie in Textform auf den dann zu zahlenden 
 Beitrag und die dabei zugrunde gelegten Annahmen 
 hingewiesen haben;
- – und Sie auch innerhalb einer von uns gesetzten Ant wortfrist von mindestens vier Wochen die zur Überprüfung der Beitragsberechnung angeforderten Bestätigungen oder Nachweise nicht nachreichen.
+ – und Sie auch innerhalb einer von uns gesetzten Antwortfrist von mindestens vier Wochen die zur Überprüfung der Beitragsberechnung angeforderten Bestätigungen oder Nachweise nicht nachreichen.
 K.5 Änderung der Art oder Verwendung des 
  Fahrzeugs
  Ändert sich die im Versicherungsschein ausgewiesene Art 
@@ -3875,9 +3875,9 @@ zu dem von Ihnen gewünschten Ergebnis geführt hat, können Sie sich an den Ver
  Telefon: 0800 3696000
  E-Mail: beschwerde@versicherungsombudsmann.de
  Internet: www.versicherungsombudsmann.de
- Der Versicherungsombudsmann e.V. ist eine unabhängige und für Verbraucher kostenfrei arbeitende Schlich tungsstelle. Wir haben uns verpflichtet, an dem Schlich tungsverfahren teilzunehmen.
+ Der Versicherungsombudsmann e.V. ist eine unabhängige und für Verbraucher kostenfrei arbeitende Schlichtungsstelle. Wir haben uns verpflichtet, an dem Schlichtungsverfahren teilzunehmen.
 Versicherungsaufsicht 
-L.1.2 Sind Sie mit unserer Betreuung nicht zufrieden oder tre ten Meinungsverschiedenheiten bei der Vertragsabwicklung auf, können Sie sich auch an die für uns zuständige 
+L.1.2 Sind Sie mit unserer Betreuung nicht zufrieden oder treten Meinungsverschiedenheiten bei der Vertragsabwicklung auf, können Sie sich auch an die für uns zuständige 
 Aufsicht wenden. Als Versicherungsunternehmen unterliegen wir der Aufsicht der Bundesanstalt für Finanzdienstleistungsaufsicht. 
  Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) 
  – Bereich Versicherungsaufsicht –
@@ -3911,23 +3911,23 @@ Versicherungsvertrag für Ihren Geschäfts- oder Gewerbebetrieb abgeschlossen ha
 Sie haben Ihren Wohnsitz oder Geschäftssitz ins Ausland 
  verlegt
 L.2.3 Für den Fall, dass Sie Ihren Wohnsitz, Ihren gewöhnlichen 
-Aufenthalt oder Ihren Geschäftssitz außerhalb Deutsch lands verlegt haben oder Ihr Wohnsitz, Geschäftssitz oder 
+Aufenthalt oder Ihren Geschäftssitz außerhalb Deutschlands verlegt haben oder Ihr Wohnsitz, Geschäftssitz oder 
 gewöhn licher Aufenthalt im Zeitpunkt der Klageerhebung 
 nicht bekannt ist, gilt abweichend der Regelungen nach 
-L.2.2 das Gericht als vereinbart, das für unseren Ge schäftssitz zuständig ist.
+L.2.2 das Gericht als vereinbart, das für unseren Geschäftssitz zuständig ist.
 
 ===== page 37 =====
 37
 M entfällt
 N Bedingungsänderung
  Wir sind berechtigt, einzelne Regelungen der Allgemeinen 
-Bedingungen für die Kfz-Versicherung (AKB) für beste hende Verträge zu ersetzen oder zu ergänzen, wenn sie 
+Bedingungen für die Kfz-Versicherung (AKB) für bestehende Verträge zu ersetzen oder zu ergänzen, wenn sie 
 durch
  – Änderungen von Rechtsnormen auf denen die Bestimmungen des Versicherungsvertrags beruhen;
  – unmittelbar den Versicherungsvertrag betreffende, 
 rechtskräftige höchst richterliche Rechtsprechung;
  – den Versicherer bindende Änderungen der Verwaltungspraxis der Bundesanstalt für Finanzdienstleistungsaufsicht – Bereich Versicherungsaufsicht – oder der Kartellbehörde sowie
- – konkrete individuelle, den Versicherer bindende Wei sungen durch die Bundesanstalt für Finanzdienstleistungsaufsicht – Bereich Versicherungsaufsicht – oder 
+ – konkrete individuelle, den Versicherer bindende Weisungen durch die Bundesanstalt für Finanzdienstleistungsaufsicht – Bereich Versicherungsaufsicht – oder 
 durch die Kartellbehörde
  unwirksam geworden sind und hierdurch eine Vertragslücke 
 entstanden ist, die das bei Vertragsabschluss vorhandene 
@@ -3937,11 +3937,11 @@ nicht unbedeutendem Maße stört.
 Vertragsabschluss vorhandene Regelung.
 O entfällt
 P Embargobestimmung
- Es besteht – unbeschadet der übrigen Vertragsbestim mungen – Versicherungsschutz nur, soweit und solange 
+ Es besteht – unbeschadet der übrigen Vertragsbestimmungen – Versicherungsschutz nur, soweit und solange 
 dem keine auf die Vertragsparteien direkt anwendbaren 
-Wirtschafts-, Handels- oder Finanzsanktionen bzw. Em bargos der Europäischen Union oder der Bundes re pub lik 
+Wirtschafts-, Handels- oder Finanzsanktionen bzw. Embargos der Europäischen Union oder der Bundes re pub lik 
 Deutschland entgegenstehen.
- Dies gilt auch für Wirtschafts-, Handels- oder Finanzsanktionen bzw. Embargos der Vereinigten Staaten von Amerika, soweit dem nicht Rechtsvorschriften der Europäi schen Union oder der Bundesrepublik Deutschland ent gegenstehen.
+ Dies gilt auch für Wirtschafts-, Handels- oder Finanzsanktionen bzw. Embargos der Vereinigten Staaten von Amerika, soweit dem nicht Rechtsvorschriften der Europäischen Union oder der Bundesrepublik Deutschland entgegenstehen.
 
 ===== page 38 =====
 38
@@ -4624,7 +4624,7 @@ Hauptzweck Aufgaben wahrnehmen, die sonst der öffentlichen Hand obliegen würde
  – an ihrem Grundkapital juristische Personen des öffentlichen Rechts mit mindestens 50 Prozent beteiligt sind oder
  – sie Zuwendungen aus öffentlichen Haushalten zu 
 mehr als der Hälfte ihrer Haushaltsmittel erhalten 
-(§ 23 Bundeshaushaltsordnung oder die entspre chenden haushaltsrechtlichen Vorschriften der Länder);
+(§ 23 Bundeshaushaltsordnung oder die entsprechenden haushaltsrechtlichen Vorschriften der Länder);
  c mildtätige und kirchliche Einrichtungen (§§ 53, 54 Abgabenordnung);
  d als gemeinnützig anerkannte Einrichtungen (§ 52 Abgabenordnung), die im Hauptzweck der Gesundheitspflege und Fürsorge oder der Jugend und Altenpflege 
 dienen oder die im Haupt zweck durch Förderung der 
@@ -4632,10 +4632,10 @@ Wissenschaft, Kunst, Religion, der Erziehung oder der
 Volks- und Berufsbildung dem Allgemeinwohl auf materiellem, geistigem oder sitt lichem Gebiet nutzen;
  e kommunale Landesverbände sowie Selbsthilfeeinrichtungen der Angehörigen des öffentlichen Dienstes;
  f Beamte, Richter, Angestellte und Arbeiter der unter 1 a 
-bis 1 e genannten juristischen Personen und Einrich tungen, sofern ihre nicht selbstständige und der Lohnsteuer unterliegende Tätigkeit für diese mindes tens 
+bis 1 e genannten juristischen Personen und Einrichtungen, sofern ihre nicht selbstständige und der Lohnsteuer unterliegende Tätigkeit für diese mindes tens 
 50 Prozent der normalen Arbeitszeit beansprucht und 
 sofern sie von ihnen besoldet oder entlohnt werden 
-sowie die bei diesen juristischen Personen und Ein richtungen in einem anerkannten Ausbildungsverhältnis stehenden Personen, ferner Berufssoldaten und 
+sowie die bei diesen juristischen Personen und Einrichtungen in einem anerkannten Ausbildungsverhältnis stehenden Personen, ferner Berufssoldaten und 
 Soldaten auf Zeit der Bundeswehr (nicht bei Ableistung 
 des Grundwehrdienstes, des Bundesfreiwilligendienstes oder des freiwilligen sozialen/ökologischen Jahres 
 und freiwillige Helfer);
@@ -4645,10 +4645,10 @@ von 1 f unmittelbar vor ihrem Eintritt in den Ruhestand
 bzw. vor ihrer Beurlaubung erfüllt haben und nicht anderweitig berufstätig sind, sowie nicht berufstätige versorgungsberechtigte Witwen/Witwer von Beamten, 
 Richtern, Angestellten, Arbeitern, Berufssoldaten und 
 Soldaten auf Zeit der Bundeswehr, Pensionären und 
-Rentnern, die jeweils bei ihrem Tode die Vorausset zungen von 1 f oder 1 g erfüllt haben;
- h Ehegatten von Beamten, Richtern, Angestellten, Arbeitern, Berufssoldaten und Soldaten auf Zeit der Bun deswehr, Pensionären und Rentnern, die die Voraussetzungen von 1 f oder 1 g erfüllen. Voraussetzung ist, 
+Rentnern, die jeweils bei ihrem Tode die Voraussetzungen von 1 f oder 1 g erfüllt haben;
+ h Ehegatten von Beamten, Richtern, Angestellten, Arbeitern, Berufssoldaten und Soldaten auf Zeit der Bundeswehr, Pensionären und Rentnern, die die Voraussetzungen von 1 f oder 1 g erfüllen. Voraussetzung ist, 
 dass die Ehegatten nicht erwerbstätig sind und mit den 
-vorher genannten Personen in häuslicher Gemein schaft leben und von ihnen unterhalten werden.
+vorher genannten Personen in häuslicher Gemeinschaft leben und von ihnen unterhalten werden.
 2 Tarifgruppe N
  Wenn Sie die Voraussetzungen für die Einstufung in die 
 Tarifgruppe B nicht erfüllen, erfolgt die Einstufung in die 
@@ -4701,8 +4701,8 @@ werden und auf den Mieter zugelassen sind oder bei Zulassung auf den Vermieter d
 nach ihrer Bauart und Ausstattung zur Beförderung von 
 mehr als neun Personen (einschließlich Fahrer) geeignet 
 und bestimmt sind.
- 9.1 Linienverkehr ist eine zwischen bestimmten Aus gangs- und Endpunkten eingerichtete regelmäßige 
-Verkehrsverbindung, auf der Fahrgäste an be stimmten Haltestellen ein- und aussteigen können, 
+ 9.1 Linienverkehr ist eine zwischen bestimmten Ausgangs- und Endpunkten eingerichtete regelmäßige 
+Verkehrsverbindung, auf der Fahrgäste an bestimmten Haltestellen ein- und aussteigen können, 
 sowie Verkehr, der unter Ausschluss anderer Fahrgäste der regelmäßigen Beförderung von Personen 
 zum Besuch von Märkten und Theatern dient.
  9.2 Gelegenheitsverkehr sind Ausflugsfahrten und Ferienzielreisen sowie Verkehr mit Mietomnibussen.
@@ -4741,14 +4741,14 @@ Milch zwischen Molkereien oder von Molkereien zum Verteiler oder Verbraucher die
 17 Selbstfahrende Arbeitsmaschinen
  Selbstfahrende Arbeitsmaschinen sind Fahrzeuge, die 
 nach ihrer Bauart und ihren besonderen mit dem Fahrzeug 
-fest verbundenen Einrichtungen zur Verrichtung von Ar beit – nicht zur Beförderung von Personen oder Gütern – 
+fest verbundenen Einrichtungen zur Verrichtung von Arbeit – nicht zur Beförderung von Personen oder Gütern – 
 bestimmt und geeignet sind (z.B. Selbstlader, Bagger, 
 Greifer, Kran-Lkw sowie Räum- und Bergungsfahrzeuge, 
 auch wenn sie zu Abschleppzwecken mitverwendet werden).
 18 Lkw bis 3,5 t zulässige Gesamtmasse
- Lkw bis 3,5 t zulässige Gesamtmasse sind zur Güterbe förderung zugelassene Kraftfahrzeuge mit einer zulässi gen Gesamtmasse von bis zu 3,5 t.
+ Lkw bis 3,5 t zulässige Gesamtmasse sind zur Güterbeförderung zugelassene Kraftfahrzeuge mit einer zulässigen Gesamtmasse von bis zu 3,5 t.
 19 Lkw über 3,5 t zulässige Gesamtmasse
- Lkw über 3,5 t zulässige Gesamtmasse sind zur Güterbeförderung zugelassene Kraftfahrzeuge mit einer zulässi gen Gesamtmasse von mehr als 3,5 t.
+ Lkw über 3,5 t zulässige Gesamtmasse sind zur Güterbeförderung zugelassene Kraftfahrzeuge mit einer zulässigen Gesamtmasse von mehr als 3,5 t.
 20 Zugmaschinen
  Zugmaschinen sind Kraftfahrzeuge, die ausschließlich 
 oder überwiegend zum Ziehen von Anhängern oder Aufliegern gebaut sind, mit Ausnahme von landwirtschaftlichen Zug maschinen.
@@ -4759,7 +4759,7 @@ Diese Besonderen Bedingungen gelten nur, soweit die Zusatzversicherung von Brems
 1 Versicherte Sachen 
 1.1 Der Versicherungsschutz bezieht sich auf
 1.1.1 das im Versicherungsschein bezeichnete Nutzfahrzeug
- (Nutzfahrzeuge sind Lastkraftwagen im Werkverkehr, Zugmaschinen, Anhänger/Auflieger, Kraftomnibusse, Kran ken- und Mannschaftstransportwagen sowie Feuerwehrfahrzeuge, ausgenommen Drehleiterfahrzeuge und Kranfahrzeuge);
+ (Nutzfahrzeuge sind Lastkraftwagen im Werkverkehr, Zugmaschinen, Anhänger/Auflieger, Kraftomnibusse, Kranken- und Mannschaftstransportwagen sowie Feuerwehrfahrzeuge, ausgenommen Drehleiterfahrzeuge und Kranfahrzeuge);
 1.1.2 die im Versicherungsschein aufgeführten Wechselaufbauten und Container;
 1.1.3 die mit dem versicherten Nutzfahrzeug, Wechselaufbau 
 oder Container fest verbundenen Teile einschließlich Zubehör, auch wenn diese Teile nicht zur serienmäßigen 
@@ -4775,8 +4775,8 @@ Teilen der versicherten Sachen erleiden, sind versichert
 1.2.2 Transportbänder, Siebe, Schläuche, Seile, Gurte, Riemen, 
 Bürsten, Bereifung, Ketten, Raupen, Kabel.
 1.3 Nicht versichert sind
-1.3.1 Motoren und Getriebe einschließlich dazugehöriger Ag gregate, die der Fortbewegung des Fahrzeugs dienen.
- Zum Motor in diesem Sinne gehören: Anlasser, Auflade systeme (z.B. Kompressoren, Turbolader), Auspuffanlage 
+1.3.1 Motoren und Getriebe einschließlich dazugehöriger Aggregate, die der Fortbewegung des Fahrzeugs dienen.
+ Zum Motor in diesem Sinne gehören: Anlasser, Aufladesysteme (z.B. Kompressoren, Turbolader), Auspuffanlage 
 einschließlich Halterungen, Kraftstoffsystem am Motor, 
 Kühlung (Wasserpumpe, Lüfter, Thermostatleitungen), 
 Kurbelwelle mit Lagerung, Lichtmaschine, Motorblock mit 
@@ -4790,9 +4790,9 @@ Schmiermittel.
 2 Versicherte Schäden; Geltung der Allgemeinen 
  Bedingungen für die Kfz-Versicherung (AKB)
 2.1 Versichert sind abweichend von A.2.2.2.2 der Allgemeinen 
-Bedingungen für die Kfz-Versicherung (AKB) unvorhergesehen und plötzlich eintretende Brems-, Betriebs- und reine Bruchschäden, die an den versicherten Sachen ent stehen.
+Bedingungen für die Kfz-Versicherung (AKB) unvorhergesehen und plötzlich eintretende Brems-, Betriebs- und reine Bruchschäden, die an den versicherten Sachen entstehen.
 2.2 Es gelten die AKB in der für die Vollkaskoversicherung 
-vereinbarten Fassung, soweit in den folgenden Bestim mungen keine abweichenden Regelungen getroffen sind.
+vereinbarten Fassung, soweit in den folgenden Bestimmungen keine abweichenden Regelungen getroffen sind.
 3 Einschränkungen des Versicherungsschutzes
 3.1 Entschädigung wird ohne Rücksicht auf mitwirkende 
 Ursachen nicht geleistet für Schäden
@@ -4800,7 +4800,7 @@ Ursachen nicht geleistet für Schäden
 vorhanden waren und dem Versicherungsnehmer oder 
 einer Person bekannt sein mussten, die über den Einsatz 
 der versicherten Sache verantwortlich zu entscheiden hat;
-3.1.2 durch Einsatz einer erkennbar reparaturbedürftigen Sa che; der Versicherer leistet jedoch Entschädigung, wenn 
+3.1.2 durch Einsatz einer erkennbar reparaturbedürftigen Sache; der Versicherer leistet jedoch Entschädigung, wenn 
 der Schaden mit der Reparaturbedürftigkeit nachweislich 
 nicht in Zusammenhang steht, oder wenn die Sache zur 
 Zeit des Schadens mit Zustimmung des Versicherers wenigstens behelfs mäßig repariert war;
@@ -4812,7 +4812,7 @@ Reparaturauftrag einzutreten hat.
 verpflichtet ist.
  Ergibt sich nach Zahlung der Entschädigung, dass ein 
 Dritter für den Schaden eintreten muss, und bestreitet er 
-dies, behält der Versicherungsnehmer zunächst die be reits gezahlte Entschädigung. Die Regelungen über den 
+dies, behält der Versicherungsnehmer zunächst die bereits gezahlte Entschädigung. Die Regelungen über den 
 Übergang von Ersatzansprüchen des Gesetzes über den 
 Versicherungsvertrag (VVG) gelten für diese Fälle nicht. 
 Der Versicherungsnehmer hat seinen Anspruch auf Kosten und nach den Weisungen des Versicherers außergerichtlich und erforderlichenfalls gerichtlich geltend zu machen. Die Entschädigung ist zurückzuzahlen, wenn der 
@@ -4831,7 +4831,7 @@ Arbeitsmaschinen
  – auf schwimmenden Fahrzeugen;
  – bei Tunnelarbeiten oder bei Arbeiten unter Tage.
 4 Ersatzleistung
-4.1 Für den Umfang der Entschädigung gelten die AKB-Re gelungen entsprechend, sofern folgend nichts anderes bestimmt wird.
+4.1 Für den Umfang der Entschädigung gelten die AKB-Regelungen entsprechend, sofern folgend nichts anderes bestimmt wird.
 4.2 Bei Schäden an Motoren und Getrieben, die nicht der Fortbewegung des Fahrzeugs dienen (z.B. Kompressoren), 
 an Lagern und Drehkränzen aller Art, Bereifung, Raupen, 
 Planierschildern, Greifern, Ladeschaufeln, Löffelkübeln, 

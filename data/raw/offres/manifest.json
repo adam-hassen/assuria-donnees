@@ -2008,7 +2008,7 @@
     "statut": "ok"
   },
   "nl_interpolis_auto_f7cba4": {
-    "collecte_le": "2026-10-21T13:02:28+00:00",
+    "collecte_le": "2026-12-07T17:33:38+00:00",
     "offre": {
       "assureur": "Interpolis",
       "langue": "nl",
@@ -2018,7 +2018,7 @@
       "url": "https://verzekeringskaarten.nl/interpolis/Interpolis-Autoverzekering-WA-AIEP-20"
     },
     "pages": 1,
-    "sha256": "e5733fb835ce3aaab858a8d9b5cdcd8c5339d1a390a8db54ad7dbbd043e26b97",
+    "sha256": "e96a82b5fa81c73593bbe3a112734130404d861ddc0e920d330f566b38f4e640",
     "statut": "ok"
   },
   "pt_allianz_portugal_moto_32f825": {

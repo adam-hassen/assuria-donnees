@@ -206,7 +206,7 @@ Où suis-je couvert(e) ?
  ✔ Pour les garanties Responsabilité Civile, 1ère Assistance, Protection du véhicule et Assistance véhicule, vous êtes couvert(e) dans les 
 pays repris sur le certificat d’assurance qui vous est délivré à la souscription de votre contrat d’assurances et à chaque renouvellement de 
 celui-ci. Cependant, 
- ✔notre intervention en Responsabilité Civile en faveur des victimes innocentes est limitée aux sinistres survenus en Belgique.
+ ✔ notre intervention en Responsabilité Civile en faveur des victimes innocentes est limitée aux sinistres survenus en Belgique.
 • dans le cadre de la garantie BOB, vous êtes couvert(e) en Belgique et jusqu’à 30 km au-delà de ses frontières.
 • dans le cadre de la garantie EURO +, vous êtes couvert(e) dans les pays de l’Europe de l’Ouest.
  – Pour les garanties Assistance Personnes et Protection des Personnes, vous êtes couvert(e) dans le monde entier pour autant que vous 

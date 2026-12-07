@@ -544,7 +544,7 @@ CONDIZIONI GENERALI DI ASSICURAZIONE ...........................................
 6.6. Supporto alla compilazione della CAI ............................................................................................................. 31 
 6.7. Rientro dei passeggeri o proseguimento del Viaggio (solo per i Motocicli) ..................................................... 31 
 6.8. Spese d’albergo (solo per i Motocicli) ............................................................................................................. 31 
-6.9. Invio taxi (solo per i Motocicli)......................................................................................................................... 31 
+6.9. Invio taxi (solo per i Motocicli) ......................................................................................................................... 31 
 6.10. Rimpatrio del Veicolo a mezzo pianale (solo per i Motocicli) .......................................................................... 31 
 6.11. Autoambulanza per trasporto in Istituto di Cura .............................................................................................. 31 
 6.12. Consigli medici telefonici................................................................................................................................. 32 
@@ -1052,7 +1052,7 @@ il Contraente tramite e-mail e SMS (ai recapiti
 comunicati al momento della stipula della Polizza,
 oppure ai nuovi recapiti successivamente
 comunicati in corso di Contratto). Il Contraente può
-accedere alla sezione “Piano dei Pagamenti” della
+accedere alla sezione “ Piano dei Pagamenti” della
 Area Personale my Verti per verificare le scadenze
 delle rate ed eventualmente procedere con il
 pagamento oppure contattare Verti per pagare entro 

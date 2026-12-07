@@ -3,7 +3,7 @@
 Deuxième jeu de données du projet AssurIA (objectif 1 : personnaliser les offres d'assurance).
 Ce fichier est **généré automatiquement** à chaque collecte.
 
-- **Dernière nouvelle version d'un document** : 2026-11-02
+- **Dernière nouvelle version d'un document** : 2026-12-07
 - **Offres** : 104 offres collectées sur 158 suivies
 - **Pays** : Allemagne, Autriche, Belgique, Espagne, France, Irlande, Italie, Pays-Bas, Portugal
 - **Format** : Parquet (`offres_europe.parquet`) et JSON lisible (`offres_europe.json`)
@@ -33,7 +33,7 @@ La liste des documents suivis est dans `config/offres.yaml` du dépôt [assuria-
 | Garantie | Offres qui la citent |
 | --- | --- |
 | responsabilite civile | 96 % |
-| vol | 75 % |
+| vol | 76 % |
 | incendie | 73 % |
 | bris de glace | 47 % |
 | dommages vehicule | 69 % |

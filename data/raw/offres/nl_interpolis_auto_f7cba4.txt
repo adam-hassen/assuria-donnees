@@ -9,7 +9,7 @@ Informatiedocument over het verzekeringsproduct
                                     Wat is verzekerd?
                          Hieronder staat welke schade door uw auto verzekerd is.
                                     Aansprakelijkheid (WA)
-                         U bent verzekerd voor schade die u met uw auto veroorzaakt aan anderen of spullen van anderen. Deze Wettelijke Aansprakelijkheidsverzekering (WA) is verplicht. Schade aan personen is verzekerd tot  €  6.500.000. Schade aan zaken van anderen tot  €  2.500.000.
+                         U bent verzekerd voor schade die u met uw auto veroorzaakt aan anderen of spullen van anderen. Deze Wettelijke Aansprakelijkheidsverzekering (WA) is verplicht. Schade aan personen is verzekerd tot  €  7.500.000. Schade aan zaken van anderen tot  €  2.500.000.
                                     Hulpverlening na een ongeval
                          Berging en vervoer van uw beschadigde auto naar een adres in Nederland is verzekerd. Ook het vervoeren van de bestuurder en passagiers van de beschadigde auto is verzekerd.
                                     Keuze: pechhulp
@@ -43,7 +43,7 @@ Informatiedocument over het verzekeringsproduct
                             Lees meer    Extra informatie
  Er is wel dekking als de behendigheidsrit of training hiervoor wordt begeleid door een instructeur met het diploma Wrm (Wet rijonderricht motorrijtuigen).
                                     De bestuurder heeft alcohol, drugs, medicijnen of andere bedwelmende stoffen gebruikt
-                         Schade is niet verzekerd als de bestuurder meer alcohol in het bloed of de adem heeft dan wettelijk mag. Of hij werkt niet mee aan een blaastest, speekseltest of bloedtest. Het is ook niet verzekerd als hij drugs, medicijnen of andere bedwelmende stoffen heeft gebruikt die invloed kunnen hebben op de rijvaardigheid. Of hij werkt niet mee aan een test voor het vaststellen van het gehalte of het gebruik van deze stoffen.
+                         Schade is niet verzekerd als de bestuurder meer alcohol in het bloed of de adem heeft dan wettelijk mag. Of als de bestuurder niet meewerkt aan een blaastest, speekseltest of bloedtest. Het is ook niet verzekerd als de bestuurder drugs, medicijnen of andere bedwelmende stoffen heeft gebruikt die invloed kunnen hebben op de rijvaardigheid. Of als de bestuurder niet meewerkt aan een test voor het vaststellen van het gehalte of het gebruik van deze stoffen.
                                     De auto wordt zakelijk gebruikt
                          Schade is niet verzekerd als de auto zakelijk is gekocht, zakelijk is gefinancierd, meer dan 50% van het aantal gereden kilometers per verzekeringsjaar zakelijk gebruikt wordt of de kosten van het gebruik en/of onderhoud komen voor in de boekhouding van een bedrijf.
                                     Zeer gevaarlijk rijgedrag
@@ -60,12 +60,15 @@ Informatiedocument over het verzekeringsproduct
                                     Wanneer en hoe betaal ik?
                          U kunt kiezen of u uw premie maandelijks of eenmaal per jaar betaalt. Betalen kan via een automatische incasso. Betaalt u per jaar dan krijgt u 1% korting en kunt u het bedrag zelf overmaken.
                                     Beloning bij geen schade
+                         Voor elk jaar dat wij geen schade betalen, krijgt u premiekorting tot een maximum van 79%. Als wij wel een schade betalen, dan kan de korting (deels) vervallen. Of u betaalt een toeslag.
                                     Wanneer begint en eindigt de dekking?
                          De verzekering begint op de datum die op het polisblad staat. U sluit een verzekering af voor maximaal 1 jaar. Wij verlengen uw verzekering daarna elk jaar automatisch met 1 jaar.
                             Lees meer    Extra informatie
  Als u de premie niet op tijd betaalt kunnen wij de verzekering meteen stoppen. Ook als u een belangrijke verandering niet aan ons doorgeeft of als u fraude pleegt. Als we de verzekering stoppen op de verlengingsdatum of na de behandeling van een schade houden we rekening met een opzegtermijn van 2 maanden. Alle redenen waarom wij de verzekering kunnen stoppen vindt u in de verzekeringsvoorwaarden.
                                     Hoe zeg ik mijn contract op?
                          U kunt uw verzekering dagelijks opzeggen. Dit kan bijvoorbeeld via de Rabo App of telefonisch via (088) 722 66 00.
-                    Versie 20, 30-09-2026                    
+ Heeft u de verzekering in de afgelopen 14 dagen afgesloten? Dan kunt u de verzekering ook annuleren. Als u annuleert, bent u nooit verzekerd geweest. Dit betekent dat wij eventuele schade niet vergoeden. Heeft u al een schadevergoeding ontvangen? Of hebben wij op de verzekering een schadevergoeding aan iemand anders betaald? Dan moet u deze aan ons terugbetalen. Houd er ook rekening mee, dat een andere verzekeraar de nieuwe verzekering mogelijk niet met terugwerkende kracht wil laten ingaan. Hierdoor kunt u over een bepaalde periode niet verzekerd zijn.
+ Daarnaast is uw auto WAM-plichtig. Dit betekent dat u wettelijk verplicht bent om voor uw auto een WA-verzekering te hebben. Als uw auto door de annulering een bepaalde periode niet verzekerd is geweest, heeft u in die periode niet aan deze wettelijke verplichting voldaan. U kunt hiervoor een boete krijgen.
+                    Versie 21, 01-12-2026                    
                     © Verbond van verzekeraars,
                      www.vanatotzekerheid.nl
